@@ -1,0 +1,224 @@
+\section{Fine-Grained Human--Scene Interaction Generation}
+
+Human--scene interaction (HSI) generation synthesizes temporally coherent 3D motion in a structured environment from language and scene context. The scene changes the meaning of an action: ``sit down'' is underspecified until the intended seat is grounded, the approach path is feasible, and the final body pose makes stable contact with the support surface. Fine-grained HSI generation therefore links four levels of control: grounding language in scene entities and affordances, encoding scene structure, coordinating motion with spatial relations, and enforcing contact and physical plausibility. These levels form a pipeline, but errors at an earlier level propagate: choosing the wrong chair cannot be fixed by improving contact at the end of generation.
+
+This section follows that progression. Section~7.1 reviews scene conditioning, from text-to-scene grounding to representations that expose geometry and semantics at different scales. Section~7.2 examines how methods coordinate human motion with scene layout, first through navigation and spatial planning, then through contact and physical constraints. The discussion prioritizes sequential 3D motion conditioned by detailed language, consistent with the scope of this survey. Image-based pose fitting and video synthesis are discussed as adjacent approaches when their outputs do not constitute text-conditioned motion sequences.
+
+\subsection{Fine-Grained Scene-Condition Control}
+
+Scene conditioning must tell a generator both what the instruction refers to and where the relevant interaction can take place. A global scene embedding often hides the distinction between target objects, free space, and support surfaces. Recent work addresses this problem through explicit language grounding, affordance reasoning, hierarchical geometry, semantic occupancy, and tokenized scene representations.
+
+\subsubsection{Text--Scene Semantic Grounding}
+
+\begingroup
+\definecolor{FGstripe}{HTML}{FCF7EB}
+\definecolor{FGgroup}{HTML}{EDF0F2}
+\definecolor{FGink}{HTML}{25465B}
+\definecolor{FGline}{HTML}{A8B0B6}
+\newcommand{\FGsection}[2]{%
+  \addlinespace[1.5pt]
+  \rowcolor{FGgroup}\multicolumn{5}{@{\hspace{3pt}}l}{%
+    \sffamily\bfseries\textcolor{FGink}{#1:}\ #2}\\
+  \arrayrulecolor{FGline}\specialrule{0.35pt}{0pt}{0.8pt}\arrayrulecolor{black}%
+}
+\newcommand{\FGrow}[6]{\rowcolor{#1}#2 & #3 & #4 & #5 & #6\\}
+\newcommand{\FGdiv}{\arrayrulecolor{FGline}\specialrule{0.35pt}{0.8pt}{0.8pt}\arrayrulecolor{black}}
+\begin{table*}[!t]
+\centering
+\caption{Representative methods for fine-grained HSI scene conditioning (Section~7.1).}
+\label{tab:hsi-grounding}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.43cm}>{\centering\arraybackslash}p{1.01cm}>{\centering\arraybackslash}p{2.64cm}>{\raggedright\arraybackslash}p{3.88cm}>{\raggedright\arraybackslash}p{4.44cm}@{}}
+\toprule
+\textbf{Method (Ref.)} & \textbf{Year} & \textbf{Venue} & \textbf{Generative Model} & \textbf{Dataset} \\
+\midrule
+\FGsection{Sec.~7.1.1}{Text--Scene Semantic Grounding}
+\FGrow{white}{HUMANISE~\cite{HSI01}}{2022}{NeurIPS}{Diffusion}{HUMANISE}
+\FGrow{FGstripe}{GenMotion from Text~\cite{HSI02}}{2024}{CVPR}{Diffusion}{HUMANISE}
+\FGrow{white}{TesMo~\cite{HSI03}}{2024}{ECCV}{Diffusion}{TRUMANS}
+\FGrow{FGstripe}{Narrator~\cite{HSI04}}{2023}{ICCV}{Diffusion}{HUMANISE}
+\FGrow{white}{GHOST~\cite{HSI05}}{2025}{WACV}{Diffusion}{HUMANISE}
+\FGrow{FGstripe}{Afford-Motion~\cite{HSI06}}{2024}{CVPR}{Diffusion}{PROX}
+\FGrow{white}{TSTMotion~\cite{HSI07}}{2025}{ICME}{Foundation-Model Reasoning}{HUMANISE}
+\FGrow{FGstripe}{IntentMotion~\cite{HSI08}}{2026}{AAAI}{Diffusion + Intent Field}{HUMANISE/LINGO}
+\FGrow{white}{GenZI~\cite{HSI09}}{2024}{CVPR}{VLM Distillation + Diffusion}{PROX}
+\FGrow{FGstripe}{DIP~\cite{HSI10}}{2026}{AAAI}{Implicit-Policy Diffusion}{TRUMANS}
+\FGrow{white}{SemGeoMo~\cite{HSI11}}{2025}{CVPR}{Diffusion + Geometric Guidance}{HUMANISE}
+\FGrow{FGstripe}{Sitcom-Crafter~\cite{HSI12}}{2025}{ICLR}{LLM + Diffusion}{HUMANISE}
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}
+\endgroup
+
+Text--scene grounding resolves entity references and action intent before or during motion synthesis. HUMANISE~\cite{HSI01} established a language-conditioned setting in which scene objects provide anchors for generating object-related actions. Cen \textit{et al.}~\cite{HSI02} make this grounding step explicit: language identifies a target object, and an object-centric representation conditions the ensuing motion. TeSMo~\cite{HSI03} extends text control to navigation and interaction motions, connecting a prompt with scene geometry and goal locations. Narrator~\cite{HSI04} uses relationship reasoning to convert a scene description into more structured interaction control, while GHOST~\cite{HSI05} explores open-vocabulary grounding between text, scene features, and motion. Afford-Motion~\cite{HSI06} uses affordance as an intermediate condition, allowing language to select regions suited to actions such as sitting or support.
+
+Training-free methods use pretrained models to reduce the need for scene-specific motion annotations. TSTMotion~\cite{HSI07} reasons over text and scene context to construct guidance for a pretrained text-to-motion model. IntentMotion~\cite{HSI08} represents intended contacts as spatial signals, linking semantic roles and body parts to candidate scene regions. GenZI~\cite{HSI09} distills visual-language interaction priors for zero-shot scene-aware synthesis; its image-based pose optimization is relevant as an interaction prior, although it does not by itself replace sequential text-conditioned motion generation. Diffusion Implicit Policy (DIP)~\cite{HSI10} separates interaction plausibility from the learned motion prior and optimizes an implicit policy during diffusion inference, reducing reliance on paired scene--motion data. SemGeoMo~\cite{HSI11} combines semantic and geometric guidance, illustrating how language-level action meaning can be coupled with local scene constraints. Sitcom-Crafter~\cite{HSI12} uses plot-level reasoning to organize actions around scene objects and events, extending grounding from a single command toward a sequence of related interactions.
+
+These methods progressively refine the conditioning signal from an action label to an entity, affordance, body part, and event. The remaining challenge is robust reference resolution in cluttered or unfamiliar scenes: expressions such as ``the chair beside the table'' require relational grounding, while an instruction such as ``lean on it, then walk around it'' requires maintaining entity identity across time. Such grounding should be evaluated separately from motion quality so that correct movement toward the wrong object is not counted as successful fine-grained control.
+
+\subsubsection{Fine-Grained Scene Representation and Perception}
+
+\begingroup
+\definecolor{FGstripe}{HTML}{FCF7EB}
+\definecolor{FGgroup}{HTML}{EDF0F2}
+\definecolor{FGink}{HTML}{25465B}
+\definecolor{FGline}{HTML}{A8B0B6}
+\newcommand{\FGsection}[2]{%
+  \addlinespace[1.5pt]
+  \rowcolor{FGgroup}\multicolumn{5}{@{\hspace{3pt}}l}{%
+    \sffamily\bfseries\textcolor{FGink}{#1:}\ #2}\\
+  \arrayrulecolor{FGline}\specialrule{0.35pt}{0pt}{0.8pt}\arrayrulecolor{black}%
+}
+\newcommand{\FGrow}[6]{\rowcolor{#1}#2 & #3 & #4 & #5 & #6\\}
+\newcommand{\FGdiv}{\arrayrulecolor{FGline}\specialrule{0.35pt}{0.8pt}{0.8pt}\arrayrulecolor{black}}
+\begin{table*}[!t]
+\centering
+\caption{Representative scene representations, perception methods, and datasets (Section~7.1.2).}
+\label{tab:hsi-representation}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.43cm}>{\centering\arraybackslash}p{1.01cm}>{\centering\arraybackslash}p{2.64cm}>{\raggedright\arraybackslash}p{3.88cm}>{\raggedright\arraybackslash}p{4.44cm}@{}}
+\toprule
+\textbf{Method (Ref.)} & \textbf{Year} & \textbf{Venue} & \textbf{Generative Model} & \textbf{Dataset} \\
+\midrule
+\FGsection{Sec.~7.1.2}{Fine-Grained Scene Representation and Perception}
+\FGrow{white}{HOSIG~\cite{HSI13}}{2026}{AAAI}{Hierarchical Diffusion}{TRUMANS}
+\FGrow{FGstripe}{SSOMotion~\cite{HSI14}}{2026}{AAAI}{Diffusion}{TRUMANS}
+\FGrow{white}{Uni-Inter~\cite{HSI15}}{2025}{SIGGRAPH Asia}{Diffusion}{TRUMANS}
+\FGrow{FGstripe}{SceMoS~\cite{HSI16}}{2026}{CVPR}{VQ + Diffusion (BEV)}{TRUMANS}
+\FGrow{white}{TRUMANS~\cite{HSI17}}{2024}{CVPR}{Dataset}{TRUMANS}
+\FGrow{FGstripe}{CIMI4D~\cite{HSI18}}{2023}{CVPR}{Dataset}{CIMI4D}
+\FGrow{white}{MOB~\cite{HSI19}}{2024}{ECCV}{Diffusion + Occupancy}{PROX/TRUMANS}
+\FGrow{FGstripe}{SceneMI~\cite{HSI20}}{2025}{ICCV}{Diffusion}{GIMO}
+\FGrow{white}{COINS~\cite{HSI21}}{2022}{ECCV}{Diffusion}{PROX}
+\FGrow{FGstripe}{UniHSI~\cite{HSI22}}{2024}{ICLR}{Diffusion + Contact Chain}{PROX}
+\FGrow{white}{HSI-GPT~\cite{HSI23}}{2025}{CVPR}{VQ + LLM}{HUMANISE/TRUMANS}
+\FGrow{FGstripe}{HSI-GPT2~\cite{HSI24}}{2026}{CVPR}{VQ + LLM + Diffusion Refinement}{HUMANISE/TRUMANS}
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}
+\endgroup
+
+Scene representations determine which geometric and semantic details remain accessible to a motion generator. HOSIG~\cite{HSI13} uses hierarchical scene perception to connect global layout, object instances, and contact surfaces. SSOMotion~\cite{HSI14} encodes semantic occupancy to expose where motion is traversable and where interactions are plausible. Uni-Inter~\cite{HSI15} represents scene entities and spatial regions in a shared interaction volume, providing a common basis for scene--motion dependencies. SceMoS~\cite{HSI16} uses geometry-grounded tokens with a bird's-eye-view representation, balancing broad layout context with local geometric detail.
+
+Datasets are also part of the representational foundation. TRUMANS~\cite{HSI17} scales up dynamic human--scene interaction capture across scenes, while CIMI4D~\cite{HSI18} provides multimodal climbing interactions with reconstructed scene geometry. These resources expose complementary structure: indoor navigation and object use on one hand, and sustained body--environment contact on the other. MOB~\cite{HSI19} studies scene occupancy as a constraint on interaction motion. SceneMI~\cite{HSI20} uses scene context for motion in-betweening, and COINS~\cite{HSI21} represents interactions through compositional object, action, and relation semantics. UniHSI~\cite{HSI22} organizes interaction reasoning as a sequence of contact decisions. HSI-GPT~\cite{HSI23} and HSI-GPT2~\cite{HSI24} explore unified scene--motion--language modeling, with the latter adding dual-granularity motion tokens and diffusion refinement.
+
+The design trade-off is between compact global context and precise local constraints. Voxel or occupancy representations can expose free space and collision regions, but fine resolution is expensive; object-centric or token representations are efficient, but may omit surface details needed for a hand, foot, or torso to make stable contact. A useful fine-grained representation should preserve object identity, support geometry, traversability, and body-part-specific contact opportunities while remaining tractable over long sequences. Table~\ref{tab:hsi-grounding} summarizes grounding and scene representation methods.
+
+\subsection{Fine-Grained Human--Scene Interaction Modeling}
+
+Once the relevant entities and scene structure have been identified, the generator must produce a sequence that fits the environment. This involves both global motion--where to move and in what order--and local interaction--which body parts contact which surfaces, and whether those contacts are physically sustainable. Spatial planning and contact modeling are therefore complementary: a collision-free path can end in an unstable pose, while a plausible final contact can still be reached through an impossible trajectory.
+
+\subsubsection{Human--Scene Spatial-Relation Modeling}
+
+\begingroup
+\definecolor{FGstripe}{HTML}{FCF7EB}
+\definecolor{FGgroup}{HTML}{EDF0F2}
+\definecolor{FGink}{HTML}{25465B}
+\definecolor{FGline}{HTML}{A8B0B6}
+\newcommand{\FGsection}[2]{%
+  \addlinespace[1.5pt]
+  \rowcolor{FGgroup}\multicolumn{5}{@{\hspace{3pt}}l}{%
+    \sffamily\bfseries\textcolor{FGink}{#1:}\ #2}\\
+  \arrayrulecolor{FGline}\specialrule{0.35pt}{0pt}{0.8pt}\arrayrulecolor{black}%
+}
+\newcommand{\FGrow}[6]{\rowcolor{#1}#2 & #3 & #4 & #5 & #6\\}
+\newcommand{\FGdiv}{\arrayrulecolor{FGline}\specialrule{0.35pt}{0.8pt}{0.8pt}\arrayrulecolor{black}}
+\begin{table*}[!t]
+\centering
+\caption{Representative methods for human--scene spatial-relation modeling (Section~7.2.1).}
+\label{tab:hsi-spatial}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.43cm}>{\centering\arraybackslash}p{1.01cm}>{\centering\arraybackslash}p{2.64cm}>{\raggedright\arraybackslash}p{3.88cm}>{\raggedright\arraybackslash}p{4.44cm}@{}}
+\toprule
+\textbf{Method (Ref.)} & \textbf{Year} & \textbf{Venue} & \textbf{Generative Model} & \textbf{Dataset} \\
+\midrule
+\FGsection{Sec.~7.2.1}{Human--Scene Spatial-Relation Modeling}
+\FGrow{white}{LINGO~\cite{HSI25}}{2024}{SIGGRAPH Asia}{Autoregressive Diffusion}{LINGO}
+\FGrow{FGstripe}{GAMMA~\cite{HSI26}}{2022}{CVPR}{Conditional VAE}{PROX}
+\FGrow{white}{Mir et al~\cite{HSI27}}{2024}{3DV}{Diffusion}{PROX}
+\FGrow{FGstripe}{Wang et al~\cite{HSI28}}{2022}{CVPR}{Diffusion}{PROX}
+\FGrow{white}{Purposer~\cite{HSI29}}{2024}{3DV}{Diffusion}{PROX}
+\FGrow{FGstripe}{SceneDiffuser~\cite{HSI30}}{2023}{CVPR}{Diffusion (Planning)}{PROX}
+\FGrow{white}{DIMOS~\cite{HSI31}}{2023}{ICCV}{Diffusion}{PROX}
+\FGrow{FGstripe}{LAMA~\cite{HSI32}}{2023}{ICCV}{Diffusion}{PROX}
+\FGrow{white}{InterScene~\cite{HSI33}}{2024}{3DV}{Diffusion + Collision Constraints}{PROX}
+\FGrow{FGstripe}{InfBaGel~\cite{HSI34}}{2026}{ICLR}{Diffusion + Iterative Refinement}{TRUMANS}
+\FGrow{white}{PSI~\cite{HSI35}}{2020}{CVPR}{Conditional VAE}{PROX}
+\FGrow{FGstripe}{NSM~\cite{HSI36}}{2019}{SIGGRAPH Asia}{Neural State Machine}{Self-Collected Dataset}
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}
+\endgroup
+
+Spatial-relation methods coordinate root trajectory, body orientation, target selection, and obstacle avoidance. LINGO~\cite{HSI25} combines scene-aware autoregressive generation with staged planning, while GAMMA~\cite{HSI26} formulates motion in a scene as goal-directed navigation. Mir \textit{et al.}~\cite{HSI27} use object-centered coordinates to reduce drift in continuous scene-aware motion. Wang \textit{et al.}~\cite{HSI28} decompose scene-aware synthesis into interaction choice, route selection, and motion realization, making distinct sources of variation explicit. Purposer~\cite{HSI29} conditions synthesis on scene context and motion history, and SceneDiffuser~\cite{HSI30} unifies generation, optimization, and planning in a 3D scene representation.
+
+DIMOS~\cite{HSI31} generates diverse motions in indoor scenes, whereas LAMA~\cite{HSI32} separates locomotion, action, and manipulation into stages. InterScene~\cite{HSI33} uses scene collision constraints to reduce penetration during synthesis. InfBaGel~\cite{HSI34} iteratively updates scene-aware interactions, and PSI~\cite{HSI35} generates people positioned within a scene. The Neural State Machine (NSM)~\cite{HSI36} represents character--scene behavior as transitions among navigation, interaction, and object-use states. Together, these approaches show a shift from placing a motion sequence in a scene toward planning transitions between semantically meaningful spatial states.
+
+For fine-grained text-driven generation, the key issue is whether spatial constraints remain linked to the instruction over the full sequence. A model should preserve the intended target and route while also handling intermediate events such as turning, reaching, stepping around obstacles, or changing orientation before contact. Table~\ref{tab:hsi-spatial} summarizes representative spatial-relation methods.
+
+\subsubsection{Contact and Physical Consistency}
+
+\begingroup
+\definecolor{FGstripe}{HTML}{FCF7EB}
+\definecolor{FGgroup}{HTML}{EDF0F2}
+\definecolor{FGink}{HTML}{25465B}
+\definecolor{FGline}{HTML}{A8B0B6}
+\newcommand{\FGsection}[2]{%
+  \addlinespace[1.5pt]
+  \rowcolor{FGgroup}\multicolumn{5}{@{\hspace{3pt}}l}{%
+    \sffamily\bfseries\textcolor{FGink}{#1:}\ #2}\\
+  \arrayrulecolor{FGline}\specialrule{0.35pt}{0pt}{0.8pt}\arrayrulecolor{black}%
+}
+\newcommand{\FGrow}[6]{\rowcolor{#1}#2 & #3 & #4 & #5 & #6\\}
+\newcommand{\FGdiv}{\arrayrulecolor{FGline}\specialrule{0.35pt}{0.8pt}{0.8pt}\arrayrulecolor{black}}
+\begin{table*}[!t]
+\centering
+\caption{Representative methods for human--scene contact and physical consistency (Section~7.2.2).}
+\label{tab:hsi-contact}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.43cm}>{\centering\arraybackslash}p{1.01cm}>{\centering\arraybackslash}p{2.64cm}>{\raggedright\arraybackslash}p{3.88cm}>{\raggedright\arraybackslash}p{4.44cm}@{}}
+\toprule
+\textbf{Method (Ref.)} & \textbf{Year} & \textbf{Venue} & \textbf{Generative Model} & \textbf{Dataset} \\
+\midrule
+\FGsection{Sec.~7.2.2}{Contact and Physical Consistency}
+\FGrow{white}{Synthesizing Physical~\cite{HSI37}}{2023}{SIGGRAPH}{Physics Simulation + Diffusion}{Self-Collected Dataset}
+\FGrow{FGstripe}{InterPhys~\cite{HSI38}}{2026}{arXiv}{Diffusion + Soft Physics Constraints}{TRUMANS}
+\FGrow{white}{DWM~\cite{HSI39}}{2026}{CVPR}{Video Diffusion}{TRUMANS}
+\FGrow{FGstripe}{TOHO~\cite{HSI40}}{2024}{WACV}{Implicit Neural Field}{PROX}
+\FGrow{white}{InteractMove~\cite{HSI41}}{2025}{ACM MM}{Diffusion + Object Dynamics}{HUMANISE}
+\FGrow{FGstripe}{TokenHSI~\cite{HSI42}}{2025}{CVPR}{VQ + LLM}{TRUMANS}
+\FGrow{white}{Teshima~\cite{HSI43}}{2025}{IEEE Access}{Diffusion}{PROX}
+\FGrow{FGstripe}{AutoHSI~\cite{HSI44}}{2023}{ACM MM}{IK + Contact Estimation}{PROX}
+\FGrow{white}{FantasyHSI~\cite{HSI45}}{2026}{AAAI}{Video Diffusion + Multi-Agent Framework}{TRUMANS}
+\FGrow{FGstripe}{Populate-A-Scene~\cite{HSI46}}{2025}{arXiv}{Video Diffusion}{PROX}
+\FGrow{white}{GenHSI~\cite{HSI47}}{2026}{WACV}{Training-Free Diffusion}{PROX}
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{3pt}
+\begin{minipage}{\textwidth}\footnotesize \emph{Note:} Fine-grained dimensions correspond to Sections~7.1.1, 7.1.2, 7.2.1, and 7.2.2. A slash indicates multiple datasets as listed in the supplied source table. Model descriptions are translated from that table.\end{minipage}
+\end{table*}
+\endgroup
+
+Contact-aware generation must align body surfaces with scene geometry while avoiding penetration, slipping, and unsupported poses. Physics-based character--scene synthesis~\cite{HSI37} incorporates simulation to improve the plausibility of environmental interactions. InterPhys~\cite{HSI38} models forces across human--object and human--scene contacts together with internal dynamics. Dexterous World Models (DWM)~\cite{HSI39} predicts scene changes from action-conditioned video; it is a useful adjacent line for modeling consequences of contact, although video prediction alone is distinct from generating a 3D motion sequence. TOHO~\cite{HSI40} uses implicit neural representations for task-oriented interaction geometry, and InteractMove~\cite{HSI41} jointly considers human motion and movable-object dynamics.
+
+TokenHSI~\cite{HSI42} represents physical interaction tasks with structured tokens, including contact and force-related information. Teshima \textit{et al.}~\cite{HSI43} disentangle action from scene to support diverse text-guided synthesis. AutoHSI~\cite{HSI44} estimates contact and adapts motion to scene geometry, addressing retargeting across environments. FantasyHSI~\cite{HSI45}, Populate-A-Scene~\cite{HSI46}, and GenHSI~\cite{HSI47} explore video-generation-centered or training-free approaches to scene interaction. These works provide useful priors for contact semantics and scene affordance, but their video outputs should not be conflated with temporally parameterized 3D motion unless the motion representation and sequence-level control are explicitly recovered.
+
+A fine-grained contact model should specify the interacting body part, target surface, onset and release times, and the force or support relation where relevant. Current approaches typically address subsets of these factors. Physical simulation offers stronger feasibility signals but increases computational cost; learned contact fields and tokens are more flexible, but can produce plausible-looking yet unstable support. Evaluation should therefore combine contact precision and duration with penetration, balance, object motion, and language-to-contact alignment. Table~\ref{tab:hsi-contact} summarizes this group.
+
+In summary, fine-grained HSI generation connects language grounding, scene representation, spatial planning, and physical contact. Progress has moved from conditioning on coarse scene context toward object- and affordance-level grounding, structured scene encodings, and explicit contact or physics signals. Important open problems include grounding instructions in previously unseen scenes, sustaining contact through long sequences, handling movable and articulated scene objects, and balancing physical plausibility with generation speed. These challenges also motivate evaluation that measures object and affordance grounding, body-part-specific contact, path feasibility, penetration, support stability, temporal coherence, and text alignment together. In particular, benchmarks should distinguish sequential 3D motion generation from static pose fitting and video synthesis, while still allowing those neighboring tasks to contribute reusable scene and interaction priors.

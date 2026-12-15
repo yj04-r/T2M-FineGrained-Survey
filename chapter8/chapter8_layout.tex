@@ -1,0 +1,301 @@
+\section{Datasets and Evaluation Metrics}
+Datasets determine which motion structures, language conditions, and interaction events a model can learn; evaluation determines whether those details survive generation. For text-driven fine-grained motion, dataset scale alone is insufficient. The key questions are whether language aligns with motion, annotations resolve body parts and temporal structure, and contacts or spatial relations are represented at useful resolution. This section reviews resources for single-person motion, human--human interaction (HHI), human--object interaction (HOI), and human--scene interaction (HSI), then examines evaluation from overall quality to condition-specific and interaction-level fidelity.
+
+\subsection{Dataset Taxonomy and Selection}
+The resources fall into two complementary groups. General-purpose datasets provide broad action coverage, scale, or reusable motion priors, but many contain only class labels or no language. Fine-grained datasets add body-part descriptions, temporal events, contact, participant roles, object state, scene geometry, or synchronized modalities. A pose or action-recognition dataset may support pretraining without being a direct text-to-motion benchmark. The tables translate the supplied inventory; the discussion distinguishes direct language supervision from auxiliary data.
+
+\subsection{Single-Person Motion Datasets}
+\subsubsection{General-Purpose Resources}
+HumanML3D and KIT-ML are paired text--motion benchmarks. AMASS provides a unified motion-capture basis, and BABEL adds action labels and language annotations. Other general resources cover action categories, pose, in-the-wild capture, synthetic motion, and multimodal recordings. They broaden motion diversity and support transfer, but datasets with class labels or pose tracks alone are auxiliary to sequential text-conditioned generation. Table~\ref{tab:single-general} summarizes the inventory.
+\begingroup
+\definecolor{FGstripe}{HTML}{FCF7EB}
+\definecolor{FGgroup}{HTML}{EDF0F2}
+\definecolor{FGink}{HTML}{25465B}
+\definecolor{FGline}{HTML}{A8B0B6}
+\newcommand{\FGsection}[2]{%
+  \addlinespace[1.5pt]
+  \rowcolor{FGgroup}\multicolumn{6}{@{\hspace{3pt}}l}{%
+    \sffamily\bfseries\textcolor{FGink}{#1:}\ #2}\\
+  \arrayrulecolor{FGline}\specialrule{0.35pt}{0pt}{0.8pt}\arrayrulecolor{black}%
+}
+\newcommand{\FGrow}[7]{\rowcolor{#1}#2 & #3 & #4 & #5 & #6 & #7\\}
+\newcommand{\FGdiv}{\arrayrulecolor{FGline}\specialrule{0.35pt}{0.8pt}{0.8pt}\arrayrulecolor{black}}
+\begin{table*}[!t]
+\centering
+\caption{General-purpose single-person motion datasets.}
+\label{tab:single-general}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.28cm}>{\raggedright\arraybackslash}p{0.85cm}>{\raggedright\arraybackslash}p{1.92cm}>{\raggedright\arraybackslash}p{3.79cm}>{\raggedright\arraybackslash}p{2.59cm}>{\raggedright\arraybackslash}p{3.97cm}@{}}
+\toprule
+\textbf{Dataset} & \textbf{Year} & \textbf{Venue} & \textbf{Scale} & \textbf{Motion Representation} & \textbf{Text Annotation}\\
+\midrule
+\FGrow{white}{HumanML3D~\cite{Guo2022HumanML3D}}{2022}{CVPR}{14,616 sequences; 44,970 descriptions}{SMPL, 263D features}{Global descriptions}
+\FGrow{FGstripe}{KIT-ML~\cite{Plappert2016KITMotionLanguage}}{2016}{Big Data}{3,911 sequences; 6,278 descriptions}{SMPL}{Global descriptions}
+\FGrow{white}{AMASS~\cite{Mahmood2019AMASS}}{2019}{ICCV}{11,246 motion sequences}{SMPL}{No text (motion labels)}
+\FGrow{FGstripe}{BABEL~\cite{Punnakkal2021BABEL}}{2021}{CVPR}{60,000 action labels}{SMPL}{Action labels and natural language}
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}
+\endgroup
+
+\subsubsection{Fine-Grained Single-Person Resources}
+Fine-grained resources enrich supervision along body-part, pose, style, and temporal axes. Motion-X captures face and hand articulation; PoseScript aligns language to pose details; dance and co-speech datasets expose timing between movement and audio or text; hand datasets preserve finger structure. Other corpora add pressure, sign language, exercise instructions, or part-level temporal descriptions. Their value depends on annotation synchronization and whether the target is 3D motion rather than image pose alone. See Table~\ref{tab:single-fine}.
+\begingroup
+\definecolor{FGstripe}{HTML}{FCF7EB}
+\definecolor{FGgroup}{HTML}{EDF0F2}
+\definecolor{FGink}{HTML}{25465B}
+\definecolor{FGline}{HTML}{A8B0B6}
+\newcommand{\FGsection}[2]{%
+  \addlinespace[1.5pt]
+  \rowcolor{FGgroup}\multicolumn{6}{@{\hspace{3pt}}l}{%
+    \sffamily\bfseries\textcolor{FGink}{#1:}\ #2}\\
+  \arrayrulecolor{FGline}\specialrule{0.35pt}{0pt}{0.8pt}\arrayrulecolor{black}%
+}
+\newcommand{\FGrow}[7]{\rowcolor{#1}#2 & #3 & #4 & #5 & #6 & #7\\}
+\newcommand{\FGdiv}{\arrayrulecolor{FGline}\specialrule{0.35pt}{0.8pt}{0.8pt}\arrayrulecolor{black}}
+\begin{table*}[!t]
+\centering
+\caption{Fine-grained single-person datasets and annotation focus.}
+\label{tab:single-fine}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.28cm}>{\raggedright\arraybackslash}p{0.85cm}>{\raggedright\arraybackslash}p{1.92cm}>{\raggedright\arraybackslash}p{3.79cm}>{\raggedright\arraybackslash}p{2.59cm}>{\raggedright\arraybackslash}p{3.97cm}@{}}
+\toprule
+\textbf{Dataset} & \textbf{Year} & \textbf{Venue} & \textbf{Scale} & \textbf{Motion Representation} & \textbf{Fine-Grained Detail}\\
+\midrule
+\FGrow{white}{Motion-X~\cite{Lin2023MotionX}}{2023}{NeurIPS}{81,100 sequences; 15.6M frames}{SMPL-X (face, hands, body)}{Whole-body part labels and frame-level pose descriptions}
+\FGrow{FGstripe}{PoseScript~\cite{Delmas2022PoseScript}}{2022}{ECCV}{5,278 pose--text pairs}{SMPL}{Pose-level language and pose alignment}
+\FGrow{white}{FineDance~\cite{Li2023FineDance}}{2023}{ICCV}{16.7 h of dance}{SMPL-X (whole body)}{Temporally annotated choreography}
+\FGrow{FGstripe}{InterHand2.6M~\cite{Moon2020InterHand26M}}{2020}{ICCV}{2.6M frames}{MANO (hands)}{Finger-joint motion and contact labels}
+\FGrow{white}{FineMotion~\cite{Wu2025FineMotion}}{2025}{—}{442K fragments (fine-grained editing)}{SMPL}{Part-level spatial and temporal text labels}
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}
+\endgroup
+
+\subsection{Human--Human Interaction Datasets}
+\subsubsection{General-Purpose HHI Resources}
+HHI data must capture roles, relative geometry, response timing, and contact, rather than two independent motion streams. InterHuman and Inter-X provide paired sequences and language, with Inter-X adding part-level descriptions and hand detail. Other resources cover combat, conversation, social behavior, and multi-person scenes, often with skeleton or mesh annotations but limited language. Table~\ref{tab:hhi-general} lists general-purpose resources.
+\begingroup
+\definecolor{FGstripe}{HTML}{FCF7EB}
+\definecolor{FGgroup}{HTML}{EDF0F2}
+\definecolor{FGink}{HTML}{25465B}
+\definecolor{FGline}{HTML}{A8B0B6}
+\newcommand{\FGsection}[2]{%
+  \addlinespace[1.5pt]
+  \rowcolor{FGgroup}\multicolumn{6}{@{\hspace{3pt}}l}{%
+    \sffamily\bfseries\textcolor{FGink}{#1:}\ #2}\\
+  \arrayrulecolor{FGline}\specialrule{0.35pt}{0pt}{0.8pt}\arrayrulecolor{black}%
+}
+\newcommand{\FGrow}[7]{\rowcolor{#1}#2 & #3 & #4 & #5 & #6 & #7\\}
+\newcommand{\FGdiv}{\arrayrulecolor{FGline}\specialrule{0.35pt}{0.8pt}{0.8pt}\arrayrulecolor{black}}
+\begin{table*}[!t]
+\centering
+\caption{General-purpose human--human interaction datasets.}
+\label{tab:hhi-general}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.28cm}>{\raggedright\arraybackslash}p{0.85cm}>{\raggedright\arraybackslash}p{1.92cm}>{\raggedright\arraybackslash}p{3.79cm}>{\raggedright\arraybackslash}p{2.59cm}>{\raggedright\arraybackslash}p{3.97cm}@{}}
+\toprule
+\textbf{Dataset} & \textbf{Year} & \textbf{Venue} & \textbf{Scale} & \textbf{Motion Representation} & \textbf{Text Annotation}\\
+\midrule
+\FGrow{white}{InterHuman~\cite{HHI11}}{2024}{IJCV}{107M frames; 16,756 descriptions}{SMPL}{Global text descriptions}
+\FGrow{FGstripe}{Inter-X~\cite{HHI38}}{2024}{CVPR}{11,000 sequences; 8.1M frames}{SMPL with hands}{34K part-level descriptions}
+\FGrow{white}{GTA Combat~\cite{Xu2023ActFormer}}{2023}{ICCV}{About 7,000 sequences; 2--5 people per sequence}{3D joints}{Action labels}
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}
+\endgroup
+
+\subsubsection{Fine-Grained HHI Resources}
+Fine-grained HHI annotations expose participant-specific actions, action--reaction pairs, contact regions, or synchronized speech, music, and body motion. Close-contact data support geometry and contact analysis; dance data emphasize synchronization; egocentric data add task-level human--object--human relations. Image and video collections provide interaction cues but differ from 3D motion benchmarks unless coherent motion and language are both available. See Table~\ref{tab:hhi-fine}.
+\begingroup
+\definecolor{FGstripe}{HTML}{FCF7EB}
+\definecolor{FGgroup}{HTML}{EDF0F2}
+\definecolor{FGink}{HTML}{25465B}
+\definecolor{FGline}{HTML}{A8B0B6}
+\newcommand{\FGsection}[2]{%
+  \addlinespace[1.5pt]
+  \rowcolor{FGgroup}\multicolumn{5}{@{\hspace{3pt}}l}{%
+    \sffamily\bfseries\textcolor{FGink}{#1:}\ #2}\\
+  \arrayrulecolor{FGline}\specialrule{0.35pt}{0pt}{0.8pt}\arrayrulecolor{black}%
+}
+\newcommand{\FGrow}[6]{\rowcolor{#1}#2 & #3 & #4 & #5 & #6\\}
+\newcommand{\FGdiv}{\arrayrulecolor{FGline}\specialrule{0.35pt}{0.8pt}{0.8pt}\arrayrulecolor{black}}
+\begin{table*}[!t]
+\centering
+\caption{Fine-grained human--human interaction datasets.}
+\label{tab:hhi-fine}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.33cm}>{\raggedright\arraybackslash}p{0.90cm}>{\raggedright\arraybackslash}p{1.97cm}>{\raggedright\arraybackslash}p{5.10cm}>{\raggedright\arraybackslash}p{5.10cm}@{}}
+\toprule
+\textbf{Dataset} & \textbf{Year} & \textbf{Venue} & \textbf{Scale} & \textbf{Fine-Grained Detail}\\
+\midrule
+\FGrow{white}{InterAct~\cite{Ho2025InterAct}}{2025}{SCA}{241 long sequences}{Synchronized speech, body, and face capture}
+\FGrow{FGstripe}{CORE4D~\cite{HHI39}}{2025}{CVPR}{11K collaborative sequences}{Human--object--human collaborative interactions}
+\FGrow{white}{Hi4D~\cite{HHI45}}{2023}{CVPR}{20 dyads; 100 sequences; 11K+ frames}{4D geometry and contact labels for close interaction}
+\FGrow{FGstripe}{CHI3D~\cite{Fieraru2020CHI3D}}{2020}{CVPR}{1,600 sequences; 8 interaction types}{Dyadic contact labels}
+\FGrow{white}{ReMoCap~\cite{Ghosh2024ReMoS}}{2024}{ECCV}{2 h of motion capture}{Paired dance/fight actions and reactions}
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}
+\endgroup
+
+\subsection{Human--Object Interaction Datasets}
+\subsubsection{General-Purpose HOI Resources}
+HOI benchmarks vary in whole-body versus hand-only coverage, rigid versus articulated objects, and whether object pose and contact accompany motion. GRAB, HOI4D, BEHAVE, DexYCB, OakInk, and related datasets cover grasping, manipulation, object tracking, and multi-object actions. Fine-grained generation requires object identity and geometry to align with action language, with contact timing and object state preserved. Table~\ref{tab:hoi-general} summarizes the resources.
+\begingroup
+\definecolor{FGstripe}{HTML}{FCF7EB}
+\definecolor{FGgroup}{HTML}{EDF0F2}
+\definecolor{FGink}{HTML}{25465B}
+\definecolor{FGline}{HTML}{A8B0B6}
+\newcommand{\FGsection}[2]{%
+  \addlinespace[1.5pt]
+  \rowcolor{FGgroup}\multicolumn{6}{@{\hspace{3pt}}l}{%
+    \sffamily\bfseries\textcolor{FGink}{#1:}\ #2}\\
+  \arrayrulecolor{FGline}\specialrule{0.35pt}{0pt}{0.8pt}\arrayrulecolor{black}%
+}
+\newcommand{\FGrow}[7]{\rowcolor{#1}#2 & #3 & #4 & #5 & #6 & #7\\}
+\newcommand{\FGdiv}{\arrayrulecolor{FGline}\specialrule{0.35pt}{0.8pt}{0.8pt}\arrayrulecolor{black}}
+\begin{table*}[!t]
+\centering
+\caption{General-purpose human--object interaction datasets.}
+\label{tab:hoi-general}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.28cm}>{\raggedright\arraybackslash}p{0.85cm}>{\raggedright\arraybackslash}p{1.92cm}>{\raggedright\arraybackslash}p{3.79cm}>{\raggedright\arraybackslash}p{2.59cm}>{\raggedright\arraybackslash}p{3.97cm}@{}}
+\toprule
+\textbf{Dataset} & \textbf{Year} & \textbf{Venue} & \textbf{Scale} & \textbf{Object Type} & \textbf{Annotation}\\
+\midrule
+\FGrow{white}{GRAB~\cite{HOI41}}{2020}{CVPR}{1.3K sequences; 51 objects}{Everyday objects}{Whole-body grasping and hand--object contact}
+\FGrow{FGstripe}{HOI4D~\cite{HOI42}}{2022}{CVPR}{2.4M frames; 4,000+ segments; 800+ object instances}{Category-level objects}{4D interaction and object segmentation}
+\FGrow{white}{BEHAVE~\cite{HOI45}}{2022}{CVPR}{15K frames; 20 objects}{Everyday objects}{RGB-D and contact labels}
+\FGrow{FGstripe}{DexYCB~\cite{HOI44}}{2021}{CVPR}{582K frames; 10 participants; 20 objects}{Everyday objects}{6D object pose and hand pose}
+\FGrow{white}{HIMO~\cite{Lv2024HIMO}}{2024}{ECCV}{3,376 sequences; 4.08M frames; 53 objects}{Household objects}{Simultaneous whole-body interaction with multiple objects}
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}
+\endgroup
+
+\subsubsection{Fine-Grained HOI Resources}
+Fine-grained HOI datasets focus on articulated objects, bimanual coordination, sequential manipulation, sitting contact, force response, or semantic contact labels. These signals encode which body part contacts which object part, when contact begins or ends, and how object state changes. Table~\ref{tab:hoi-fine} lists representative resources.
+\begingroup
+\definecolor{FGstripe}{HTML}{FCF7EB}
+\definecolor{FGgroup}{HTML}{EDF0F2}
+\definecolor{FGink}{HTML}{25465B}
+\definecolor{FGline}{HTML}{A8B0B6}
+\newcommand{\FGsection}[2]{%
+  \addlinespace[1.5pt]
+  \rowcolor{FGgroup}\multicolumn{5}{@{\hspace{3pt}}l}{%
+    \sffamily\bfseries\textcolor{FGink}{#1:}\ #2}\\
+  \arrayrulecolor{FGline}\specialrule{0.35pt}{0pt}{0.8pt}\arrayrulecolor{black}%
+}
+\newcommand{\FGrow}[6]{\rowcolor{#1}#2 & #3 & #4 & #5 & #6\\}
+\newcommand{\FGdiv}{\arrayrulecolor{FGline}\specialrule{0.35pt}{0.8pt}{0.8pt}\arrayrulecolor{black}}
+\begin{table*}[!t]
+\centering
+\caption{Fine-grained human--object interaction datasets.}
+\label{tab:hoi-fine}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.33cm}>{\raggedright\arraybackslash}p{0.90cm}>{\raggedright\arraybackslash}p{1.97cm}>{\raggedright\arraybackslash}p{5.10cm}>{\raggedright\arraybackslash}p{5.10cm}@{}}
+\toprule
+\textbf{Dataset} & \textbf{Year} & \textbf{Venue} & \textbf{Scale} & \textbf{Fine-Grained Detail}\\
+\midrule
+\FGrow{white}{CHAIRS~\cite{HOI38}}{2023}{ICCV}{16.2 h; 81 articulated objects}{Joint articulated-object state and contact modeling}
+\FGrow{FGstripe}{ARCTIC~\cite{HOI46}}{2023}{CVPR}{2.1M frames; 339 sequences; 11 articulated objects}{Bimanual coordination, articulated-object state, and contact}
+\FGrow{white}{ParaHome~\cite{HOI39}}{2025}{CVPR}{38 participants; 486 min}{Sequential multi-object manipulation and dexterous hands}
+\FGrow{FGstripe}{Semantic-HOI (F-HOI)~\cite{HOI09}}{2024}{ECCV}{20K+ interaction-state/text pairs}{Body-part semantic and contact labels}
+\FGrow{white}{FORCE~\cite{Zhang2025FORCE}}{2024}{---}{450 sequences; 8 real objects}{Explicit force--response signals}
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}
+\endgroup
+
+\subsection{Human--Scene Interaction Datasets}
+\subsubsection{General-Purpose HSI Resources}
+HSI datasets combine human motion with scene layout, object placement, or environmental context. PROX, HUMANISE, and GIMO illustrate scene-aware motion and language alignment; RICH, EgoBody, SLOPER4D, and related data contribute contact, egocentric, or outdoor geometry. Scene geometry without language is useful for scene-conditioned learning but cannot directly measure instruction grounding. Table~\ref{tab:hsi-general} summarizes both general-purpose and fine-grained resources.
+\begingroup
+\definecolor{FGstripe}{HTML}{FCF7EB}
+\definecolor{FGgroup}{HTML}{EDF0F2}
+\definecolor{FGink}{HTML}{25465B}
+\definecolor{FGline}{HTML}{A8B0B6}
+\newcommand{\FGsection}[2]{%
+  \addlinespace[1.5pt]
+  \rowcolor{FGgroup}\multicolumn{5}{@{\hspace{3pt}}l}{%
+    \sffamily\bfseries\textcolor{FGink}{#1:}\ #2}\\
+  \arrayrulecolor{FGline}\specialrule{0.35pt}{0pt}{0.8pt}\arrayrulecolor{black}%
+}
+\newcommand{\FGrow}[6]{\rowcolor{#1}#2 & #3 & #4 & #5 & #6\\}
+\newcommand{\FGdiv}{\arrayrulecolor{FGline}\specialrule{0.35pt}{0.8pt}{0.8pt}\arrayrulecolor{black}}
+\begin{table*}[!t]
+\centering
+\caption{General and fine-grained human--scene interaction datasets.}
+\label{tab:hsi-general}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.24cm}>{\centering\arraybackslash}p{0.86cm}>{\centering\arraybackslash}p{1.89cm}>{\raggedright\arraybackslash}p{3.79cm}>{\raggedright\arraybackslash}p{6.62cm}@{}}
+\toprule
+\textbf{Dataset} & \textbf{Year} & \textbf{Venue} & \textbf{Scale} & \textbf{Annotation / Fine-Grained Detail}\\
+\midrule
+\FGrow{white}{PROX~\cite{Hassan2019PROX}}{2019}{ICCV}{12 indoor scenes}{Scene meshes and human motion}
+\FGrow{FGstripe}{HUMANISE~\cite{Wang2022HUMANISE}}{2022}{NeurIPS}{About 19,000 motion sequences}{Language--scene--motion alignment}
+\FGrow{white}{GIMO~\cite{Zheng2022GIMO}}{2022}{ECCV}{129K frames; 11 participants; 217 trajectories; 19 scenes}{Gaze, pose, and scene}
+\FGrow{FGstripe}{RICH~\cite{Huang2022RICH}}{2022}{CVPR}{60 sequences; 20 participants; 49 scenes}{Vertex-level human--scene contact}
+\FGrow{white}{LaserHuman~\cite{Cong2024LaserHuman}}{2024}{—}{11 scenes; 3,374 sequences; 12,303 descriptions}{Language labels and dynamic scenes}
+\FGrow{FGstripe}{TRUMANS~\cite{Jiang2024TRUMANS}}{2024}{CVPR}{15 h; 100 scenes}{Part-level object-dynamics labels}
+\FGrow{white}{CIMI4D~\cite{Yin2023CIMI4D}}{2023}{CVPR}{180K frames; 42 climbing sequences}{Precise hand and foot contact locations}
+\FGrow{FGstripe}{LINGO~\cite{Jiang2024LINGO}}{2024}{SIGGRAPH Asia}{16 h; 120 scenes}{Stepwise interaction labels for scene objects}
+\FGrow{white}{CIRCLE~\cite{Araujo2023CIRCLE}}{2023}{CVPR}{500+ reaching sequences; 9 scenes}{Precise arm--scene contact locations}
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}
+\endgroup
+
+\subsubsection{Fine-Grained HSI Resources}
+Fine-grained HSI datasets add object dynamics, hand--foot contact, sequential interaction events, or arm--surface contact. TRUMANS and LINGO emphasize diverse scenes and interaction sequences; CIMI4D and CIRCLE provide detailed contact settings. These annotations help assess whether motion follows the requested route and makes the intended body--scene contact. See Table~\ref{tab:hsi-general}.
+
+
+
+\subsection{Evaluation Metrics}
+No single metric captures fine-grained motion generation. A useful protocol reports motion quality, diversity, condition alignment, and task-specific structural fidelity. Metrics should use consistent representations and test splits, with results stratified by scenario and annotation granularity.
+\subsubsection{Motion Quality and Physical Plausibility}
+Fr\'echet Inception Distance (FID) compares feature distributions of generated and reference motions:
+\begin{equation}
+\mathrm{FID}=\|\boldsymbol{\mu}_{r}-\boldsymbol{\mu}_{g}\|_2^2+\mathrm{Tr}\!\left(\boldsymbol{\Sigma}_{r}+\boldsymbol{\Sigma}_{g}-2(\boldsymbol{\Sigma}_{r}^{1/2}\boldsymbol{\Sigma}_{g}\boldsymbol{\Sigma}_{r}^{1/2})^{1/2}\right).
+\end{equation}
+FID is distribution-level and cannot verify an individual sample. Diversity should be reported separately; comparisons require a stated feature space and evaluation protocol~\cite{Guo2022HumanML3D}.
+\subsubsection{Condition Consistency}
+R-precision measures whether the matching text ranks among the top $K$ candidates under the standard text-to-motion retrieval protocol~\cite{Guo2022HumanML3D}:
+\begin{equation}\mathrm{R@K}=\frac{1}{M}\sum_{i=1}^{M}\mathbb{I}[\mathrm{rank}(\mathbf f_m^{(i)},\mathbf f_t^{(i)})\le K].\end{equation}
+Multimodal distance (MM Dist) measures text--motion feature distance, while retrieval reports ranking or hit rate. A pretrained classifier or cross-modal encoder can estimate semantic consistency. Sentence-level scores may miss the wrong hand, an omitted sub-action, or reversed event order. Fine-grained evaluation should parse body part, action, temporal relation, contact target, and spatial relation, then score each component.
+\subsubsection{Fine-Grained Interaction Metrics}
+Contact precision and recall compare predicted and reference contact sets; contact-aware annotations in datasets such as CHI3D, GRAB, and RICH provide examples of suitable supervision~\cite{Fieraru2020CHI3D,HOI41,Huang2022RICH}:
+\begin{equation}\mathrm{Precision}=\frac{|\widehat{C}\cap C|}{|\widehat{C}|},\qquad \mathrm{Recall}=\frac{|\widehat{C}\cap C|}{|C|}.\end{equation}
+Report these by body part and interaction pair, with contact F1 and onset/release timing. Penetration depth complements contact scores; body-part accuracy separates hands, feet, torso, and head. Text--body-part alignment checks whether a named body part performs the instruction. Trajectory accuracy compares the root path or goal to a specified route, and contact-duration distributions compare interaction timing. Temporal measures should report velocity, acceleration, or jerk directly rather than treating position error as smoothness.
+Metric choice must follow available annotations. Contact requires reliable labels or reconstructed geometry; trajectory accuracy requires a route or goal; body-part alignment requires part-specific language and motion labels. Reports should state representation, thresholds, normalization, feature encoder, sampling count, and whether measurements are paired or distributional.
+\subsection{Summary}
+Datasets have expanded from broad action and text--motion corpora toward resources exposing body-part semantics, roles, contact, object dynamics, scene geometry, and multimodal timing. The most useful resource is not necessarily the largest: fine-grained generation requires language to align with the exact motion event evaluated. Overall quality and text similarity do not establish local correctness. Evaluation should combine quality and diversity with body-part, temporal, contact, object or scene, and trajectory measures, separately reporting single-person, HHI, HOI, and HSI results.

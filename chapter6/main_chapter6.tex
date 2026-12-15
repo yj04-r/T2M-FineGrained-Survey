@@ -1,0 +1,37 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{xcolor}      % 新增：\definecolor（表格配色）
+\usepackage{colortbl}    % 新增：\rowcolor（表格行底色）
+\usepackage{adjustbox}   % 新增：max width=\textwidth
+\usepackage{tabularx}
+\usepackage{cite}
+\usepackage{hyperref}
+% ---- 浮动体参数：避免大表被甩成“整页浮动页”而上下留大空白 ----
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.92}
+\setcounter{topnumber}{3}
+\setcounter{dbltopnumber}{3}
+\setcounter{totalnumber}{4}
+\setlength{\textfloatsep}{12pt plus 3pt minus 3pt}
+\setlength{\dbltextfloatsep}{12pt plus 3pt minus 3pt}
+\makeatletter
+\setlength{\@fptop}{0pt}      % 万一仍需独立浮动页，也贴顶排版，不垂直居中
+\setlength{\@fpsep}{8pt plus 2fil}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+
+\begin{document}
+\title{Text-Driven Fine-Grained Human Motion Generation: A Survey}
+\author{Your Name}
+\maketitle
+\input{chapter6_layout}
+\clearpage
+\bibliographystyle{IEEEtran}
+\bibliography{chapter6_refs}
+\end{document}

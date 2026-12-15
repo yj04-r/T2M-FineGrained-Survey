@@ -1,0 +1,246 @@
+\section{Fine-Grained Human--Object Interaction Generation}
+
+Human--object interaction (HOI) generation synthesizes coordinated human and object motion from language, object geometry, and task intent. Unlike single-person motion generation, it must model two coupled motion streams and maintain semantic and physical consistency between them. Fine-grained control is reflected in details such as which hand or body part contacts an object, where contact occurs, how an articulated object moves, and when contact begins or changes. A sequence that resembles grasping at a global level may still fail an instruction if it uses the wrong hand, contacts an implausible surface, or violates the object trajectory.
+
+This chapter organizes HOI generation around two complementary questions: how fine-grained language and object properties become actionable generation conditions, and how physical constraints and explicit relations refine the generated interaction. The resulting taxonomy follows the survey's central concern with translating detailed language into controllable motion, extending the preceding discussion of body parts and temporal structure to contact, affordance, object motion, and coupled dynamics. Because HOI research also depends on physical and coordination mechanisms, this chapter includes complementary control methods where they clarify contact or dynamics, while distinguishing them from methods directly conditioned on text.
+
+\subsection{Fine-Grained Interaction Condition Control}
+
+Fine-grained HOI control begins by converting an instruction into variables that specify participants, body parts, contact targets, object motion, and temporal relations. Object geometry and affordance provide complementary information about which interactions are feasible.
+
+\subsubsection{Text Semantics and Interaction Intent}
+
+InterFusion \cite{HOI04} extracts pose-related geometric priors from text and uses local-global optimization to synthesize coherent 3D human-object scenes; it is a related text-conditioned interaction method whose output is scene-level. Verbs such as ``lift,'' ``push,'' and ``sit on'' imply different contact regions and object responses. ViHOI \cite{HOI01} supplements language with visual priors for typical human--object contacts, helping resolve details left implicit in text. InteractAnything \cite{HOI02} uses language-model feedback to parse object affordances and map open-ended instructions to interaction types and contact regions. Text2HOI \cite{HOI03} predicts contact probabilities as an intermediate representation, then uses them to guide a Transformer diffusion model for hand and body motion. This explicit language-to-contact-to-motion pathway makes the intended interaction more inspectable.
+
+HOIGPT \cite{HOI05} tokenizes language, hand state, and object state in a shared sequence model, capturing long-range temporal dependencies. OpenHOI \cite{HOI06} targets open-vocabulary hand--object interaction through multimodal language understanding. NL2Contact \cite{HOI07} predicts dense contact, including the involved fingers and object surface locations. InterDreamer \cite{HOI08} decomposes an instruction into human-action and object-motion components and jointly optimizes their consistency. F-HOI \cite{HOI09} aligns language with body parts and object components to support part-level conditioning. HOI-Diff \cite{HOI10} estimates affordance regions and uses them to guide separate human and object diffusion streams. HOI Animator \cite{HOI11} exchanges perceptual messages between the streams and models an implicit contact field during denoising.
+
+These methods move beyond global action labels toward explicit representations of contact, affordance, parts, and temporal state. Such intermediate signals improve controllability, although their reliability for unseen objects and compositional instructions remains a central challenge.
+
+
+
+
+
+
+
+\subsubsection{Object Geometry and Affordance}
+
+Object-side conditions encode shape, articulation, motion, and functional regions. CHOIS \cite{HOI12} uses object trajectories and key human poses as explicit controls. ROG \cite{HOI13} combines object geometry with the semantic person--object relation to guide orientation, distance, and contact. HOI-PAGE \cite{HOI14} represents part-level affordances as zero-shot guidance. AvatarGO \cite{HOI15} localizes contact-related body regions from text and projects them into 3D, then applies correspondence-aware motion optimization to redirect contact and reduce penetration.
+
+OMOMO \cite{HOI16} conditions whole-body manipulation on object motion and enforces hand-position constraints. Task-Oriented Human Grasp \cite{HOI17} combines context and task intent to generate task-appropriate grasps. InterPrior \cite{HOI18} uses interaction priors as control signals for physics-based HOI. ChainHOI \cite{HOI19} jointly encodes human and object kinematic chains, enabling joint-level control over which limb interacts with the object. GOAL \cite{HOI20} separates target grasp-pose generation from transition-motion synthesis, conditioning both stages on object geometry. Together, these approaches make object properties active control variables and link the human trajectory to feasible contact and object degrees of freedom.
+
+\begingroup
+\definecolor{FGstripe}{HTML}{FCF7EB}
+\definecolor{FGgroup}{HTML}{EDF0F2}
+\definecolor{FGink}{HTML}{25465B}
+\definecolor{FGline}{HTML}{A8B0B6}
+\newcommand{\FGsection}[2]{%
+  \addlinespace[1.5pt]
+  \rowcolor{FGgroup}\multicolumn{5}{@{\hspace{3pt}}l}{%
+    \sffamily\bfseries\textcolor{FGink}{#1:}\ #2}\\
+  \arrayrulecolor{FGline}\specialrule{0.35pt}{0pt}{0.8pt}\arrayrulecolor{black}%
+}
+\newcommand{\FGrow}[6]{\rowcolor{#1}#2 & #3 & #4 & #5 & #6\\}
+\newcommand{\FGdiv}{\arrayrulecolor{FGline}\specialrule{0.35pt}{0.8pt}{0.8pt}\arrayrulecolor{black}}
+\begin{table*}[!t]
+\centering
+\caption{Representative methods for fine-grained interaction condition control (Section~5.1): text semantics and interaction intent, object geometry, and affordance.}
+\label{tab:hoi-control}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.43cm}>{\centering\arraybackslash}p{1.01cm}>{\centering\arraybackslash}p{2.64cm}>{\raggedright\arraybackslash}p{3.88cm}>{\raggedright\arraybackslash}p{4.44cm}@{}}
+\toprule
+\textbf{Method (Ref.)} & \textbf{Year} & \textbf{Venue} & \textbf{Generative Model} & \textbf{Dataset} \\
+\midrule
+\FGsection{Sec.~5.1.1}{Text Semantics and Interaction Intent}
+\FGrow{white}{ViHOI~\cite{HOI01}}{2026}{CVPR}{Diffusion}{HumanML3D/KIT}
+\FGrow{FGstripe}{InteractAnything~\cite{HOI02}}{2025}{CVPR}{Diffusion + LLM}{HumanML3D/KIT}
+\FGrow{white}{Text2HOI~\cite{HOI03}}{2024}{CVPR}{VAE + Diffusion}{HumanML3D/KIT}
+\FGrow{FGstripe}{InterFusion~\cite{HOI04}}{2024}{ECCV}{Diffusion}{HumanML3D/KIT}
+\FGrow{white}{HOIGPT~\cite{HOI05}}{2025}{CVPR}{VQ + LLM}{HumanML3D/KIT}
+\FGrow{FGstripe}{OpenHOI~\cite{HOI06}}{2025}{NeurIPS}{MLLM + Diffusion}{HumanML3D/KIT}
+\FGrow{white}{NL2Contact~\cite{HOI07}}{2024}{ECCV}{Diffusion}{HumanML3D}
+\FGrow{FGstripe}{InterDreamer~\cite{HOI08}}{2024}{NeurIPS}{Diffusion}{HumanML3D/KIT}
+\FGrow{white}{F-HOI~\cite{HOI09}}{2024}{ECCV}{Diffusion}{HumanML3D/KIT}
+\FGrow{FGstripe}{HOI-Diff~\cite{HOI10}}{2024}{ECCV}{Diffusion + Affordance Prediction}{BEHAVE/OMOMO}
+\FGrow{white}{HOI Animator~\cite{HOI11}}{2024}{CVPR}{Diffusion + Contact Field}{HumanML3D}
+\FGsection{Sec.~5.1.2}{Object Geometry and Affordance}
+\FGrow{white}{CHOIS~\cite{HOI12}}{2024}{ECCV}{Diffusion}{HumanML3D}
+\FGrow{FGstripe}{ROG~\cite{HOI13}}{2025}{CVPR}{Diffusion + Guidance}{HumanML3D}
+\FGrow{white}{HOI-PAGE~\cite{HOI14}}{2026}{ICML}{Diffusion}{HumanML3D}
+\FGrow{FGstripe}{AvatarGO~\cite{HOI15}}{2025}{ICLR}{Diffusion + LLM}{HumanML3D}
+\FGrow{white}{OMOMO~\cite{HOI16}}{2023}{SIGGRAPH Asia}{Diffusion}{AMASS}
+\FGrow{FGstripe}{Task-Oriented Grasp~\cite{HOI17}}{2025}{ICCV}{Diffusion}{GRAB}
+\FGrow{white}{InterPrior~\cite{HOI18}}{2026}{CVPR}{Diffusion + Guidance}{HumanML3D}
+\FGrow{FGstripe}{ChainHOI~\cite{HOI19}}{2025}{CVPR}{VQ + Diffusion}{HumanML3D}
+\FGrow{white}{GOAL~\cite{HOI20}}{2022}{CVPR}{VAE + Network}{GRAB}
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}
+\endgroup
+
+
+
+
+
+
+\subsection{Fine-Grained Interaction Refinement}
+
+Conditions specify the intended interaction; refinement ensures that human and object trajectories satisfy local geometric and physical requirements. Methods in this area use contact-aware objectives, physics-based control, and explicit relational representations.
+
+\subsubsection{Dynamics and Physical Consistency}
+
+CG-HOI \cite{HOI21} predicts contact maps and uses them to guide joint diffusion of human and object motion. InterDiff \cite{HOI22} incorporates contact-distance and penetration penalties into physics-informed sampling. InterMimic \cite{HOI23} learns physics-based whole-body control using curriculum training and reinforcement learning to improve contact forces and hand and foot stability. MaMi-HOI \cite{HOI24} reinjects dense object detail to address the loss of local geometry during global motion generation.
+
+HOIDiNi \cite{HOI25} optimizes the latent noise of a pretrained diffusion model against differentiable interaction objectives, avoiding retraining. NIFTY \cite{HOI26} represents interaction and affordance with continuous neural fields that guide motion toward object surfaces. GIRAF \cite{HOI27} focuses on articulated objects, coordinating hand contact with object-joint motion. EJIM \cite{HOI28} explicitly models joint-level human--object features with a Mamba-based architecture. Their shared fine-grained objective is stable, correctly localized contact that respects geometry, articulation, and temporal transitions.
+
+
+
+
+
+
+
+
+
+\subsubsection{Explicit Modeling of Human--Object Relations}
+
+Explicit relation modeling treats the human, object, and interaction as coupled variables. TriDi \cite{HOI29} uses separate diffusion streams for human pose, object pose, and interaction relations, allowing the relation stream to constrain the other two. HGHOI \cite{HOI30} generates coarse relations in latent space and progressively refines both motion streams. OneHOI \cite{HOI31} uses a relational diffusion Transformer for image-based HOI generation and editing, while Hoi3DGen \cite{HOI32} creates textured 3D interaction meshes; these are related scene and asset generation approaches rather than temporal motion synthesis. MOCHI \cite{HOI33}, TeamHOI \cite{HOI34}, and CooHOI \cite{HOI35} address collaborative settings, coordinating multiple people around shared objects. HHOI \cite{HOI36} jointly models two people and an object; because its scope overlaps human--human interaction, it is included here where the shared object is central. InterAct \cite{HOI37} unifies human motion, object motion, and interaction categories, with contact and hand-pose correction to preserve consistency.
+
+\begingroup
+\definecolor{FGstripe}{HTML}{FCF7EB}
+\definecolor{FGgroup}{HTML}{EDF0F2}
+\definecolor{FGink}{HTML}{25465B}
+\definecolor{FGline}{HTML}{A8B0B6}
+\newcommand{\FGsection}[2]{%
+  \addlinespace[1.5pt]
+  \rowcolor{FGgroup}\multicolumn{5}{@{\hspace{3pt}}l}{%
+    \sffamily\bfseries\textcolor{FGink}{#1:}\ #2}\\
+  \arrayrulecolor{FGline}\specialrule{0.35pt}{0pt}{0.8pt}\arrayrulecolor{black}%
+}
+\newcommand{\FGrow}[6]{\rowcolor{#1}#2 & #3 & #4 & #5 & #6\\}
+\newcommand{\FGdiv}{\arrayrulecolor{FGline}\specialrule{0.35pt}{0.8pt}{0.8pt}\arrayrulecolor{black}}
+\begin{table*}[!t]
+\centering
+\caption{Representative methods for fine-grained interaction refinement (Section~5.2): physical consistency and explicit human--object relation modeling.}
+\label{tab:hoi-refinement}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.43cm}>{\centering\arraybackslash}p{1.01cm}>{\centering\arraybackslash}p{2.64cm}>{\raggedright\arraybackslash}p{3.88cm}>{\raggedright\arraybackslash}p{4.44cm}@{}}
+\toprule
+\textbf{Method (Ref.)} & \textbf{Year} & \textbf{Venue} & \textbf{Generative Model} & \textbf{Dataset} \\
+\midrule
+\FGsection{Sec.~5.2.1}{Dynamics and Physical Consistency}
+\FGrow{white}{CG-HOI~\cite{HOI21}}{2024}{CVPR}{Diffusion + Contact Guidance}{HumanML3D}
+\FGrow{FGstripe}{InterDiff~\cite{HOI22}}{2023}{ICCV}{Diffusion + Physics-Informed Guidance}{HumanML3D}
+\FGrow{white}{InterMimic~\cite{HOI23}}{2025}{CVPR}{Diffusion + RL}{HumanML3D}
+\FGrow{FGstripe}{MaMi-HOI~\cite{HOI24}}{2026}{ICML}{Diffusion}{HumanML3D}
+\FGrow{white}{HOIDiNi~\cite{HOI25}}{2026}{CVPRW}{Diffusion (Noise Optimization)}{HumanML3D}
+\FGrow{FGstripe}{NIFTY~\cite{HOI26}}{2024}{CVPR}{Diffusion + Neural Field}{HumanML3D}
+\FGrow{white}{GIRAF~\cite{HOI27}}{2026}{CVPRW}{Diffusion}{HumanML3D}
+\FGrow{FGstripe}{EJIM~\cite{HOI28}}{2025}{ICME}{Mamba}{HumanML3D}
+\FGsection{Sec.~5.2.2}{Explicit Modeling of Human--Object Relations}
+\FGrow{white}{TriDi~\cite{HOI29}}{2025}{ICCV}{Trilateral Diffusion}{AMASS}
+\FGrow{FGstripe}{HGHOI~\cite{HOI30}}{2023}{ICCV}{Hierarchical Diffusion}{HumanML3D}
+\FGrow{white}{OneHOI~\cite{HOI31}}{2026}{CVPR}{Relational Diffusion Transformer}{HumanML3D/KIT}
+\FGrow{FGstripe}{Hoi3DGen~\cite{HOI32}}{2026}{CVPR Findings}{Diffusion + 3D Mesh}{HumanML3D}
+\FGrow{white}{MOCHI~\cite{HOI33}}{2026}{SIGGRAPH TOG}{Diffusion}{HumanML3D}
+\FGrow{FGstripe}{TeamHOI~\cite{HOI34}}{2026}{CVPR}{Diffusion}{HumanML3D}
+\FGrow{white}{CooHOI~\cite{HOI35}}{2024}{NeurIPS}{Diffusion}{HumanML3D}
+\FGrow{FGstripe}{HHOI~\cite{HOI36}}{2025}{NeurIPS}{Diffusion}{HHOI Dataset}
+\FGrow{white}{InterAct~\cite{HOI37}}{2025}{CVPR}{Diffusion}{InterAct Dataset}
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}
+\endgroup
+
+
+
+
+
+Data and interaction-fusion choices determine which fine-grained properties can be represented and learned. Table~\ref{tab:hoi-data-fusion} summarizes representative datasets and fusion paradigms before discussing their roles.
+
+\begingroup
+\definecolor{FGstripe}{HTML}{FCF7EB}
+\definecolor{FGgroup}{HTML}{EDF0F2}
+\definecolor{FGink}{HTML}{25465B}
+\definecolor{FGline}{HTML}{A8B0B6}
+\newcommand{\FGsection}[2]{%
+  \addlinespace[1.5pt]
+  \rowcolor{FGgroup}\multicolumn{5}{@{\hspace{3pt}}l}{%
+    \sffamily\bfseries\textcolor{FGink}{#1:}\ #2}\\
+  \arrayrulecolor{FGline}\specialrule{0.35pt}{0pt}{0.8pt}\arrayrulecolor{black}%
+}
+\newcommand{\FGrow}[6]{\rowcolor{#1}#2 & #3 & #4 & #5 & #6\\}
+\newcommand{\FGdiv}{\arrayrulecolor{FGline}\specialrule{0.35pt}{0.8pt}{0.8pt}\arrayrulecolor{black}}
+\begin{table*}[!t]
+\centering
+\caption{Representative interaction datasets and complementary methods for fine-grained human--object motion generation.}
+\label{tab:hoi-data-fusion}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.43cm}>{\centering\arraybackslash}p{1.01cm}>{\centering\arraybackslash}p{2.64cm}>{\raggedright\arraybackslash}p{3.88cm}>{\raggedright\arraybackslash}p{4.44cm}@{}}
+\toprule
+\textbf{Method (Ref.)} & \textbf{Year} & \textbf{Venue} & \textbf{Generative Model} & \textbf{Dataset} \\
+\midrule
+\FGsection{Sec.~5.2.2}{Explicit Modeling of Human--Object Relations}
+\FGrow{white}{CHAIRS~\cite{HOI38}}{2023}{ICCV}{Dataset}{CHAIRS}
+\FGrow{FGstripe}{ParaHome~\cite{HOI39}}{2025}{CVPR}{Dataset}{ParaHome}
+\FGrow{white}{How Do I Do That~\cite{HOI40}}{2025}{CVPR}{Diffusion}{HumanML3D}
+\FGrow{FGstripe}{GRAB~\cite{HOI41}}{2020}{CVPR}{Dataset}{GRAB}
+\FGrow{white}{HOI4D~\cite{HOI42}}{2022}{CVPR}{Dataset}{HOI4D}
+\FGrow{FGstripe}{OakInk~\cite{HOI43}}{2022}{CVPR}{Dataset}{OakInk}
+\FGrow{white}{DexYCB~\cite{HOI44}}{2021}{CVPR}{Dataset}{DexYCB}
+\FGrow{FGstripe}{BEHAVE~\cite{HOI45}}{2022}{CVPR}{Dataset}{BEHAVE}
+\FGrow{white}{ARCTIC~\cite{HOI46}}{2023}{CVPR}{Dataset}{ARCTIC}
+\FGrow{FGstripe}{ContactPose~\cite{HOI47}}{2020}{CVPR}{Dataset}{ContactPose}
+\FGrow{white}{HOI-Dyn~\cite{HOI48}}{2025}{NeurIPS}{Diffusion + Dynamics}{HumanML3D}
+\FGrow{FGstripe}{ARDHOI~\cite{HOI49}}{2025}{AAAI}{Autoregressive Diffusion}{HumanML3D}
+\FGrow{white}{HOComp~\cite{HOI50}}{2025}{NeurIPS}{Diffusion}{HumanML3D}
+\FGrow{FGstripe}{SyncDiff~\cite{HOI51}}{2025}{ICCV}{Synchronized Diffusion}{HumanML3D}
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{3pt}
+\begin{minipage}{\textwidth}\footnotesize \emph{Note:} Fine-grained dimensions are Interaction Semantics (Section~5.1.1), Object Geometry (Section~5.1.2), Dynamics and Physics (Section~5.2.1), and Relation Modeling (Section~5.2.2). In the Dataset column, the slash character indicates multiple datasets used for training and evaluation; a plus sign indicates method-introduced or accompanying data. Diffusion broadly refers to DDPM-style continuous generation, including latent and guided diffusion; VQ denotes vector quantization, and AR denotes autoregression.\end{minipage}
+\end{table*}
+\endgroup
+
+Data representation determines which fine-grained properties can be learned and assessed. CHAIRS \cite{HOI38} provides full-body interaction with articulated objects and contact annotations. ParaHome \cite{HOI39} captures sequential and concurrent home activities with multi-view cameras and wearable sensors. How Do I Do That \cite{HOI40} derives hand motion and contact signals from everyday interaction videos. GRAB \cite{HOI41} represents whole-body grasping with SMPL-X and object-relative geometry. HOI4D \cite{HOI42} provides category-level egocentric 4D interactions with object and fine-grained annotations. OakInk \cite{HOI43} offers a broad hand--object interaction repository, while DexYCB \cite{HOI44} provides a multi-view RGB-D grasping benchmark. BEHAVE \cite{HOI45} contains whole-body interaction sequences with fitted body and object geometry. ARCTIC \cite{HOI46} focuses on bimanual manipulation of articulated objects, and ContactPose \cite{HOI47} pairs hand poses with object-contact annotations. These datasets differ in body coverage, object articulation, sensing setup, and contact granularity, shaping the control capabilities that can be learned.
+
+
+
+
+
+Interaction fusion determines how human, object, and relation streams communicate. HOI-Dyn \cite{HOI48} predicts interaction dynamics, including forces, velocities, and contact transitions, to condition motion diffusion; its dynamics mechanism also links it to physical refinement. ARDHOI \cite{HOI49} generates human and object motion autoregressively with diffusion, modeling long-range temporal dependencies. HOComp \cite{HOI50} combines generated human and object components through an interaction-aware image-composition module. SyncDiff \cite{HOI51} compresses multi-body interaction into a shared latent representation and synchronously denoises participants to preserve temporal consistency.
+
+
+
+
+
+
+
+
+
+The overview table retains the entries and classifications from the supplied source. Several listed works are adjacent to temporal motion generation: InterFusion synthesizes text-conditioned 3D interaction scenes; OneHOI generates and edits image-based HOI scenes; Hoi3DGen creates textured 3D interaction meshes; and HOComp performs human-centric image composition. Their relation and contact representations provide useful context, while their outputs differ from time-varying motion sequences.
+
+In summary, fine-grained HOI generation has progressed from global action conditioning toward explicit control of language intent, object affordance, contact, and coupled human--object dynamics. Key open problems include generalization to unseen objects and compositional instructions, precise coordination of hands with articulated objects, and balancing physical plausibility with motion diversity. Evaluation should move beyond global similarity to measure whether the correct body part contacts the intended object region at the right time while preserving whole-body coordination and feasible object motion.
+
+
+
+
+
+
+
+
+
+
+
+
+
