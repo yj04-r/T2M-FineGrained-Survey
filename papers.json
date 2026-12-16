@@ -1,0 +1,2751 @@
+[
+  {
+    "key": "Zhao2026ARDY",
+    "title": "ARDY: Autoregressive diffusion with hybrid representation for interactive human motion generation",
+    "authors": "Zhao, K. and Petrovich, M. and Zhang, H. and Wang, T. and Tang, S. and Rempe, D.",
+    "year": "2026",
+    "venue": "Proc. ACM SIGGRAPH",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4",
+      "chapter9"
+    ]
+  },
+  {
+    "key": "HHI09",
+    "title": "ARMS: Anchor-relational motion streaming for seamless solo-social motion transitions",
+    "authors": "H. Liu and Q. Yu and K. Fujiwara and H. Uchiyama and K. Kiyokawa",
+    "year": "2026",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI20",
+    "title": "Beyond mimicry: Learning whole-body human-humanoid interaction from human-human demonstrations",
+    "authors": "W.-J. Huang and Y.-Y. Zhang and Y.-L. Wei and Z.-W. Xia and J. Tan and Y.-M. Li and Z. Zhao and W.-S. Zheng",
+    "year": "2026",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6",
+      "chapter9"
+    ]
+  },
+  {
+    "key": "Yu2026CMDM",
+    "title": "Causal motion diffusion models for autoregressive motion generation",
+    "authors": "Yu, Q. and Watanabe, A. and Fujiwara, K.",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Sun2026CoMA",
+    "title": "CoMA: Compositional human motion generation with multi-modal agents",
+    "authors": "Sun, S. and De Araujo, G. and Xu, J. and Zhou, S. and Zhang, H. and Huang, Z. and You, C. and Xie, X.",
+    "year": "2026",
+    "venue": "Proc. AAAI Conf. Artif. Intell. (AAAI)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HHI31",
+    "title": "CoShMDM: Contact and shape-aware latent motion diffusion model for human interaction generation",
+    "authors": "A. A. Manjotho and T. T. Tewolde and R. A. Duma and Z. Niu",
+    "year": "2026",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HSI39",
+    "title": "Dexterous World Models",
+    "authors": "Kim, Byungjun and Kim, Taeksoo and Lee, Junyoung and Joo, Hanbyul",
+    "year": "2026",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HSI10",
+    "title": "Diffusion Implicit Policy for Unpaired Scene-Aware Motion Synthesis",
+    "authors": "Gong, Jingyu and Zhang, Chong and Liu, Fengqi and Fan, Ke and Zhou, Qianyu and Tan, Xin and Zhang, Zhizhong and Xie, Yuan",
+    "year": "2026",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "type": "article",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HHI30",
+    "title": "Disentangled hierarchical VAE for 3D human-human interaction generation",
+    "authors": "Z. Geng and Z. Hayder and B. Miao and J. Liu and W. Liu and A. Mian",
+    "year": "2026",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI37",
+    "title": "DyaDiT: A multi-modal diffusion transformer for socially favorable dyadic gesture generation",
+    "authors": "Y. Peng and J.-T. Song and S. Jung and R. Liu and H. Liu and X. Chu and R. Liu and E. Wu and H. Koike and K. Kitani",
+    "year": "2026",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "Siy2026EMA",
+    "title": "EMA: Effort metric attention for anatomical effort-guided human motion diffusion",
+    "authors": "Siy, J. and Liu, H. and Hirao, Y. and Perusquia-Hernandez, M. and Uchiyama, H. and Kiyokawa, K.",
+    "year": "2026",
+    "venue": "Proc. IEEE Int. Conf. Autom. Face Gesture Recognit. (FG)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Hong2026EventT2M",
+    "title": "Event-T2M: Event-level conditioning for complex text-to-motion synthesis",
+    "authors": "Hong, S.-E. and Seon, J. and Hwang, J. and Shin, J. and Kang, H.",
+    "year": "2026",
+    "venue": "Proc. Int. Conf. Learn. Represent. (ICLR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HSI45",
+    "title": "FantasyHSI: Video-Generation-Centric 4D Human Synthesis in Any Scene through a Graph-Based Multi-Agent Framework",
+    "authors": "Mu, Lingzhou and Wang, Qiang and Jiang, Fan and Wang, Mengchao and Xu, Mu and Zhang, Kai",
+    "year": "2026",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "type": "article",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "Wang2026FineMoLA",
+    "title": "FineMoLA: Towards fine-grained motion-language alignment from clip-level supervision",
+    "authors": "Wang, T. and Li, Z. and Lin, M. and Luo, S. and Shen, Y. and Bera, A. and Yang, B. and Chen, Y. V.",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. Workshops (CVPRW)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Li2026FrankenMotion",
+    "title": "FrankenMotion: Part-level human motion generation and composition",
+    "authors": "Li, C. and Xie, X. and Cao, Y. and Geiger, A. and Pons-Moll, G.",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HHI06",
+    "title": "Generating distance-aware human-to-human interaction motions from text guidance",
+    "authors": "J.-Q. Zhang and J.-J. Wang and F.-L. Zhang and M. Wang",
+    "year": "2026",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HSI47",
+    "title": "GenHSI: Controllable Generation of Human-Scene Interaction Videos",
+    "authors": "Li, Zekun and Zhou, Rui and Sajnani, Rahul and Cong, Xiaoyan and Ritchie, Daniel and Sridhar, Srinath",
+    "year": "2026",
+    "venue": "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HOI27",
+    "title": "GIRAF: Towards generalizable human interactions with articulated objects",
+    "authors": "X. Zhang and S. Starke and A. Winkler and F. Bogo and S. Aroudj and Y. Ye",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. Workshops (CVPRW)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HHI22",
+    "title": "GNOCHI: Generative neural model for close human-human interactions",
+    "authors": "G. Gómez-Nogales and M. Comino-Trinidad and A. Casado-Elvira and D. Casas",
+    "year": "2026",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HOI14",
+    "title": "HOI-PAGE: Zero-shot human-object interaction generation with part affordance guidance",
+    "authors": "L. Li and A. Dai",
+    "year": "2026",
+    "venue": "Proc. Int. Conf. Mach. Learn. (ICML)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI32",
+    "title": "Hoi3DGen: Generating high-quality human-object-interactions in 3D",
+    "authors": "A. Sharma and X. Xie and T. Fischer and E. Ilg and G. Pons-Moll",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR) Findings",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI25",
+    "title": "HOIDiNi: Human-object interaction through diffusion noise optimization",
+    "authors": "R. Ron and G. Tevet and H. Sawdayee and A. H. Bermano",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. Workshops (CVPRW)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5",
+      "chapter9"
+    ]
+  },
+  {
+    "key": "HSI13",
+    "title": "HOSIG: Full-Body Human-Object-Scene Interaction Generation with Hierarchical Scene Perception",
+    "authors": "Yao, Wei and Sun, Yunlian and Zhang, Hongwen and Liu, Yebin and Tang, Jinhui",
+    "year": "2026",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "type": "article",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HSI24",
+    "title": "HSI-GPT2: A Dual-Granularity Large Motion Reasoning Model with Diffusion Refinement for Human-Scene Interaction",
+    "authors": "Wang, Yuan and Li, Xiang and Li, Yali and Hou, Xuege and Wang, Shengjin",
+    "year": "2026",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HSI14",
+    "title": "Human Motion Synthesis in 3D Scenes via Unified Scene Semantic Occupancy",
+    "authors": "Gong, Jingyu and Tong, Kunkun and Chen, Zhuoran and Yuan, Chuanhan and Chen, Mingang and Zhang, Zhizhong and Tan, Xin and Xie, Yuan",
+    "year": "2026",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "type": "article",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HSI34",
+    "title": "InfBaGel: Human-Object-Scene Interaction Generation with Dynamic Perception and Iterative Refinement",
+    "authors": "Zou, Yude and Gong, Junji and Gao, Xing and Li, Zixuan and Chen, Tianxing and Zheng, Guanjie",
+    "year": "2026",
+    "venue": "International Conference on Learning Representations",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HSI08",
+    "title": "IntentMotion: Learning Intent-Aware Human Motion from Language in 3D Scenes",
+    "authors": "Song, Wenfeng and Zheng, Shi and Zhang, Xinyu and Jin, Xingliang and Hao, Aimin and Hou, Fei and Hou, Xia and Li, Shuai",
+    "year": "2026",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "type": "article",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HHI10",
+    "title": "Interact2Ar: Full-body human-human interaction generation via autoregressive diffusion models",
+    "authors": "P. Ruiz-Ponce and S. Escalera and J. García-Rodríguez and J. Deng and R. A. Potamias",
+    "year": "2026",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI24",
+    "title": "InterCMDM: Block-causal diffusion for autoregressive human interaction generation",
+    "authors": "Q. Yu and K. Fujiwara",
+    "year": "2026",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI03",
+    "title": "InterEdit: Navigating text-guided 3D dyadic human motion editing",
+    "authors": "Y. Yang and D. Wen and L. Qi and W. Kong and J. Zheng and R. Liu and Y. Chen and C. Wu and K. Yang and Y. Fu and D. P. Paudel and L. Van Gool and K. Peng",
+    "year": "2026",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI33",
+    "title": "InterMamba: Efficient human-human interaction generation with adaptive spatio-temporal Mamba",
+    "authors": "Z. Wu and Y. Sun and Y. Chen and X. Gu and R. Liu and J. Chen",
+    "year": "2026",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI08",
+    "title": "InterMoE: Individual-specific 3D human interaction generation via dynamic temporal-selective MoE",
+    "authors": "L. Wang and H. Fan and H. Chen and Z. Huang and L. Sheng",
+    "year": "2026",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HSI38",
+    "title": "InterPhys: Physics-Aware Human Motion Synthesis in a Dynamic Scene",
+    "authors": "Xing, Chaoyue and Mao, Wei and Liu, Miaomiao",
+    "year": "2026",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HOI18",
+    "title": "InterPrior: Scaling generative control for physics-based human-object interactions",
+    "authors": "S. Xu and S. Schulter and M. Ziyadi and X. He and X. Fei and Y.-X. Wang and L. Gui",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "Li2026IRGMotionLLM",
+    "title": "IRG-MotionLLM: Interleaving motion generation, assessment and refinement for text-to-motion generation",
+    "authors": "Li, Y.-M. and Yang, Q. and Lei, N. and Fu, S. and Zeng, L.-A. and Hu, J.-F. and Wei, X. and Zheng, W.-S.",
+    "year": "2026",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Jiang2026LaMoGen",
+    "title": "LaMoGen: Language to motion generation through LLM-guided symbolic inference",
+    "authors": "Jiang, J. and Au, H. Y. and Xiang, J. and Chen, J.",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HOI24",
+    "title": "MaMi-HOI: Harmonizing global kinematics and local geometry for human-object interaction generation",
+    "authors": "H. Wang and S. Wang and Q. Liu",
+    "year": "2026",
+    "venue": "Proc. Int. Conf. Mach. Learn. (ICML)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI33",
+    "title": "MOCHI: Motion enhancement of collaborative human-object interactions",
+    "authors": "J. Lee and Y. Choi and J. Won",
+    "year": "2026",
+    "venue": "ACM Trans. Graph.",
+    "type": "article",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "He2026MoLingo",
+    "title": "MoLingo: Motion-language alignment for text-to-human motion generation",
+    "authors": "He, Y. and Tiwari, G. and Zhang, X. and Bora, P. and Birdal, T. and Lenssen, J. E. and Pons-Moll, G.",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Wang2026MotionGPT2",
+    "title": "MotionGPT-2: A general-purpose motion-language model for motion generation and understanding",
+    "authors": "Wang, Y. and Huang, D. and Zhang, Y. and Ouyang, W. and Jiao, J. and Feng, X. and Zhou, Y. and Wan, P. and Tang, S. and Xu, D.",
+    "year": "2026",
+    "venue": "IEEE Trans. Circuits Syst. Video Technol.",
+    "type": "article",
+    "chapters": [
+      "chapter4",
+      "chapter9"
+    ]
+  },
+  {
+    "key": "Li2026MotionHiFlow",
+    "title": "MotionHiFlow: Text-to-motion via hierarchical flow matching",
+    "authors": "Li, H. and Lin, X. and Zeng, L.-A. and Kang, Y. and Li, S. and Hu, J.-F.",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Chen2026MoTiGA",
+    "title": "Multi-level causal LLM-based text-to-motion generation with human alignment",
+    "authors": "Chen, X. and Bao, Q. and Liu, X. and Fang, J. and Fang, J. and Zhang, Y. and Mei, T. and Liu, W.",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Zheng2026MoScale",
+    "title": "Next-scale autoregressive models for text-to-motion generation",
+    "authors": "Zheng, Z. and Jin, S. and Liu, L. and Zhao, M.",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HOI31",
+    "title": "OneHOI: Unifying human-object interaction generation and editing",
+    "authors": "J. T. Hoe and W. Hu and X. Jiang and Y.-P. Tan and C. S. Chan",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "Fan2026OpenMotionDoor",
+    "title": "Open the motion door: Atomic motion decomposition and recomposition for open-vocabulary motion generation",
+    "authors": "Fan, K. and Zhang, J. and Yi, R. and Gong, J. and Wang, Y. and Wang, Y. and Tan, X. and Wang, C. and Ma, L.",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Heo2026ParTY",
+    "title": "ParTY: Part-guidance for expressive text-to-motion synthesis",
+    "authors": "Heo, K. and Kim, S. and Gwon, Y. and Kim, Y. and Cho, M.",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Weng2026ReAlign",
+    "title": "ReAlign: Text-to-motion generation via step-aware reward-guided alignment",
+    "authors": "Weng, W. and Tan, X. and Wang, J. and Xie, G.-S. and Zhou, P. and Wang, H.",
+    "year": "2026",
+    "venue": "Proc. AAAI Conf. Artif. Intell. (AAAI)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HHI17",
+    "title": "ReMoGen: Real-time human interaction-to-reaction generation via modular learning from diverse data",
+    "authors": "Y. Ye and Y. Xu and Q. Sun and X. Zhu and Y. Sun and Y. Ma",
+    "year": "2026",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "Hwang2026ScaleMoGen",
+    "title": "ScaleMoGen: Autoregressive next-scale prediction for human motion generation",
+    "authors": "Hwang, I. and Jang, H. and Zhou, B. and Wang, J. and Kim, Y. M. and Guo, C.",
+    "year": "2026",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HSI16",
+    "title": "SceMoS: Scene-Aware 3D Human Motion Synthesis by Planning with Geometry-Grounded Tokens",
+    "authors": "Ghosh, Anindita and Golyanik, Vladislav and Komura, Taku and Slusallek, Philipp and Theobalt, Christian and Dabral, Rishabh",
+    "year": "2026",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "Dang2026SegMo",
+    "title": "SegMo: Segment-aligned text to 3D human motion generation",
+    "authors": "Dang, B. and Wu, L. and Yang, X. and Yuan, Z. and Chen, Z.",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Winter Conf. Appl. Comput. Vis. (WACV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HOI34",
+    "title": "TeamHOI: Learning a unified policy for cooperative human-object interactions with any team size",
+    "authors": "S. Lionar and G. H. Lee",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI01",
+    "title": "ViHOI: Human-object interaction synthesis with visual priors",
+    "authors": "S. Cai and L. Zhong and L. Guo and C. Ding",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HHI07",
+    "title": "A unified framework for motion reasoning and generation in human interaction",
+    "authors": "J. Park and S. Choi and S. Yun",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HOI49",
+    "title": "Auto-regressive diffusion for generating 3D human-object interactions",
+    "authors": "Z. Geng and Z. Hayder and W. Liu and A. S. Mian",
+    "year": "2025",
+    "venue": "Proc. AAAI Conf. Artif. Intell. (AAAI)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI15",
+    "title": "AvatarGO: Zero-shot 4D human-object interaction generation and animation",
+    "authors": "Y. Cao and L. Pan and K. Han and K.-Y. K. Wong and Z. Liu",
+    "year": "2025",
+    "venue": "Proc. Int. Conf. Learn. Represent. (ICLR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI19",
+    "title": "ChainHOI: Joint-based kinematic chain modeling for human-object interaction generation",
+    "authors": "L.-A. Zeng and G. Huang and Y.-L. Wei and S. Gu and Y.-M. Tang and J. Meng and W.-S. Zheng",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HHI54",
+    "title": "CoheDancers: Enhancing interactive group dance generation through music-driven coherence decomposition",
+    "authors": "K. Yang and X. Tang and H. Wu and B. Qin and H. Liu and J. He and Z. Fan",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI39",
+    "title": "CORE4D: A 4D human-object-human interaction dataset for collaborative object rearrangement",
+    "authors": "Y. Liu and C. Zhang and R. Xing and B. Tang and B. Yang and L. Yi",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "HHI13",
+    "title": "DuetGen: Music driven two-person dance generation via hierarchical masked modeling",
+    "authors": "A. Ghosh and B. Zhou and R. Dabral and J. Wang and V. Golyanik and C. Theobalt and P. Slusallek and C. Guo",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI26",
+    "title": "Dyadic Mamba: Long-term dyadic human motion synthesis",
+    "authors": "J. Tanke and T. Shibuya and K. Uchida and K. Saito and Y. Mitsufuji",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HOI28",
+    "title": "Efficient explicit joint-level interaction modeling with Mamba for text-guided HOI generation",
+    "authors": "G. Huang and L.-A. Zeng and Z. Zheng and S. Gu and W.-S. Zheng",
+    "year": "2025",
+    "venue": "Proc. IEEE Int. Conf. Multimedia Expo (ICME)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "Zhang2025EnergyMoGen",
+    "title": "EnergyMoGen: Compositional human motion generation with energy-based diffusion model in latent space",
+    "authors": "Zhang, J. and Fan, H. and Yang, Y.",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HHI04",
+    "title": "Event-driven storytelling with multiple lifelike humans in a 3D scene",
+    "authors": "D. Lim and J. Bae and I. Hwang and S. Lee and H. Lee and Y. M. Kim",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "Fan2025BOCO",
+    "title": "Fine-grained body part control in text-driven motion synthesis with interactive intention",
+    "authors": "Fan, S. and Sun, L. and Peng, B. and Du, B. and Cai, X.",
+    "year": "2025",
+    "venue": "Proc. IEEE Int. Conf. Multimedia Expo (ICME)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HHI47",
+    "title": "FreeDance: Towards harmonic free-number group dance generation via a unified framework",
+    "authors": "Y. Zhao and Y. Wang and L. Wen and H. Zhang and X. Qi",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6",
+      "chapter9"
+    ]
+  },
+  {
+    "key": "HSI05",
+    "title": "GHOST: Grounded Human Motion Generation with Open Vocabulary Scene-and-Text Contexts",
+    "authors": "Milacski, Zolt\\'an \\'A. and Niinuma, Koichiro and Kawamura, Ryosuke and de la Torre, Fernando and Jeni, L\\'aszl\\'o \\'A.",
+    "year": "2025",
+    "venue": "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HOI13",
+    "title": "Guiding human-object interactions with rich geometry and relations",
+    "authors": "M. Xue and Y. Liu and L. Guo and S. Huang and C. Ding",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI50",
+    "title": "HOComp: Interaction-aware human-object composition",
+    "authors": "D. Liang and J. Jia and Y. Liu and R. W. H. Lau",
+    "year": "2025",
+    "venue": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI48",
+    "title": "HOI-Dyn: Learning interaction dynamics for human-object motion diffusion",
+    "authors": "L. Wu and Z. Chen and J. Lan",
+    "year": "2025",
+    "venue": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI05",
+    "title": "HOIGPT: Learning long sequence hand-object interaction with language models",
+    "authors": "M. Huang and F.-J. Chu and B. Tekin and K. J. Liang and H. Ma and W. Wang and X. Chen and P. Gleize and H. Xue and S. Lyu and K. Kitani and M. Feiszli and H. Tang",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI40",
+    "title": "How do I do that? Synthesizing 3D hand motion and contacts for everyday interactions",
+    "authors": "A. Prakash and B. Lundell and D. Andreychuk and D. Forsyth and S. Gupta and H. Sawhney",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HSI23",
+    "title": "HSI-GPT: A General-Purpose Large Scene-Motion-Language Model for Human-Scene Interaction",
+    "authors": "Wang, Yuan and Li, Yali and Li, Xiang and Wang, Shengjin",
+    "year": "2025",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HHI44",
+    "title": "InterAct: A large-scale dataset of dynamic, expressive and interactive activities between two people in daily scenarios",
+    "authors": "L. Ho and Y. Huang and D. Qin and M. Shi and W. Tse and W. Liu and J. Yamagishi and T. Komura",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HOI37",
+    "title": "InterAct: Advancing large-scale versatile 3D human-object interaction generation",
+    "authors": "S. Xu and D. Li and Y. Zhang and X. Xu and Q. Long and Z. Wang",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI02",
+    "title": "InteractAnything: Zero-shot human object interaction synthesis via LLM feedback and object affordance parsing",
+    "authors": "J. Zhang and Y. Chen and Z. Wang and J. Yang and Y. Wang and S. Huang",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HSI41",
+    "title": "InteractMove: Text-Controlled Human-Object Interaction Generation in 3D Scenes with Movable Objects",
+    "authors": "Cai, Xinhao and Zheng, Minghang and Jin, Xin and Liu, Yang",
+    "year": "2025",
+    "venue": "Proceedings of the ACM International Conference on Multimedia",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HHI29",
+    "title": "InterMask: 3D human interaction generation via collaborative masked modeling",
+    "authors": "M. G. Javed and C. Guo and L. Cheng and X. Li",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6",
+      "chapter9"
+    ]
+  },
+  {
+    "key": "HOI23",
+    "title": "InterMimic: Towards universal whole-body control for physics-based human-object interactions",
+    "authors": "S. Xu and H. Y. Ling and Y.-X. Wang and L.-Y. Gui",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "Zhang2025KinMo",
+    "title": "KinMo: Kinematic-aware human motion understanding and generation",
+    "authors": "Zhang, P. and Liu, P. and Garrido, P. and Kim, H. and Chaudhuri, B.",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4",
+      "chapter9"
+    ]
+  },
+  {
+    "key": "HHI48",
+    "title": "Large-scale multi-character interaction synthesis",
+    "authors": "Z. Chang and H. Wang and G. A. Koulieris and H. P. H. Shum",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6",
+      "chapter9"
+    ]
+  },
+  {
+    "key": "HOI36",
+    "title": "Learning to generate human-human-object interactions from textual descriptions",
+    "authors": "J. Na and S. Baik and I. Lee and J. Lee and H. Joo",
+    "year": "2025",
+    "venue": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "Pinyoanuntapong2025MaskControl",
+    "title": "MaskControl: Spatio-temporal control for masked motion synthesis",
+    "authors": "Pinyoanuntapong, E. and Saleem, M. U. and Karunratanakul, K. and Wang, P. and Xue, H. and Chen, C. and Guo, C. and Cao, J. and Ren, J. and Tulyakov, S.",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HHI41",
+    "title": "MDD: A dataset for text-and-music conditioned duet dance generation",
+    "authors": "P. Gupta and J. A. Fotso-Puepi and Z. Li and J. Mehta and A. Bera",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI12",
+    "title": "MixerMDM: Learnable composition of human motion diffusion models",
+    "authors": "P. Ruiz-Ponce and G. Barquero and C. Palmero and S. Escalera and J. García-Rodríguez",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI28",
+    "title": "Motion in-betweening for densely interacting characters",
+    "authors": "X. Zhang and Z. Chang and Q. Men and H. P. H. Shum",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "Wu2025MotionAgent",
+    "title": "Motion-Agent: A conversational framework for human motion generation with LLMs",
+    "authors": "Wu, Q. and Zhao, Y. and Wang, Y. and Liu, X. and Tai, Y.-W. and Tang, C.-K.",
+    "year": "2025",
+    "venue": "Proc. Int. Conf. Learn. Represent. (ICLR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Bian2025MotionCraft",
+    "title": "MotionCraft: Crafting whole-body motion with plug-and-play multimodal controls",
+    "authors": "Bian, Y. and Zeng, A. and Ju, X. and Liu, X. and Zhang, Z. and Liu, W. and Xu, Q.",
+    "year": "2025",
+    "venue": "Proc. AAAI Conf. Artif. Intell. (AAAI)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Guo2025MotionLab",
+    "title": "MotionLab: Unified human motion generation and editing via the motion-condition-motion paradigm",
+    "authors": "Guo, Z. and Hu, Z. and Soh, D. W. and Zhao, N.",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HHI46",
+    "title": "Multi-person interaction generation from two-person motion priors",
+    "authors": "W. Xu and S. Fan and P. Henderson and E. S. L. Ho",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI43",
+    "title": "Music-aligned holistic 3D dance generation via hierarchical motion modeling",
+    "authors": "X. Li and R. Li and S. Fang and S. Xie and X. Guo and J. Zhou and J. Peng and Z. Wang",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HOI06",
+    "title": "OpenHOI: Open-world hand-object interaction synthesis with multimodal large language model",
+    "authors": "Z. Zhang and Y. Shi and L. Yang and S. Ni and Q. Ye and J. Wang",
+    "year": "2025",
+    "venue": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI39",
+    "title": "ParaHome: Parameterizing everyday home activities towards 3D generative modeling of human-object interactions",
+    "authors": "J. Kim and J. Kim and J. Na and H. Joo",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "HHI40",
+    "title": "Perceiving and acting in first-person: A dataset and benchmark for egocentric human-object-human interactions",
+    "authors": "L. Xu and C. Yang and Z. Lin and F. Xu and Y. Liu and C. Xu and Y. Zhang and J. Qin and X. Sheng and Y. Liu and X. Jin and Y. Yan and W. Zeng and X. Yang",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI51",
+    "title": "PINO: Person-interaction noise optimization for long-duration and customizable motion generation of arbitrary-sized groups",
+    "authors": "S. Ota and Q. Yu and K. Fujiwara and S. Ikehata and I. Sato",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI34",
+    "title": "Ponimator: Unfolding interactive pose for versatile human-human interaction animation",
+    "authors": "S. Liu and C. Guo and B. Zhou and J. Wang",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HSI46",
+    "title": "Populate-A-Scene: Affordance-Aware Human Video Generation",
+    "authors": "Shan, Mengyi and He, Zecheng and Ma, Haoyu and Juefei-Xu, Felix and Zhang, Peizhao and Hou, Tingbo and Vajda, Peter and Chuang, Ching-Yao",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HHI25",
+    "title": "Ready-to-React: Online reaction policy for two-character interaction generation",
+    "authors": "Z. Cen and H. Pi and S. Peng and Q. Shuai and Y. Shen and H. Bao and X. Zhou and R. Hu",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "Meng2025RethinkingDiffusion",
+    "title": "Rethinking diffusion for text-driven human motion generation: Redundant representations, evaluation, and masked autoregression",
+    "authors": "Meng, Z. and Xie, Y. and Peng, X. and Han, Z. and Jiang, H.",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HSI20",
+    "title": "SceneMI: Motion In-Betweening for Modeling Human-Scene Interaction",
+    "authors": "Hwang, Inwoo and Zhou, Bing and Kim, Young Min and Wang, Jian and Guo, Chuan",
+    "year": "2025",
+    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HSI11",
+    "title": "SemGeoMo: Dynamic Contextual Human Motion Generation with Semantic and Geometric Guidance",
+    "authors": "Cong, Peishan and Wang, Ziyi and Ma, Yuexin and Yue, Xiangyu",
+    "year": "2025",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HSI12",
+    "title": "Sitcom-Crafter: A Plot-Driven Human Motion Generation System in 3D Scenes",
+    "authors": "Chen, Jianqi and Hu, Panwen and Chang, Xiaojun and Shi, Zhenwei and Kampffmeyer, Michael and Liang, Xiaodan",
+    "year": "2025",
+    "venue": "International Conference on Learning Representations",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HOI51",
+    "title": "SyncDiff: Synchronized motion diffusion for multi-body human-object interaction synthesis",
+    "authors": "W. He and Y. Liu and R. Liu and L. Yi",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI17",
+    "title": "Task-oriented human grasp synthesis via context- and task-aware diffusers",
+    "authors": "A.-L. Liu and Y.-W. Chao and Y.-T. Chen",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HSI43",
+    "title": "Text-Guided Diverse Scene Interaction Synthesis by Disentangling Actions from Scenes",
+    "authors": "Teshima, Hitoshi and Wake, Naoki and Thomas, Diego and Nakashima, Yuta and Kawasaki, Hiroshi and Ikeuchi, Katsushi",
+    "year": "2025",
+    "venue": "IEEE Access",
+    "type": "article",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HHI02",
+    "title": "Think then react: Towards unconstrained action-to-reaction motion generation",
+    "authors": "W. Tan and B. Li and C. Jin and W. Huang and X. Wang and R. Song",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI27",
+    "title": "TIMotion: Temporal and interactive framework for efficient human-human motion generation",
+    "authors": "Y. Wang and S. Wang and J. Zhang and K. Fan and J. Wu and Z. Xue and Y. Liu",
+    "year": "2025",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HSI42",
+    "title": "TokenHSI: Unified Synthesis of Physical Human-Scene Interactions through Task Tokenization",
+    "authors": "Pan, Liang and Yang, Zeshi and Dou, Zhiyang and Wang, Wenjia and Huang, Buzhen and Dai, Bo and Komura, Taku and Wang, Jingbo",
+    "year": "2025",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HOI29",
+    "title": "TriDi: Trilateral diffusion of 3D humans, objects, and interactions",
+    "authors": "I. A. Petrov and R. Marin and J. Chibane and G. Pons-Moll",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HSI07",
+    "title": "TSTMotion: Training-Free Scene-Aware Text-to-Motion Generation",
+    "authors": "Guo, Ziyan and Qu, Haoxuan and Rahmani, Hossein and Soh, Dewen and Hu, Ping and Ke, Qiuhong and Liu, Jun",
+    "year": "2025",
+    "venue": "2025 IEEE International Conference on Multimedia and Expo",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HSI15",
+    "title": "Uni-Inter: Unifying 3D Human Motion Synthesis Across Diverse Interaction Contexts",
+    "authors": "Liu, Sheng and Liang, Yuanzhi and Wang, Jiepeng and Du, Sidan and Zhang, Chi and Li, Xuelong",
+    "year": "2025",
+    "venue": "ACM SIGGRAPH Asia Conference Papers",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "Wang2025UniTMGE",
+    "title": "UniTMGE: Uniform text-motion generation and editing model via diffusion",
+    "authors": "Wang, R. and He, Y. and Sun, T. and Li, X. and Shi, T.",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Winter Conf. Appl. Comput. Vis. (WACV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HHI32",
+    "title": "Attention-based variational autoencoder models for human-human interaction recognition via generation",
+    "authors": "B. Banerjee and M. Baruah",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HSI25",
+    "title": "Autonomous Character-Scene Interaction Synthesis from Text Instruction",
+    "authors": "Jiang, Nan and He, Zimo and Wang, Zi and Li, Hongjie and Chen, Yixin and Huang, Siyuan and Zhu, Yixin",
+    "year": "2024",
+    "venue": "ACM SIGGRAPH Asia Conference Papers",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "Zhou2024AvatarGPT",
+    "title": "AvatarGPT: All-in-one framework for motion understanding, planning, generation and beyond",
+    "authors": "Zhou, Z. and Wan, Y. and Wang, B.",
+    "year": "2024",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Pinyoanuntapong2024BAMM",
+    "title": "BAMM: Bidirectional autoregressive motion model",
+    "authors": "Pinyoanuntapong, E. and Saleem, M. U. and Wang, P. and Lee, M. and Das, S. and Chen, C.",
+    "year": "2024",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HHI36",
+    "title": "Bipartite graph diffusion model for human interaction generation",
+    "authors": "B. Chopin and H. Tang and M. Daoudi",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI18",
+    "title": "Capturing closely interacted two-person motions with reaction priors",
+    "authors": "Q. Fang and Y. Fan and Y. Li and J. Dong and D. Wu and W. Zhang and K. Chen",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HOI21",
+    "title": "CG-HOI: Contact-guided 3D human-object interaction generation",
+    "authors": "C. Diller and A. Dai",
+    "year": "2024",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HHI53",
+    "title": "CoDancers: Music-driven coherent group dance generation with choreographic unit",
+    "authors": "K. Yang and X. Tang and R. Diao and H. Liu and J. He and Z. Fan",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI21",
+    "title": "ContactGen: Contact-guided interactive 3D human generation for partners",
+    "authors": "D. Gu and J. Shim and J. Jang and C. Kang and K. Joo",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HOI12",
+    "title": "Controllable human-object interaction synthesis",
+    "authors": "J. Li and A. Clegg and R. Mottaghi and J. Wu and X. Puig and C. K. Liu",
+    "year": "2024",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI35",
+    "title": "CooHOI: Learning cooperative human-object interaction with manipulated object dynamics",
+    "authors": "J. Gao and Z. Wang and Z. Xiao and J. Wang and T. Wang and J. Cao and X. Hu and S. Liu and J. Dai and J. Pang",
+    "year": "2024",
+    "venue": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HHI14",
+    "title": "Duolando: Follower GPT with off-policy reinforcement learning for dance accompaniment",
+    "authors": "L. Siyao and T. Gu and Z. Yang and Z. Lin and Z. Liu and H. Ding and L. Yang and C. C. Loy",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI35",
+    "title": "Dyadic interaction modeling for social behavior generation",
+    "authors": "M. Tran and D. Chang and M. Siniukov and M. Soleymani",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HOI09",
+    "title": "F-HOI: Toward fine-grained semantic-aligned 3D human-object interactions",
+    "authors": "J. Yang and X. Niu and N. Jiang and R. Zhang and S. Huang",
+    "year": "2024",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Barquero2024FlowMDM",
+    "title": "FlowMDM: Seamless human motion composition with blended positional encodings",
+    "authors": "Barquero, G. and Escalera, S. and Palmero, C.",
+    "year": "2024",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HHI52",
+    "title": "FreeMotion: A unified framework for number-free text-to-motion synthesis",
+    "authors": "K. Fan and J. Tang and W. Cao and R. Yi and M. Li and J. Gong and J. Zhang and Y. Wang and C. Wang and L. Ma",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HSI27",
+    "title": "Generating Continual Human Motion in Diverse 3D Scenes",
+    "authors": "Mir, Aymen and Puig, Xavier and Kanazawa, Angjoo and Pons-Moll, Gerard",
+    "year": "2024",
+    "venue": "International Conference on 3D Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HSI03",
+    "title": "Generating Human Interaction Motions in Scenes with Text Control",
+    "authors": "Yi, Hongwei and Thies, Justus and Black, Michael J. and Peng, Xue Bin and Rempe, Davis",
+    "year": "2024",
+    "venue": "European Conference on Computer Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HSI02",
+    "title": "Generating Human Motion in 3D Scenes from Text Descriptions",
+    "authors": "Cen, Zhi and Pi, Huaijin and Peng, Sida and Shen, Zehong and Yang, Minghui and Zhu, Shuai and Bao, Hujun and Zhou, Xiaowei",
+    "year": "2024",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HHI42",
+    "title": "Generative proxemics: A prior for 3D social interaction from images",
+    "authors": "L. Müller and V. Ye and G. Pavlakos and M. Black and A. Kanazawa",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HSI09",
+    "title": "GenZI: Zero-Shot 3D Human-Scene Interaction Generation",
+    "authors": "Li, Lei and Dai, Angela",
+    "year": "2024",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HOI10",
+    "title": "HOI-Diff: Text-driven synthesis of 3D human-object interactions using diffusion models",
+    "authors": "X. Peng and Y. Xie and Z. Wu and V. Jampani and D. Sun and H. Jiang",
+    "year": "2024",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI11",
+    "title": "HOIAnimator: Generating text-prompt human-object animations using novel perceptive diffusion models",
+    "authors": "W. Song and X. Zhang and S. Li and Y. Gao and A. Hao and X. Hou and C. Chen and N. Li and H. Qin",
+    "year": "2024",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "Shafir2024priorMDM",
+    "title": "Human motion diffusion as a generative prior",
+    "authors": "Shafir, Y. and Tevet, G. and Kapon, R. and Bermano, A. H.",
+    "year": "2024",
+    "venue": "Proc. Int. Conf. Learn. Represent. (ICLR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Lu2024HumanTOMATO",
+    "title": "HumanTOMATO: Text-aligned whole-body motion generation",
+    "authors": "Lu, S. and Chen, L.-H. and Zeng, A. and Lin, J. and Zhang, R. and Zhang, L. and Shum, H.-Y.",
+    "year": "2024",
+    "venue": "Proc. Int. Conf. Mach. Learn. (ICML)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HHI01",
+    "title": "in2IN: Leveraging individual information to generate human interactions",
+    "authors": "P. Ruiz Ponce and G. Barquero and C. Palmero and S. Escalera and J. Garcia-Rodriguez",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI38",
+    "title": "Inter-X: Towards versatile human-human interaction analysis",
+    "authors": "L. Xu and X. Lv and Y. Yan and X. Jin and S. Wu and C. Xu and Y. Liu and Y. Zhou and F. Rao and X. Sheng and Y. Liu and W. Zeng and X. Yang",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "HHI23",
+    "title": "InterControl: Zero-shot human interaction generation by controlling every joint",
+    "authors": "Z. Wang and J. Wang and Y. Li and D. Lin and B. Dai",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HOI08",
+    "title": "InterDreamer: Zero-shot text to 3D dynamic human-object interaction",
+    "authors": "S. Xu and Z. Wang and Y.-X. Wang and L.-Y. Gui",
+    "year": "2024",
+    "venue": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI04",
+    "title": "InterFusion: Text-driven generation of 3D human-object interaction",
+    "authors": "S. Dai and W. Li and H. Sun and H. Huang and C. Ma and H. Huang and K. Xu and R. Hu",
+    "year": "2024",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HHI11",
+    "title": "InterGen: Diffusion-based multi-human motion generation under complex interactions",
+    "authors": "H. Liang and W. Zhang and W. Li and J. Yu and L. Xu",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Cong2024LaserHuman",
+    "title": "LaserHuman: Language-Guided Scene-Aware Human Motion Generation in Free Environment",
+    "authors": "Cong, Peishan and Wang, Ziyi and Dou, Zhiyang and Ren, Yiming and Yin, Wei and Cheng, Kai and Sun, Yujing and Long, Xiaoxiao and Zhu, Xinge and Ma, Yuexin",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Sun2024LGTM",
+    "title": "LGTM: Local-to-global text-driven human motion diffusion model",
+    "authors": "Sun, H. and Zheng, R. and Huang, H. and Ma, C. and Huang, H. and Hu, R.",
+    "year": "2024",
+    "venue": "Proc. ACM SIGGRAPH",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Luo2024M3GPT",
+    "title": "M3GPT: An advanced multimodal, multitask framework for motion comprehension and generation",
+    "authors": "Luo, M. and Hou, R. and Li, Z. and Chang, H. and Liu, Z. and Wang, Y. and Shan, S.",
+    "year": "2024",
+    "venue": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Yuan2024MoGenTS",
+    "title": "MoGenTS: Motion generation based on spatial-temporal joint modeling",
+    "authors": "Yuan, W. and Shen, W. and He, Y. and Dong, Y. and Gu, X. and Dong, Z. and Bo, L. and Huang, Q.",
+    "year": "2024",
+    "venue": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Guo2024MoMask",
+    "title": "MoMask: Generative masked modeling of 3D human motions",
+    "authors": "Guo, C. and Mu, Y. and Javed, M. G. and Wang, S. and Cheng, L.",
+    "year": "2024",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4",
+      "chapter9"
+    ]
+  },
+  {
+    "key": "Zhang2024MotionMamba",
+    "title": "Motion Mamba: Efficient and long sequence motion generation",
+    "authors": "Zhang, Z. and Liu, A. and Reid, I. and Hartley, R. and Zhuang, B. and Tang, H.",
+    "year": "2024",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Jiang2024MotionChain",
+    "title": "MotionChain: Conversational motion controllers via multimodal prompts",
+    "authors": "Jiang, B. and Chen, X. and Zhang, C. and Yin, F. and Li, Z. and Yu, G. and Fan, J.",
+    "year": "2024",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Zhang2024MotionDiffuse",
+    "title": "MotionDiffuse: Text-driven human motion generation with diffusion model",
+    "authors": "Zhang, M. and Cai, Z. and Pan, L. and Hong, F. and Guo, X. and Yang, L. and Liu, Z.",
+    "year": "2024",
+    "venue": "IEEE Trans. Pattern Anal. Mach. Intell.",
+    "type": "article",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Athanasiou2024MotionFix",
+    "title": "MotionFix: Text-driven 3D human motion editing",
+    "authors": "Athanasiou, N. and Cseke, A. and Diomataris, M. and Black, M. J. and Varol, G.",
+    "year": "2024",
+    "venue": "Proc. ACM SIGGRAPH Asia",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Dai2024MotionLCM",
+    "title": "MotionLCM: Real-time controllable motion generation via latent consistency model",
+    "authors": "Dai, W. and Chen, L.-H. and Wang, J. and Liu, J. and Dai, B. and Tang, Y.",
+    "year": "2024",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4",
+      "chapter9"
+    ]
+  },
+  {
+    "key": "HSI06",
+    "title": "Move as You Say, Interact as You Can: Language-Guided Human Motion Generation with Scene Affordance",
+    "authors": "Wang, Zan and Chen, Yixin and Jia, Baoxiong and Li, Puhao and Zhang, Jinlu and Zhang, Jingze and Liu, Tengyu and Zhu, Yixin and Liang, Wei and Huang, Siyuan",
+    "year": "2024",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "Petrovich2024MultiTrackTimeline",
+    "title": "Multi-track timeline control for text-driven 3D human motion generation",
+    "authors": "Petrovich, M. and Litany, O. and Iqbal, U. and Black, M. J. and Varol, G. and Peng, X. B. and Rempe, D.",
+    "year": "2024",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. Workshops (CVPRW)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HOI26",
+    "title": "NIFTY: Neural object interaction fields for guided human motion synthesis",
+    "authors": "N. Kulkarni and D. Rempe and K. Genova and A. Kundu and J. Johnson and D. Fouhey and L. Guibas",
+    "year": "2024",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI07",
+    "title": "NL2Contact: Natural language guided 3D hand-object contact modeling with diffusion model",
+    "authors": "Z. Zhang and H. Wang and Z. Yu and Y. Cheng and A. Yao and H. J. Chang",
+    "year": "2024",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "Liang2024OMG",
+    "title": "OMG: Towards open-vocabulary motion generation via mixture of controllers",
+    "authors": "Liang, H. and Bao, J. and Zhang, R. and Ren, S. and Xu, Y. and Yang, S. and Chen, X. and Yu, J. and Xu, L.",
+    "year": "2024",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Xie2024OmniControl",
+    "title": "OmniControl: Control any joint at any time for human motion generation",
+    "authors": "Xie, Y. and Jampani, V. and Zhong, L. and Sun, D. and Jiang, H.",
+    "year": "2024",
+    "venue": "Proc. Int. Conf. Learn. Represent. (ICLR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Karunratanakul2024DNO",
+    "title": "Optimizing diffusion noise can serve as universal motion priors",
+    "authors": "Karunratanakul, K. and Preechakul, K. and Aksan, E. and Beeler, T. and Suwajanakorn, S. and Tang, S.",
+    "year": "2024",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Zou2024ParCo",
+    "title": "ParCo: Part-coordinating text-to-motion synthesis",
+    "authors": "Zou, Q. and Yuan, S. and Du, S. and Wang, Y. and Liu, C. and Xu, Y. and Chen, J. and Ji, X.",
+    "year": "2024",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HHI19",
+    "title": "PhysReaction: Physically plausible real-time humanoid reaction synthesis via forward dynamics guided 4D imitation",
+    "authors": "Y. Liu and C. Chen and C. Ding and L. Yi",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HSI29",
+    "title": "Purposer: Putting Human Motion Generation in Context",
+    "authors": "Ugrinovic, Nicolas and Lucas, Thomas and Baradel, Fabien and Weinzaepfel, Philippe and Rogez, Gregory and Moreno-Noguer, Francesc",
+    "year": "2024",
+    "venue": "International Conference on 3D Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HHI16",
+    "title": "ReGenNet: Towards human action-reaction synthesis",
+    "authors": "L. Xu and Y. Zhou and Y. Yan and X. Jin and W. Zhu and F. Rao and X. Yang and W. Zeng",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HHI15",
+    "title": "ReMoS: 3D motion-conditioned reaction synthesis for two-person interactions",
+    "authors": "A. Ghosh and R. Dabral and V. Golyanik and C. Theobalt and P. Slusallek",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HSI19",
+    "title": "Revisit Human-Scene Interaction via Space Occupancy",
+    "authors": "Liu, Xinpeng and Hou, Haowen and Yang, Yanchao and Li, Yong-Lu and Lu, Cewu",
+    "year": "2024",
+    "venue": "European Conference on Computer Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HHI49",
+    "title": "Scalable group choreography via variational phase manifold learning",
+    "authors": "N. Le and K. Do and X. Bui and T. Do and E. Tjiputra and Q. D. Tran and A. Nguyen",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HSI17",
+    "title": "Scaling Up Dynamic Human-Scene Interaction Modeling",
+    "authors": "Jiang, Nan and Zhang, Zhiyuan and Li, Hongjie and Ma, Xiaoxuan and Wang, Zan and Chen, Yixin and Liu, Tengyu and Zhu, Yixin and Huang, Siyuan",
+    "year": "2024",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HSI33",
+    "title": "Synthesizing Physically Plausible Human Motions in 3D Scenes",
+    "authors": "Pan, Liang and Wang, Jingbo and Huang, Buzhen and Zhang, Junyu and Wang, Haofan and Tang, Xu and Wang, Yangang",
+    "year": "2024",
+    "venue": "International Conference on 3D Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HSI40",
+    "title": "Task-Oriented Human-Object Interactions Generation with Implicit Neural Representations",
+    "authors": "Li, Quanzhou and Wang, Jingbo and Loy, Chen Change and Dai, Bo",
+    "year": "2024",
+    "venue": "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HOI03",
+    "title": "Text2HOI: Text-guided 3D motion generation for hand-object interaction",
+    "authors": "J. Cha and J. Kim and J. S. Yoon and S. Baek",
+    "year": "2024",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "Xie2024B2AHDM",
+    "title": "Towards detailed text-to-motion synthesis via basic-to-advanced hierarchical diffusion model",
+    "authors": "Xie, Z. and Wu, Y. and Gao, X. and Sun, Z. and Yang, W. and Liang, X.",
+    "year": "2024",
+    "venue": "Proc. AAAI Conf. Artif. Intell. (AAAI)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HHI50",
+    "title": "Towards open domain text-driven synthesis of multi-person motions",
+    "authors": "M. Shan and L. Dong and Y. Han and Y. Yao and T. Liu and I. Nwogu and G.-J. Qi and M. Hill",
+    "year": "2024",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HSI22",
+    "title": "Unified Human-Scene Interaction via Prompted Chain-of-Contacts",
+    "authors": "Xiao, Zeqi and Wang, Tai and Wang, Jingbo and Cao, Jinkun and Zhang, Wenwei and Dai, Bo and Lin, Dahua and Pang, Jiangmiao",
+    "year": "2024",
+    "venue": "International Conference on Learning Representations",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "Jin2023ActAsYouWish",
+    "title": "Act as you wish: Fine-grained control of motion diffusion model with hierarchical semantic graphs",
+    "authors": "Jin, P. and Wu, Y. and Fan, Y. and Sun, Z. and Wei, Y. and Yuan, L.",
+    "year": "2023",
+    "venue": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4",
+      "chapter9"
+    ]
+  },
+  {
+    "key": "Xu2022ActFormer",
+    "title": "ActFormer: A GAN-based transformer towards general action-conditioned 3D human motion generation",
+    "authors": "Xu, L. and Song, Z. and Wang, D. and Su, J. and Fang, Z. and Ding, C. and Gan, W. and Yan, Y. and Jin, X. and Yang, X. and Zeng, W. and Wu, W.",
+    "year": "2023",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HOI46",
+    "title": "ARCTIC: A dataset for dexterous bimanual hand-object manipulation",
+    "authors": "Z. Fan and O. Taheri and D. Tzionas and M. Kocabas and M. Kaufmann and M. J. Black and O. Hilliges",
+    "year": "2023",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Zhong2023AttT2M",
+    "title": "AttT2M: Text-driven human motion generation with multi-perspective attention mechanism",
+    "authors": "Zhong, C. and Hu, L. and Zhang, Z. and Xia, S.",
+    "year": "2023",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HSI44",
+    "title": "Automatic Human Scene Interaction through Contact Estimation and Motion Adaptation",
+    "authors": "Zhang, Mingrui and Chen, Ming and Zhou, Yan and Chen, Li and Jian, Weihua and Wan, Pengfei",
+    "year": "2023",
+    "venue": "Proceedings of the ACM International Conference on Multimedia",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HSI18",
+    "title": "CIMI4D: A Large Multimodal Climbing Motion Dataset under Human-Scene Interactions",
+    "authors": "Yan, Ming and Wang, Xin and Dai, Yudi and Shen, Siqi and Wen, Chenglu and Xu, Lan and Ma, Yuexin and Wang, Cheng",
+    "year": "2023",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "Yan2023DropTriple",
+    "title": "Cross-modal retrieval for motion and text via DropTriple loss",
+    "authors": "Yan, S. and Liu, Y. and Wang, H. and Du, X. and Liu, M. and Liu, H.",
+    "year": "2023",
+    "venue": "Proc. ACM Multimedia Asia (MM Asia)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HSI30",
+    "title": "Diffusion-Based Generation, Optimization, and Planning in 3D Scenes",
+    "authors": "Huang, Siyuan and Wang, Zan and Li, Puhao and Jia, Baoxiong and Liu, Tengyu and Zhu, Yixin and Liang, Wei and Zhu, Song-Chun",
+    "year": "2023",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "Chen2023MLD",
+    "title": "Executing your commands via motion diffusion in latent space",
+    "authors": "Chen, X. and Jiang, B. and Liu, W. and Huang, Z. and Fu, B. and Chen, T. and Yu, J. and Yu, G.",
+    "year": "2023",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Wang2023FgT2M",
+    "title": "Fg-T2M: Fine-grained text-driven human motion generation via diffusion model",
+    "authors": "Wang, Y. and Leng, Z. and Li, F. W. B. and Wu, S.-C. and Liang, X.",
+    "year": "2023",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4",
+      "chapter9"
+    ]
+  },
+  {
+    "key": "Zhang2023FineMoGen",
+    "title": "FineMoGen: Fine-grained spatio-temporal motion generation and editing",
+    "authors": "Zhang, M. and Li, H. and Cai, Z. and Ren, J. and Yang, L. and Liu, Z.",
+    "year": "2023",
+    "venue": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Kim2023FLAME",
+    "title": "FLAME: Free-form language-based motion synthesis \\& editing",
+    "authors": "Kim, J. and Kim, J. and Choi, S.",
+    "year": "2023",
+    "venue": "Proc. AAAI Conf. Artif. Intell. (AAAI)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HOI38",
+    "title": "Full-body articulated human-object interaction",
+    "authors": "N. Jiang and T. Liu and Z. Cao and J. Cui and Z. Zhang and Y. Chen and H. Wang and Y. Zhu and S. Huang",
+    "year": "2023",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Zhang2023T2MGPT",
+    "title": "Generating human motion from textual descriptions with discrete representations",
+    "authors": "Zhang, J. and Zhang, Y. and Cun, X. and Zhang, Y. and Zhao, H. and Lu, H. and Shen, X. and Shan, Y.",
+    "year": "2023",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Karunratanakul2024GMD",
+    "title": "Guided motion diffusion for controllable human motion synthesis",
+    "authors": "Karunratanakul, K. and Preechakul, K. and Suwajanakorn, S. and Tang, S.",
+    "year": "2023",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HHI45",
+    "title": "Hi4D: 4D instance segmentation of close human interaction",
+    "authors": "Y. Yin and C. Guo and M. Kaufmann and J. J. Zarate and J. Song and O. Hilliges",
+    "year": "2023",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "HOI30",
+    "title": "Hierarchical generation of human-object interactions with diffusion probabilistic models",
+    "authors": "H. Pi and S. Peng and M. Yang and X. Zhou and H. Bao",
+    "year": "2023",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "Tevet2023MDM",
+    "title": "Human motion diffusion model",
+    "authors": "Tevet, G. and Raab, S. and Gordon, B. and Shafir, Y. and Cohen-Or, D. and Bermano, A. H.",
+    "year": "2023",
+    "venue": "Proc. Int. Conf. Learn. Represent. (ICLR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Chen2023HumanMAC",
+    "title": "HumanMAC: Masked motion completion for human motion prediction",
+    "authors": "Chen, L.-H. and Zhang, J. and Li, Y. and Pang, Y. and Xia, X. and Liu, T.",
+    "year": "2023",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HOI22",
+    "title": "InterDiff: Generating 3D human-object interactions with physics-informed diffusion",
+    "authors": "S. Xu and Z. Li and Y.-X. Wang and L.-Y. Gui",
+    "year": "2023",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HSI32",
+    "title": "Locomotion-Action-Manipulation: Synthesizing Human-Scene Interactions in Complex 3D Environments",
+    "authors": "Lee, Jiye and Joo, Hanbyul",
+    "year": "2023",
+    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "Lin2023MotionX",
+    "title": "Motion-X: A large-scale 3D expressive whole-body human motion dataset",
+    "authors": "Lin, J. and Zeng, A. and Lu, S. and Cai, Y. and Zhang, R. and Wang, H. and Zhang, L.",
+    "year": "2023",
+    "venue": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Jiang2023MotionGPT",
+    "title": "MotionGPT: Human motion as a foreign language",
+    "authors": "Jiang, B. and Chen, X. and Liu, W. and Yu, J. and Yu, G. and Chen, T.",
+    "year": "2023",
+    "venue": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4",
+      "chapter9"
+    ]
+  },
+  {
+    "key": "HHI55",
+    "title": "Music-driven group choreography",
+    "authors": "N. Le and T. Pham and T. Do and E. Tjiputra and Q. D. Tran and A. Nguyen",
+    "year": "2023",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "HSI04",
+    "title": "Narrator: Towards Natural Control of Human-Scene Interaction Generation via Relationship Reasoning",
+    "authors": "Xuan, Haibiao and Li, Xiongzheng and Zhang, Jinsong and Zhang, Hongwen and Liu, Yebin and Li, Kun",
+    "year": "2023",
+    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HOI16",
+    "title": "Object motion guided human motion synthesis",
+    "authors": "J. Li and J. Wu and C. K. Liu",
+    "year": "2023",
+    "venue": "Proc. ACM SIGGRAPH Asia",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "Yuan2023PhysDiff",
+    "title": "PhysDiff: Physics-guided human motion diffusion model",
+    "authors": "Yuan, Y. and Song, J. and Iqbal, U. and Vahdat, A. and Kautz, J.",
+    "year": "2023",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4",
+      "chapter9"
+    ]
+  },
+  {
+    "key": "Zhang2024ReMoDiffuse",
+    "title": "ReMoDiffuse: Retrieval-augmented motion diffusion model",
+    "authors": "Zhang, M. and Guo, X. and Pan, L. and Cai, Z. and Hong, F. and Li, H. and Yang, L. and Liu, Z.",
+    "year": "2023",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HHI05",
+    "title": "Role-aware interaction generation from textual description",
+    "authors": "M. Tanaka and K. Fujiwara",
+    "year": "2023",
+    "venue": "",
+    "type": "misc",
+    "chapters": [
+      "chapter6"
+    ]
+  },
+  {
+    "key": "Athanasiou2023SINC",
+    "title": "SINC: Spatial composition of 3D human motions for simultaneous action generation",
+    "authors": "Athanasiou, N. and Petrovich, M. and Black, M. J. and Varol, G.",
+    "year": "2023",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HSI31",
+    "title": "Synthesizing Diverse Human Motions in 3D Indoor Scenes",
+    "authors": "Zhao, Kaifeng and Zhang, Yan and Wang, Shaofei and Beeler, Thabo and Tang, Siyu",
+    "year": "2023",
+    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HSI37",
+    "title": "Synthesizing Physical Character-Scene Interactions",
+    "authors": "Hassan, Mohamed and Guo, Yunrong and Wang, Tingwu and Black, Michael J. and Fidler, Sanja and Peng, Xue Bin",
+    "year": "2023",
+    "venue": "ACM SIGGRAPH Conference Proceedings",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "Petrovich2023TMR",
+    "title": "TMR: Text-to-motion retrieval using contrastive 3D human motion synthesis",
+    "authors": "Petrovich, M. and Black, M. J. and Varol, G.",
+    "year": "2023",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "Rempe2023TracePace",
+    "title": "Trace and pace: Controllable pedestrian animation via guided trajectory diffusion",
+    "authors": "Rempe, D. and Luo, Z. and Peng, X. B. and Yuan, Y. and Kitani, K. and Kreis, K. and Fidler, S. and Litany, O.",
+    "year": "2023",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HOI45",
+    "title": "BEHAVE: Dataset and method for tracking human object interactions",
+    "authors": "B. L. Bhatnagar and X. Xie and I. A. Petrov and C. Sminchisescu and C. Theobalt and G. Pons-Moll",
+    "year": "2022",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "HSI21",
+    "title": "Compositional Human-Scene Interaction Synthesis with Semantic Control",
+    "authors": "Zhao, Kaifeng and Wang, Shaofei and Zhang, Yan and Beeler, Thabo and Tang, Siyu",
+    "year": "2022",
+    "venue": "European Conference on Computer Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "Guo2022HumanML3D",
+    "title": "Generating diverse and natural 3D human motions from text",
+    "authors": "Guo, C. and Zou, S. and Zuo, X. and Wang, S. and Ji, W. and Li, X. and Cheng, L.",
+    "year": "2022",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "HOI20",
+    "title": "GOAL: Generating 4D whole-body motion for hand-object grasping",
+    "authors": "O. Taheri and V. Choutas and M. J. Black and D. Tzionas",
+    "year": "2022",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HOI42",
+    "title": "HOI4D: A 4D egocentric dataset for category-level human-object interaction",
+    "authors": "Y. Liu and Y. Liu and C. Jiang and K. Lyu and W. Wan and H. Shen and B. Liang and Z. Fu and H. Wang and L. Yi",
+    "year": "2022",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "HSI01",
+    "title": "HUMANISE: Language-Conditioned Human Motion Generation in 3D Scenes",
+    "authors": "Wang, Zan and Chen, Yixin and Liu, Tengyu and Zhu, Yixin and Liang, Wei and Huang, Siyuan",
+    "year": "2022",
+    "venue": "Advances in Neural Information Processing Systems",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "Tevet2022MotionCLIP",
+    "title": "MotionCLIP: Exposing human motion generation to CLIP space",
+    "authors": "Tevet, G. and Gordon, B. and Hertz, A. and Bermano, A. H. and Cohen-Or, D.",
+    "year": "2022",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HOI43",
+    "title": "OakInk: A large-scale knowledge repository for understanding hand-object interaction",
+    "authors": "L. Yang and K. Li and X. Zhan and F. Wu and A. Xu and L. Liu and C. Lu",
+    "year": "2022",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "Delmas2022PoseScript",
+    "title": "PoseScript: 3D human poses from natural language",
+    "authors": "Delmas, G. and Weinzaepfel, P. and Lucas, T. and Moreno-Noguer, F. and Rogez, G.",
+    "year": "2022",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Petrovich2022TEMOS",
+    "title": "TEMOS: Generating diverse human motions from textual descriptions",
+    "authors": "Petrovich, M. and Black, M. J. and Varol, G.",
+    "year": "2022",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HSI26",
+    "title": "The Wanderings of Odysseus in 3D Scenes",
+    "authors": "Zhang, Yan and Tang, Siyu",
+    "year": "2022",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "Guo2022TM2T",
+    "title": "TM2T: Stochastic and tokenized modeling for the reciprocal generation of 3D human motions and texts",
+    "authors": "Guo, C. and Zuo, X. and Wang, S. and Cheng, L.",
+    "year": "2022",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HSI28",
+    "title": "Towards Diverse and Natural Scene-Aware 3D Human Motion Synthesis",
+    "authors": "Wang, Jingbo and Rong, Yu and Liu, Jingyuan and Yan, Sijie and Lin, Dahua and Dai, Bo",
+    "year": "2022",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "Punnakkal2021BABEL",
+    "title": "BABEL: Bodies, action and behavior with English labels",
+    "authors": "Punnakkal, A. R. and Chandrasekaran, A. and Athanasiou, N. and Quiros-Ramirez, A. and Black, M. J.",
+    "year": "2021",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "HOI44",
+    "title": "DexYCB: A benchmark for capturing hand grasping of objects",
+    "authors": "Y.-W. Chao and W. Yang and Y. Xiang and P. Molchanov and A. Handa and J. Tremblay and Y. S. Narang and K. Van Wyk and U. Iqbal and S. Birchfield and J. Kautz and D. Fox",
+    "year": "2021",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Guo2020Action2Motion",
+    "title": "Action2Motion: Conditioned generation of 3D human motions",
+    "authors": "Guo, C. and Zuo, X. and Wang, S. and Zou, S. and Sun, Q. and Deng, A. and Gong, Y. and Cheng, L.",
+    "year": "2020",
+    "venue": "Proc. ACM Int. Conf. Multimedia (ACM MM)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4"
+    ]
+  },
+  {
+    "key": "HOI47",
+    "title": "ContactPose: A dataset of grasps with object contact and hand pose",
+    "authors": "S. Brahmbhatt and C. Tang and C. D. Twigg and C. C. Kemp and J. Hays",
+    "year": "2020",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5"
+    ]
+  },
+  {
+    "key": "HSI35",
+    "title": "Generating 3D People in Scenes Without People",
+    "authors": "Zhang, Yan and Hassan, Mohamed and Neumann, Heiko and Black, Michael J. and Tang, Siyu",
+    "year": "2020",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "HOI41",
+    "title": "GRAB: A dataset of whole-body human grasping of objects",
+    "authors": "O. Taheri and N. Ghorbani and M. J. Black and D. Tzionas",
+    "year": "2020",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter5",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Mahmood2019AMASS",
+    "title": "AMASS: Archive of motion capture as surface shapes",
+    "authors": "Mahmood, N. and Ghorbani, N. and Troje, N. F. and Pons-Moll, G. and Black, M. J.",
+    "year": "2019",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter4",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "HSI36",
+    "title": "Neural State Machine for Character-Scene Interactions",
+    "authors": "Starke, Sebastian and Zhang, He and Komura, Taku and Saito, Jun",
+    "year": "2019",
+    "venue": "ACM Transactions on Graphics",
+    "type": "article",
+    "chapters": [
+      "chapter7"
+    ]
+  },
+  {
+    "key": "Plappert2016KITMotionLanguage",
+    "title": "The KIT motion-language dataset",
+    "authors": "Plappert, M. and Mandery, C. and Asfour, T.",
+    "year": "2016",
+    "venue": "Big Data",
+    "type": "article",
+    "chapters": [
+      "chapter4",
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Xu2023ActFormer",
+    "title": "ActFormer: A GAN-Based Transformer towards General Action-Conditioned 3D Human Motion Generation",
+    "authors": "Xu, Liang and Song, Ziyang and Wang, Dongliang and Su, Jing and Fang, Zhicheng and Ding, Chenjing and Gan, Weihao and Yan, Yichao and Jin, Xin and Yang, Xiaokang and Zeng, Wenjun and Wu, Wei",
+    "year": "",
+    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Jiang2024LINGO",
+    "title": "Autonomous Character-Scene Interaction Synthesis from Text Instruction",
+    "authors": "Jiang, Nan and He, Zimo and Wang, Zi and Li, Hongjie and Chen, Yixin and Huang, Siyuan and Zhu, Yixin",
+    "year": "",
+    "venue": "Proceedings of SIGGRAPH Asia",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Huang2022RICH",
+    "title": "Capturing and Inferring Dense Full-Body Human-Scene Contact",
+    "authors": "Huang, Chun-Hao P. and Yi, Hongwei and H\\\"oschle, Markus and Safroshkin, Matvey and Alexiadis, Tsvetelina and Polikovsky, Senya and Scharstein, Daniel and Black, Michael J.",
+    "year": "",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Yin2023CIMI4D",
+    "title": "CIMI4D: A Large Multimodal Climbing Motion Dataset under Human-Scene Interactions",
+    "authors": "Yan, Ming and Wang, Xin and Dai, Yudi and Shen, Siqi and Wen, Chenglu and Xu, Lan and Ma, Yuexin and Wang, Cheng",
+    "year": "",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Araujo2023CIRCLE",
+    "title": "CIRCLE: Capture in Rich Contextual Environments",
+    "authors": "Ara\\'ujo, Jo\\ ao Pedro and Li, Jiaman and Vetrivel, Karthik and Agarwal, Rishi and Wu, Jiajun and Gopinath, Deepak and Clegg, Alexander William and Liu, Karen",
+    "year": "",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Li2023FineDance",
+    "title": "FineDance: A Fine-Grained Choreography Dataset for 3D Full Body Dance Generation",
+    "authors": "Li, Ronghui and Zhao, Junfan and Zhang, Yachao and Su, Mingyang and Ren, Zeping and Zhang, Han and Tang, Yansong and Li, Xiu",
+    "year": "",
+    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Wu2025FineMotion",
+    "title": "FineMotion: A Dataset and Benchmark with Both Spatial and Temporal Annotation for Fine-Grained Motion Generation and Editing",
+    "authors": "Wu, Bizhu and Xie, Jinheng and Ding, Meidan and Kong, Zhe and Ren, Jianfeng and Bai, Ruibin and Qu, Rong and Shen, Linlin",
+    "year": "",
+    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Zhang2025FORCE",
+    "title": "FORCE: Physics-Aware Human-Object Interaction",
+    "authors": "Zhang, Xiaohan and Bhatnagar, Bharat Lal and Starke, Sebastian and Petrov, Ilya and Guzov, Vladimir and Dhamo, Helisa and P\\'erez-Pellitero, Eduardo and Pons-Moll, Gerard",
+    "year": "",
+    "venue": "International Conference on 3D Vision (3DV)",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Zheng2022GIMO",
+    "title": "GIMO: Gaze-Informed Human Motion Prediction in Context",
+    "authors": "Zheng, Yang and Yang, Yanchao and Mo, Kaichun and Li, Jiaman and Yu, Tao and Liu, Yebin and Liu, Karen and Guibas, Leonidas J.",
+    "year": "",
+    "venue": "Computer Vision -- ECCV 2022",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Lv2024HIMO",
+    "title": "HIMO: A New Benchmark for Full-Body Human Interacting with Multiple Objects",
+    "authors": "Lv, Xintao and Xu, Liang and Yan, Yichao and Jin, Xin and Xu, Congsheng and Wu, Shuwen and Liu, Yifan and Li, Lincheng and Bi, Mengxiao and Zeng, Wenjun and Yang, Xiaokang",
+    "year": "",
+    "venue": "Computer Vision -- ECCV 2024",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Wang2022HUMANISE",
+    "title": "HUMANISE: Language-Conditioned Human Motion Generation in 3D Scenes",
+    "authors": "Wang, Zan and Chen, Yixin and Liu, Tengyu and Zhu, Yixin and Liang, Wei and Huang, Siyuan",
+    "year": "",
+    "venue": "Advances in Neural Information Processing Systems",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Ho2025InterAct",
+    "title": "InterAct: A Large-Scale Dataset of Dynamic, Expressive and Interactive Activities between Two People in Daily Scenarios",
+    "authors": "Ho, Leo and Huang, Yinghao and Qin, Dafei and Shi, Mingyi and Tse, Wangpok and Liu, Wei and Yamagishi, Junichi and Komura, Taku",
+    "year": "",
+    "venue": "Proceedings of the ACM on Computer Graphics and Interactive Techniques",
+    "type": "article",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Moon2020InterHand26M",
+    "title": "InterHand2.6M: A Dataset and Baseline for 3D Interacting Hand Pose Estimation from a Single RGB Image",
+    "authors": "Moon, Gyeongsik and Yu, Shoou-I and Wen, He and Shiratori, Takaaki and Lee, Kyoung Mu",
+    "year": "",
+    "venue": "Computer Vision -- ECCV 2020",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Ghosh2024ReMoS",
+    "title": "ReMoS: 3D Motion-Conditioned Reaction Synthesis for Two-Person Interactions",
+    "authors": "Ghosh, Anindita and Dabral, Rishabh and Golyanik, Vladislav and Theobalt, Christian and Slusallek, Philipp",
+    "year": "",
+    "venue": "Computer Vision -- ECCV 2024",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Hassan2019PROX",
+    "title": "Resolving 3D Human Pose Ambiguities with 3D Scene Constraints",
+    "authors": "Hassan, Mohamed and Choutas, Vasileios and Tzionas, Dimitrios and Black, Michael J.",
+    "year": "",
+    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Jiang2024TRUMANS",
+    "title": "Scaling Up Dynamic Human-Scene Interaction Modeling",
+    "authors": "Jiang, Nan and Zhang, Zhiyuan and Li, Hongjie and Ma, Xiaoxuan and Wang, Zan and Chen, Yixin and Liu, Tengyu and Zhu, Yixin and Huang, Siyuan",
+    "year": "",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter8"
+    ]
+  },
+  {
+    "key": "Fieraru2020CHI3D",
+    "title": "Three-Dimensional Reconstruction of Human Interactions",
+    "authors": "Fieraru, Mihai and Zanfir, Mihai and Oneata, Elisabeta and Popa, Alin-Ionut and Olaru, Vlad and Sminchisescu, Cristian",
+    "year": "",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "inproceedings",
+    "chapters": [
+      "chapter8"
+    ]
+  }
+]
