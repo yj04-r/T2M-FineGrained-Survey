@@ -95,6 +95,17 @@ function paperTags(paper) {
   return tags.slice(0, 6);
 }
 
+function tagTone(paper, tag) {
+  const chapter = (paper.chapters || []).find(key => chapterNames[key] === tag);
+  if (chapter) return `tag-${({ chapter4: 'solo', chapter5: 'object', chapter6: 'people', chapter7: 'scene', chapter8: 'data', chapter9: 'future' })[chapter]}`;
+  if (/dataset/i.test(tag)) return 'tag-data';
+  if (/contact|physics/i.test(tag)) return 'tag-contact';
+  if (/music|dance/i.test(tag)) return 'tag-music';
+  return 'tag-method';
+}
+
+const paperId = key => `paper-${String(key).replace(/[^a-zA-Z0-9_-]/g, '-')}`;
+
 function paperLinkLabel(url) {
   if (/\.pdf(?:$|\?)/i.test(url)) return 'PDF';
   if (/arxiv\.org\/abs\//i.test(url)) return 'Abstract';
@@ -133,8 +144,10 @@ function render() {
   });
   const yearId = year => `year-${String(year).replace(/\s/g, '-')}`;
 
-  yearNav.innerHTML = '<h3>Year</h3>' + ordered.map(([year, items]) =>
-    `<a href="#${yearId(year)}">${esc(year)} <span>${items.length}</span></a>`
+  yearNav.innerHTML = ordered.map(([year, items]) =>
+    `<div class="year-nav-group"><h3><a href="#${yearId(year)}">${esc(year)} <span>${items.length}</span></a></h3>${items.map(paper =>
+      `<a class="year-nav-paper" href="#${paperId(paper.key)}">${esc(paper.title)}</a>`
+    ).join('')}</div>`
   ).join('');
 
   list.innerHTML = ordered.length ? ordered.map(([year, items]) =>
@@ -142,22 +155,22 @@ function render() {
       <h3>${esc(year)} <small>${items.length}</small></h3>
       ${items.map(paper => {
         const tags = paperTags(paper).map(tag =>
-          `<span class="paper-tag">${esc(tag)}</span>`
+          `<span class="paper-tag ${tagTone(paper, tag)}">${esc(tag)}</span>`
         ).join('');
         const links = [
           paper.code ? `<a class="paper-link code-link" href="${esc(paper.code)}" target="_blank" rel="noreferrer">Code</a>` : '',
-          paper.paper ? `<a class="paper-link" href="${esc(paper.paper)}" target="_blank" rel="noreferrer">${paperLinkLabel(paper.paper)}</a>` : '',
-          paper.project ? `<a class="paper-link" href="${esc(paper.project)}" target="_blank" rel="noreferrer">Project</a>` : ''
+          paper.paper ? `<a class="paper-link ${paperLinkLabel(paper.paper).toLowerCase()}-link" href="${esc(paper.paper)}" target="_blank" rel="noreferrer">${paperLinkLabel(paper.paper)}</a>` : '',
+          paper.project ? `<a class="paper-link project-link" href="${esc(paper.project)}" target="_blank" rel="noreferrer">Project</a>` : ''
         ].join('');
-        return `<article class="paper-row">
-          <div class="paper-year">${esc(paper.year || '—')}<span class="paper-kind">${paperType(paper)}</span></div>
+        return `<article class="paper-row" id="${paperId(paper.key)}">
+          <div class="paper-year">${esc(paper.year || '—')}<span class="paper-kind ${paperType(paper).toLowerCase()}">${paperType(paper)}</span></div>
           <div class="paper-main">
             <h4>${esc(paper.title)}</h4>
             <p class="paper-meta">${esc(displayAuthors(paper.authors))}${displayVenue(paper) ? ` <span aria-hidden="true">·</span> ${esc(displayVenue(paper))}` : ''}</p>
             <div class="paper-tags">${tags}</div>
             ${paper.comment ? `<div class="paper-comment"><div class="comment-head"><span>COMMENT</span><button class="expand-comment" type="button" aria-expanded="false">Expand</button></div><p class="comment-text">${esc(paper.comment)}</p></div>` : ''}
           </div>
-          <div class="paper-actions"><button class="bib-button" data-key="${esc(paper.key)}" type="button">Bib</button>${links}</div>
+          <div class="paper-actions"><button class="bib-button" data-key="${esc(paper.key)}" type="button">${icon('copy')}Bib</button>${links}</div>
         </article>`;
       }).join('')}
     </section>`
@@ -176,14 +189,14 @@ function render() {
 }
 
 async function copyText(text, button) {
-  const original = button.textContent;
+  const original = button.innerHTML;
   try {
     await navigator.clipboard.writeText(text);
     button.textContent = 'Copied';
   } catch {
     button.textContent = 'Unavailable';
   }
-  setTimeout(() => { button.textContent = original; }, 1200);
+  setTimeout(() => { button.innerHTML = original; }, 1200);
 }
 
 document.querySelector('#copy-all').addEventListener('click', event =>
