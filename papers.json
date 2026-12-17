@@ -1,67 +1,24 @@
 [
   {
-    "key": "Zhao2026ARDY",
-    "title": "ARDY: Autoregressive diffusion with hybrid representation for interactive human motion generation",
-    "authors": "Zhao, K. and Petrovich, M. and Zhang, H. and Wang, T. and Tang, S. and Rempe, D.",
-    "year": "2026",
-    "venue": "Proc. ACM SIGGRAPH",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4",
-      "chapter9"
-    ],
-    "paper": "https://arxiv.org/abs/2607.08741",
-    "project": "https://research.nvidia.com/labs/sil/projects/ardy/",
-    "code": "https://github.com/nv-tlabs/ardy",
-    "comment": "An autoregressive diffusion framework for real-time interactive motion generation with online text prompts and long-horizon kinematic constraints."
-  },
-  {
     "key": "HHI09",
     "title": "ARMS: Anchor-relational motion streaming for seamless solo-social motion transitions",
     "authors": "H. Liu and Q. Yu and K. Fujiwara and H. Uchiyama and K. Kiyokawa",
     "year": "2026",
-    "venue": "arXiv",
+    "venue": "Computer Vision – ECCV 2026, LNCS 17014, 509–527",
     "type": "misc",
     "chapters": [
       "chapter6"
     ],
     "paper": "https://arxiv.org/abs/2607.05733",
-    "comment": "Unifies solo motion and social interaction in a streaming diffusion model that switches between modes using relational gating."
-  },
-  {
-    "key": "HHI20",
-    "title": "Beyond mimicry: Learning whole-body human-humanoid interaction from human-human demonstrations",
-    "authors": "W.-J. Huang and Y.-Y. Zhang and Y.-L. Wei and Z.-W. Xia and J. Tan and Y.-M. Li and Z. Zhao and W.-S. Zheng",
-    "year": "2026",
-    "venue": "CVPR 2026",
-    "type": "misc",
-    "chapters": [
-      "chapter6",
-      "chapter9"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Beyond_Mimicry_Learning_Whole-Body_Human-Humanoid_Interaction_from_Human-Human_Demonstrations_CVPR_2026_paper.html",
-    "comment": "Introduces a phase-aware diffusion policy that retargets human-human demonstrations to a humanoid, preserving interaction timing and spatial relationships across whole-body actions."
-  },
-  {
-    "key": "Yu2026CMDM",
-    "title": "Causal motion diffusion models for autoregressive motion generation",
-    "authors": "Yu, Q. and Watanabe, A. and Fujiwara, K.",
-    "year": "2026",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4"
-    ],
-    "paper": "https://arxiv.org/abs/2602.22594",
-    "code": "https://github.com/lycorp-jp/CMDM",
-    "comment": "A causal diffusion transformer in a semantically aligned latent space for streaming and long-horizon text-to-motion generation."
+    "comment": "Unifies solo motion and social interaction in a streaming diffusion model that switches between modes using relational gating.",
+    "referenceNumber": 103
   },
   {
     "key": "Sun2026CoMA",
     "title": "CoMA: Compositional human motion generation with multi-modal agents",
-    "authors": "Sun, S. and De Araujo, G. and Xu, J. and Zhou, S. and Zhang, H. and Huang, Z. and You, C. and Xie, X.",
+    "authors": "Sun, S. and Xu, J. and de Araujo, G. and Zhou, S. and Zhang, H. and Huang, Z. and You, C. and Xie, X.",
     "year": "2026",
-    "venue": "Proc. AAAI Conf. Artif. Intell. (AAAI)",
+    "venue": "AAAI 2026, 40(11), 9206–9214",
     "type": "inproceedings",
     "chapters": [
       "chapter4"
@@ -69,7 +26,8 @@
     "paper": "https://arxiv.org/abs/2412.07320",
     "project": "https://gabrie-l.github.io/coma-page/",
     "code": "https://github.com/Siwensun/CoMA",
-    "comment": "An agent-based framework for compositional motion generation and editing, combining multimodal agents with a spatially aware masked motion generator."
+    "comment": "An agent-based framework for compositional motion generation and editing, combining multimodal agents with a spatially aware masked motion generator.",
+    "referenceNumber": 20
   },
   {
     "key": "HHI31",
@@ -83,75 +41,23 @@
     ],
     "code": "https://github.com/AliManjotho/coshmdm-code",
     "comment": "CoShMDM conditions latent diffusion on text and body shape, represents motion and mesh contact separately, and uses signed-distance guidance to reduce body penetration while retaining contact.",
-    "paper": "https://doi.org/10.1109/TVCG.2026.3675725"
-  },
-  {
-    "key": "HSI39",
-    "title": "Dexterous World Models",
-    "authors": "Kim, Byungjun and Kim, Taeksoo and Lee, Junyoung and Joo, Hanbyul",
-    "year": "2026",
-    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Dexterous_World_Models_CVPR_2026_paper.html",
-    "comment": "Uses scene-conditioned video diffusion and egocentric hand motion to animate plausible object interactions in static 3D environments."
-  },
-  {
-    "key": "HSI10",
-    "title": "Diffusion Implicit Policy for Unpaired Scene-Aware Motion Synthesis",
-    "authors": "Gong, Jingyu and Zhang, Chong and Liu, Fengqi and Fan, Ke and Zhou, Qianyu and Tan, Xin and Zhang, Zhizhong and Xie, Yuan",
-    "year": "2026",
-    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
-    "type": "article",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/42422/46383",
-    "project": "https://jingyugong.github.io/DiffusionImplicitPolicy/",
-    "code": "https://github.com/jingyugong/DIP",
-    "comment": "Diffusion Implicit Policy separates motion-prior learning from scene interaction, using an implicit policy at inference to synthesize scene-aware motion without paired scene-motion training examples."
+    "paper": "https://doi.org/10.1109/TVCG.2026.3675725",
+    "referenceNumber": 111
   },
   {
     "key": "HHI30",
     "title": "Disentangled hierarchical VAE for 3D human-human interaction generation",
     "authors": "Z. Geng and Z. Hayder and B. Miao and J. Liu and W. Liu and A. Mian",
     "year": "2026",
-    "venue": "arXiv",
+    "venue": "International Conference on Learning Representations (ICLR 2026)",
     "type": "misc",
     "chapters": [
       "chapter6"
     ],
-    "paper": "https://arxiv.org/abs/2603.00144",
+    "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ffd4f5a2ea6b93e9bf5af9264d568cf2-Abstract-Conference.html",
     "code": "https://github.com/ZenGengChin/dhvae-official",
-    "comment": "Uses hierarchical latent diffusion to separate shared interaction context from individual motion and improve contact plausibility."
-  },
-  {
-    "key": "HHI37",
-    "title": "DyaDiT: A multi-modal diffusion transformer for socially favorable dyadic gesture generation",
-    "authors": "Y. Peng and J.-T. Song and S. Jung and R. Liu and H. Liu and X. Chu and R. Liu and E. Wu and H. Koike and K. Kitani",
-    "year": "2026",
-    "venue": "arXiv",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "paper": "https://arxiv.org/abs/2602.23165",
-    "comment": "Generates socially appropriate dyadic gestures from both speakers’ audio, optionally conditioning on partner motion and social context."
-  },
-  {
-    "key": "Siy2026EMA",
-    "title": "EMA: Effort metric attention for anatomical effort-guided human motion diffusion",
-    "authors": "Siy, J. and Liu, H. and Hirao, Y. and Perusquia-Hernandez, M. and Uchiyama, H. and Kiyokawa, K.",
-    "year": "2026",
-    "venue": "Proc. IEEE Int. Conf. Autom. Face Gesture Recognit. (FG)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4"
-    ],
-    "paper": "https://arxiv.org/abs/2605.24566",
-    "comment": "Uses numerical effort signals and an Effort Metric Attention module to control motion intensity and body-part-level effort in human motion diffusion."
+    "comment": "Uses hierarchical latent diffusion to separate shared interaction context from individual motion and improve contact plausibility.",
+    "referenceNumber": 105
   },
   {
     "key": "Hong2026EventT2M",
@@ -164,7 +70,8 @@
       "chapter4"
     ],
     "paper": "https://openreview.net/forum?id=mXPeXZ1KWT",
-    "comment": "Decomposes complex prompts into ordered events and aligns event tokens with motion segments for better multi-action text-to-motion synthesis."
+    "comment": "Decomposes complex prompts into ordered events and aligns event tokens with motion segments for better multi-action text-to-motion synthesis.",
+    "referenceNumber": 21
   },
   {
     "key": "HSI45",
@@ -178,29 +85,31 @@
     ],
     "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/37758/41720",
     "project": "https://fantasy-amap.github.io/fantasy-hsi/",
-    "comment": "FantasyHSI uses a graph-based multi-agent video-generation pipeline to synthesize 4D human activity in user-selected scenes, coordinating agents and scene context."
+    "comment": "FantasyHSI uses a graph-based multi-agent video-generation pipeline to synthesize 4D human activity in user-selected scenes, coordinating agents and scene context.",
+    "referenceNumber": 142
   },
   {
     "key": "Wang2026FineMoLA",
     "title": "FineMoLA: Towards fine-grained motion-language alignment from clip-level supervision",
     "authors": "Wang, T. and Li, Z. and Lin, M. and Luo, S. and Shen, Y. and Bera, A. and Yang, B. and Chen, Y. V.",
     "year": "2026",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. Workshops (CVPRW)",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW 2026), HuMoGen, 5510–5519",
     "type": "inproceedings",
     "chapters": [
       "chapter4"
     ],
-    "paper": "https://arxiv.org/abs/2608.01392",
+    "paper": "https://openaccess.thecvf.com/content/CVPR2026W/HuMoGen/html/Wang_FineMoLA_Towards_Fine-Grained_Motion-Language_Alignment_from_Clip-Level_Supervision_CVPRW_2026_paper.html",
     "project": "https://hellosunnyworld.github.io/finemola/",
     "source": "arXiv and project page",
-    "comment": "Learns fine-grained frame–phrase correspondence from clip-level motion-language annotations using optimal transport and weak supervision."
+    "comment": "Learns fine-grained frame–phrase correspondence from clip-level motion-language annotations using optimal transport and weak supervision.",
+    "referenceNumber": 51
   },
   {
     "key": "Li2026FrankenMotion",
     "title": "FrankenMotion: Part-level human motion generation and composition",
     "authors": "Li, C. and Xie, X. and Cao, Y. and Geiger, A. and Pons-Moll, G.",
     "year": "2026",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026), 16420–16431",
     "type": "inproceedings",
     "chapters": [
       "chapter4"
@@ -209,7 +118,8 @@
     "project": "https://coral79.github.io/frankenmotion/",
     "code": "https://github.com/Coral79/FrankenMotion-Code",
     "source": "arXiv, project page, official code repository",
-    "comment": "Introduces temporally aligned part-level motion annotations and a diffusion framework for composing independently instructed body-part motions."
+    "comment": "Introduces temporally aligned part-level motion annotations and a diffusion framework for composing independently instructed body-part motions.",
+    "referenceNumber": 39
   },
   {
     "key": "HHI06",
@@ -218,26 +128,13 @@
     "code": "https://github.com/Jiaqi-zhang/InterDist",
     "authors": "J.-Q. Zhang and J.-J. Wang and F.-L. Zhang and M. Wang",
     "year": "2026",
-    "venue": "IEEE Transactions on Visualization and Computer Graphics",
+    "venue": "IEEE Transactions on Visualization and Computer Graphics, 32(3), 2615–2627 (2026)",
     "type": "misc",
     "chapters": [
       "chapter6"
     ],
-    "comment": "InterDist separates two people’s individual motions from their changing relative distances, then models the discrete components jointly from text to improve semantic alignment and spatial plausibility."
-  },
-  {
-    "key": "HSI47",
-    "title": "GenHSI: Controllable Generation of Human-Scene Interaction Videos",
-    "authors": "Li, Zekun and Zhou, Rui and Sajnani, Rahul and Cong, Xiaoyan and Ritchie, Daniel and Sridhar, Srinath",
-    "year": "2026",
-    "venue": "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://arxiv.org/abs/2506.19840",
-    "project": "https://ivl.cs.brown.edu/research/genhsi.html",
-    "comment": "Uses a script, 3D keyframe, and animation pipeline to generate long scene-interaction videos from character and scene images without model training."
+    "comment": "InterDist separates two people’s individual motions from their changing relative distances, then models the discrete components jointly from text to improve semantic alignment and spatial plausibility.",
+    "referenceNumber": 91
   },
   {
     "key": "HOI27",
@@ -250,48 +147,22 @@
       "chapter5"
     ],
     "paper": "https://arxiv.org/abs/2607.07880",
-    "comment": "Combines object-centric contacts, mixed-domain training, and contact augmentation to generalize full-body motion to articulated objects."
-  },
-  {
-    "key": "HHI22",
-    "title": "GNOCHI: Generative neural model for close human-human interactions",
-    "paper": "https://arxiv.org/abs/2607.10408",
-    "code": "https://github.com/GonzaloGNogales/gnochi",
-    "authors": "G. Gómez-Nogales and M. Comino-Trinidad and A. Casado-Elvira and D. Casas",
-    "year": "2026",
-    "venue": "arXiv",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "comment": "Uses a conditional VAE and collision-aware synthetic training data to generate varied, physically valid close interactions between two people."
+    "comment": "Combines object-centric contacts, mixed-domain training, and contact augmentation to generalize full-body motion to articulated objects.",
+    "referenceNumber": 72
   },
   {
     "key": "HOI14",
     "title": "HOI-PAGE: Zero-shot human-object interaction generation with part affordance guidance",
     "authors": "L. Li and A. Dai",
     "year": "2026",
-    "venue": "Proc. Int. Conf. Mach. Learn. (ICML)",
+    "venue": "Proceedings of Machine Learning Research, 306, 130607–130622 (ICML 2026)",
     "type": "inproceedings",
     "chapters": [
       "chapter5"
     ],
     "paper": "https://proceedings.mlr.press/v306/li26ac.html",
-    "comment": "HOI-PAGE represents object parts and their contact relations as affordance graphs, then uses reference interaction videos and part-level constraints to optimize zero-shot 4D motion from text."
-  },
-  {
-    "key": "HOI32",
-    "title": "Hoi3DGen: Generating high-quality human-object-interactions in 3D",
-    "authors": "A. Sharma and X. Xie and T. Fischer and E. Ilg and G. Pons-Moll",
-    "year": "2026",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR) Findings",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://arxiv.org/abs/2603.12126",
-    "project": "https://virtualhumans.mpi-inf.mpg.de/hoi3dgen/",
-    "comment": "Builds a text-to-3D pipeline and curated interaction data to generate detailed human-object meshes aligned with descriptions."
+    "comment": "HOI-PAGE represents object parts and their contact relations as affordance graphs, then uses reference interaction videos and part-level constraints to optimize zero-shot 4D motion from text.",
+    "referenceNumber": 71
   },
   {
     "key": "HOI25",
@@ -307,14 +178,15 @@
     "paper": "https://arxiv.org/abs/2506.15625",
     "project": "https://hoidini.github.io/",
     "code": "https://github.com/hoidini/HOIDiNi",
-    "comment": "Optimizes diffusion noise in separate object-contact and human-motion stages to improve text-driven interaction realism and contact accuracy."
+    "comment": "Optimizes diffusion noise in separate object-contact and human-motion stages to improve text-driven interaction realism and contact accuracy.",
+    "referenceNumber": 85
   },
   {
     "key": "HSI13",
     "title": "HOSIG: Full-Body Human-Object-Scene Interaction Generation with Hierarchical Scene Perception",
     "authors": "Yao, Wei and Sun, Yunlian and Zhang, Hongwen and Liu, Yebin and Tang, Jinhui",
     "year": "2026",
-    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "venue": "AAAI 2026, 40(14), 11901–11909",
     "type": "article",
     "chapters": [
       "chapter7"
@@ -322,34 +194,37 @@
     "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/38177/42139",
     "project": "https://yw0208.github.io/hosig/",
     "code": "https://github.com/yw0208/HOSIG",
-    "comment": "HOSIG hierarchically perceives scene layout and object affordances, selects feasible grasp anchors, and plans full-body motion for human-object-scene interactions."
+    "comment": "HOSIG hierarchically perceives scene layout and object affordances, selects feasible grasp anchors, and plans full-body motion for human-object-scene interactions.",
+    "referenceNumber": 125
   },
   {
     "key": "HSI24",
     "title": "HSI-GPT2: A Dual-Granularity Large Motion Reasoning Model with Diffusion Refinement for Human-Scene Interaction",
     "authors": "Wang, Yuan and Li, Xiang and Li, Yali and Hou, Xuege and Wang, Shengjin",
     "year": "2026",
-    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026), 16432–16442",
     "type": "inproceedings",
     "chapters": [
       "chapter7"
     ],
     "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_HSI-GPT2_A_Dual-Granularity_Large_Motion_Reasoning_Model_with_Diffusion_Refinement_CVPR_2026_paper.html",
-    "comment": "Combines dual-granularity motion tokens, diffusion decoding, and chain-of-thought reinforcement learning for scene interaction reasoning and synthesis."
+    "comment": "Combines dual-granularity motion tokens, diffusion decoding, and chain-of-thought reinforcement learning for scene interaction reasoning and synthesis.",
+    "referenceNumber": 130
   },
   {
     "key": "HSI14",
     "title": "Human Motion Synthesis in 3D Scenes via Unified Scene Semantic Occupancy",
     "authors": "Gong, Jingyu and Tong, Kunkun and Chen, Zhuoran and Yuan, Chuanhan and Chen, Mingang and Zhang, Zhizhong and Tan, Xin and Xie, Yuan",
     "year": "2026",
-    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "venue": "AAAI 2026, 40(6), 4248–4256",
     "type": "article",
     "chapters": [
       "chapter7"
     ],
     "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/42421/46382",
     "code": "https://github.com/jingyugong/SSOMotion",
-    "comment": "SSOMotion compresses scene semantic occupancy into bidirectional tri-planes and queries it frame by frame, guiding motion with both scene semantics and instruction-derived direction."
+    "comment": "SSOMotion compresses scene semantic occupancy into bidirectional tri-planes and queries it frame by frame, guiding motion with both scene semantics and instruction-derived direction.",
+    "referenceNumber": 151
   },
   {
     "key": "HSI34",
@@ -363,7 +238,8 @@
     ],
     "paper": "https://openreview.net/forum?id=TeyHNq4WlI",
     "project": "https://yudezou.github.io/InfBaGel-page/",
-    "comment": "InfBaGel iteratively updates scene conditions during consistency-model generation and applies bump-aware guidance to reduce collisions when synthesizing human-object-scene interactions."
+    "comment": "InfBaGel iteratively updates scene conditions during consistency-model generation and applies bump-aware guidance to reduce collisions when synthesizing human-object-scene interactions.",
+    "referenceNumber": 144
   },
   {
     "key": "HSI08",
@@ -377,7 +253,8 @@
     ],
     "paper": "https://zhengshi1109.github.io/IntentMotion-Web/",
     "code": "https://github.com/zhengshi119/IntentMotion",
-    "comment": "IntentMotion models the goal behind language instructions and grounds intended actions in a 3D scene to generate context-aware human movement."
+    "comment": "IntentMotion models the goal behind language instructions and grounds intended actions in a 3D scene to generate context-aware human movement.",
+    "referenceNumber": 124
   },
   {
     "key": "HHI10",
@@ -385,51 +262,55 @@
     "paper": "https://arxiv.org/abs/2512.19692",
     "authors": "P. Ruiz-Ponce and S. Escalera and J. García-Rodríguez and J. Deng and R. A. Potamias",
     "year": "2026",
-    "venue": "arXiv",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026), 23559–23569",
     "type": "misc",
     "chapters": [
       "chapter6"
     ],
-    "comment": "Presents an autoregressive diffusion model for text-conditioned full-body interactions, with dedicated hand-motion branches and long-context adaptation."
+    "comment": "Presents an autoregressive diffusion model for text-conditioned full-body interactions, with dedicated hand-motion branches and long-context adaptation.",
+    "referenceNumber": 106
   },
   {
     "key": "HHI24",
     "title": "InterCMDM: Block-causal diffusion for autoregressive human interaction generation",
     "authors": "Q. Yu and K. Fujiwara",
     "year": "2026",
-    "venue": "arXiv",
+    "venue": "Computer Vision – ECCV 2026, LNCS 17030, 20–37",
     "type": "misc",
     "chapters": [
       "chapter6"
     ],
-    "paper": "https://arxiv.org/abs/2607.01743",
-    "comment": "Uses block-causal latent diffusion and configurable attention masks for stable, streaming two-person interaction generation."
+    "paper": "https://link.springer.com/chapter/10.1007/978-3-032-37531-5_2",
+    "comment": "Uses block-causal latent diffusion and configurable attention masks for stable, streaming two-person interaction generation.",
+    "referenceNumber": 99
   },
   {
     "key": "HHI03",
     "title": "InterEdit: Navigating text-guided 3D dyadic human motion editing",
-    "paper": "https://arxiv.org/abs/2603.13082",
+    "paper": "https://link.springer.com/chapter/10.1007/978-3-032-37602-2_33",
     "authors": "Y. Yang and D. Wen and L. Qi and W. Kong and J. Zheng and R. Liu and Y. Chen and C. Wu and K. Yang and Y. Fu and D. P. Paudel and L. Van Gool and K. Peng",
     "year": "2026",
-    "venue": "arXiv",
+    "venue": "Computer Vision – ECCV 2026, LNCS, 583–601",
     "type": "misc",
     "chapters": [
       "chapter6"
     ],
-    "comment": "Introduces a two-person motion-editing dataset and diffusion model that aligns text instructions with interaction semantics and motion timing."
+    "comment": "Introduces a two-person motion-editing dataset and diffusion model that aligns text instructions with interaction semantics and motion timing.",
+    "referenceNumber": 93
   },
   {
     "key": "HHI33",
     "title": "InterMamba: Efficient human-human interaction generation with adaptive spatio-temporal Mamba",
-    "paper": "https://arxiv.org/abs/2506.03084",
+    "paper": "https://doi.org/10.1109/TVCG.2025.3635116",
     "authors": "Z. Wu and Y. Sun and Y. Chen and X. Gu and R. Liu and J. Chen",
     "year": "2026",
-    "venue": "arXiv",
-    "type": "misc",
+    "venue": "IEEE Transactions on Visualization and Computer Graphics, 32(2), 1928–1940 (2026)",
+    "type": "article",
     "chapters": [
       "chapter6"
     ],
-    "comment": "InterMamba uses adaptive spatial and temporal Mamba branches to model individual motion and cross-person interaction efficiently for human-human motion generation."
+    "comment": "InterMamba uses adaptive spatial and temporal Mamba branches to model individual motion and cross-person interaction efficiently for human-human motion generation.",
+    "referenceNumber": 109
   },
   {
     "key": "HHI08",
@@ -443,33 +324,8 @@
     ],
     "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/37196/41158",
     "code": "https://github.com/Lighten001/InterMoE",
-    "comment": "InterMoE routes temporal motion features to specialized experts using both text semantics and motion context, helping preserve individual characteristics and follow interaction descriptions."
-  },
-  {
-    "key": "HSI38",
-    "title": "InterPhys: Physics-Aware Human Motion Synthesis in a Dynamic Scene",
-    "authors": "Xing, Chaoyue and Mao, Wei and Liu, Miaomiao",
-    "year": "2026",
-    "venue": "arXiv",
-    "type": "misc",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://arxiv.org/abs/2605.01036",
-    "comment": "Models body, scene, and object forces together to synthesize motion with physically balanced contacts in dynamic environments."
-  },
-  {
-    "key": "HOI18",
-    "title": "InterPrior: Scaling generative control for physics-based human-object interactions",
-    "authors": "S. Xu and S. Schulter and M. Ziyadi and X. He and X. Fei and Y.-X. Wang and L. Gui",
-    "year": "2026",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://arxiv.org/abs/2602.06035",
-    "comment": "Distills imitation skills into a goal-conditioned policy, then uses physical perturbations and reinforcement learning to generalize interactions."
+    "comment": "InterMoE routes temporal motion features to specialized experts using both text semantics and motion context, helping preserve individual characteristics and follow interaction descriptions.",
+    "referenceNumber": 102
   },
   {
     "key": "Li2026IRGMotionLLM",
@@ -483,7 +339,8 @@
     ],
     "paper": "https://arxiv.org/abs/2512.10730",
     "code": "https://github.com/HumanMLLM/IRG-MotionLLM",
-    "comment": "Interleaves motion generation, assessment, and refinement in a three-stage motion-language model to improve text-motion alignment."
+    "comment": "Interleaves motion generation, assessment, and refinement in a three-stage motion-language model to improve text-motion alignment.",
+    "referenceNumber": 52
   },
   {
     "key": "Jiang2026LaMoGen",
@@ -497,33 +354,22 @@
     ],
     "paper": "https://arxiv.org/abs/2603.11605",
     "project": "https://jjkislele.github.io/LaMoGen/",
-    "comment": "Maps natural-language instructions into LabanLite symbols and uses LLM-guided symbolic planning to generate temporally ordered, body-part-level motion."
+    "comment": "Maps natural-language instructions into LabanLite symbols and uses LLM-guided symbolic planning to generate temporally ordered, body-part-level motion.",
+    "referenceNumber": 22
   },
   {
     "key": "HOI24",
     "title": "MaMi-HOI: Harmonizing global kinematics and local geometry for human-object interaction generation",
     "authors": "H. Wang and S. Wang and Q. Liu",
     "year": "2026",
-    "venue": "Proc. Int. Conf. Mach. Learn. (ICML)",
+    "venue": "Proceedings of Machine Learning Research, 306, 130623–130640 (ICML 2026)",
     "type": "inproceedings",
     "chapters": [
       "chapter5"
     ],
     "paper": "https://proceedings.mlr.press/v306/wang26id.html",
-    "comment": "MaMi-HOI combines a kinematic adapter for natural global trajectories with a geometry-aware adapter for precise local contacts, addressing the trade-off between fluid motion and object alignment."
-  },
-  {
-    "key": "HOI33",
-    "title": "MOCHI: Motion enhancement of collaborative human-object interactions",
-    "authors": "J. Lee and Y. Choi and J. Won",
-    "year": "2026",
-    "venue": "ACM Trans. Graph.",
-    "type": "article",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://arxiv.org/abs/2606.18243",
-    "comment": "Repairs noisy collaborative interaction captures by optimizing grasps and refining multi-person motion with diffusion-based priors."
+    "comment": "MaMi-HOI combines a kinematic adapter for natural global trajectories with a geometry-aware adapter for precise local contacts, addressing the trade-off between fluid motion and object alignment.",
+    "referenceNumber": 86
   },
   {
     "key": "He2026MoLingo",
@@ -538,21 +384,23 @@
     "chapters": [
       "chapter4"
     ],
-    "comment": "MoLingo studies continuous-latent diffusion for text-to-motion generation. It introduces a semantically aligned motion encoder trained with frame-level text labels and compares text-conditioning strategies, finding multi-token cross-attention improves realism and text-motion alignment."
+    "comment": "MoLingo studies continuous-latent diffusion for text-to-motion generation. It introduces a semantically aligned motion encoder trained with frame-level text labels and compares text-conditioning strategies, finding multi-token cross-attention improves realism and text-motion alignment.",
+    "referenceNumber": 53
   },
   {
     "key": "Wang2026MotionGPT2",
     "title": "MotionGPT-2: A general-purpose motion-language model for motion generation and understanding",
     "paper": "https://arxiv.org/abs/2410.21747",
-    "authors": "Wang, Y. and Huang, D. and Zhang, Y. and Ouyang, W. and Jiao, J. and Feng, X. and Zhou, Y. and Wan, P. and Tang, S. and Xu, D.",
+    "authors": "Wang, Y. and Huang, D. and Zhang, Y. and Ouyang, W. and Jiao, J. and Feng, X. and Xu, D. and Tang, S.",
     "year": "2026",
-    "venue": "IEEE Trans. Circuits Syst. Video Technol.",
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology, 36(8), 11027–11041 (2026)",
     "type": "article",
     "chapters": [
       "chapter4",
       "chapter9"
     ],
-    "comment": "MotionGPT-2 is a large motion-language model that represents text and pose inputs as discrete tokens and uses a pretrained language model for multiple motion tasks. Its Part-Aware VQ-VAE supports detailed body and hand motion representations."
+    "comment": "MotionGPT-2 is a large motion-language model that represents text and pose inputs as discrete tokens and uses a pretrained language model for multiple motion tasks. Its Part-Aware VQ-VAE supports detailed body and hand motion representations.",
+    "referenceNumber": 63
   },
   {
     "key": "Li2026MotionHiFlow",
@@ -567,20 +415,8 @@
     "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_MotionHiFlow_Text-to-Motion_via_Hierarchical_Flow_Matching_CVPR_2026_paper.html",
     "code": "https://github.com/ai-lh/MotionHiFlow",
     "source": "CVF Open Access and official code repository",
-    "comment": "A hierarchical flow-matching framework that progressively generates motion from coarse temporal structure to fine details, with topology-aware motion encoding."
-  },
-  {
-    "key": "Chen2026MoTiGA",
-    "title": "Multi-level causal LLM-based text-to-motion generation with human alignment",
-    "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Multi-level_Causal_LLM-based_Text-to-Motion_Generation_with_Human_Alignment_CVPR_2026_paper.html",
-    "authors": "Chen, X. and Bao, Q. and Liu, X. and Fang, J. and Fang, J. and Zhang, Y. and Mei, T. and Liu, W.",
-    "year": "2026",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4"
-    ],
-    "comment": "MoTiGA targets causal language-model-based text-to-motion generation and human preference alignment, using causal residual quantization, time-lagged causal prediction, and a multi-level preference optimization strategy."
+    "comment": "A hierarchical flow-matching framework that progressively generates motion from coarse temporal structure to fine details, with topology-aware motion encoding.",
+    "referenceNumber": 47
   },
   {
     "key": "Zheng2026MoScale",
@@ -594,21 +430,8 @@
     "chapters": [
       "chapter4"
     ],
-    "comment": "MoScale generates motion from coarse to fine temporal scales with a next-scale autoregressive model. Cross-scale and within-scale refinement improve long-range semantic structure and support motion generation and editing."
-  },
-  {
-    "key": "HOI31",
-    "title": "OneHOI: Unifying human-object interaction generation and editing",
-    "authors": "J. T. Hoe and W. Hu and X. Jiang and Y.-P. Tan and C. S. Chan",
-    "year": "2026",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Hoe_OneHOI_Unifying_Human-Object_Interaction_Generation_and_Editing_CVPR_2026_paper.html",
-    "project": "https://jiuntian.github.io/OneHOI/",
-    "comment": "Unifies human-object interaction generation and editing in a relational diffusion transformer with structured conditions for multiple interactions."
+    "comment": "MoScale generates motion from coarse to fine temporal scales with a next-scale autoregressive model. Cross-scale and within-scale refinement improve long-range semantic structure and support motion generation and editing.",
+    "referenceNumber": 46
   },
   {
     "key": "Fan2026OpenMotionDoor",
@@ -622,7 +445,8 @@
     "chapters": [
       "chapter4"
     ],
-    "comment": "Open the Motion Door decomposes open-vocabulary motion descriptions into atomic components and recomposes them for motion generation, addressing the gap between flexible language instructions and motion-generation models."
+    "comment": "Open the Motion Door decomposes open-vocabulary motion descriptions into atomic components and recomposes them for motion generation, addressing the gap between flexible language instructions and motion-generation models.",
+    "referenceNumber": 40
   },
   {
     "key": "Heo2026ParTY",
@@ -636,7 +460,8 @@
     ],
     "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Heo_ParTY_Part-Guidance_for_Expressive_Text-to-Motion_Synthesis_CVPR_2026_paper.html",
     "project": "https://visualsciencelab-khu.github.io/ParTY_project/",
-    "comment": "Generates expressive part motions, grounds text to body regions, and fuses them into coherent full-body movement."
+    "comment": "Generates expressive part motions, grounds text to body regions, and fuses them into coherent full-body movement.",
+    "referenceNumber": 41
   },
   {
     "key": "Weng2026ReAlign",
@@ -650,7 +475,8 @@
     ],
     "paper": "https://arxiv.org/abs/2511.19217",
     "code": "https://github.com/wengwanjiang/ReAlign",
-    "comment": "Guides diffusion denoising with step-aware rewards that jointly assess text alignment and motion realism."
+    "comment": "Guides diffusion denoising with step-aware rewards that jointly assess text alignment and motion realism.",
+    "referenceNumber": 54
   },
   {
     "key": "HHI17",
@@ -665,7 +491,8 @@
     "chapters": [
       "chapter6"
     ],
-    "comment": "ReMoGen combines a frozen text-conditioned motion prior with domain-specific interaction modules and frame-wise refinement to generate low-latency reactions across human-human and human-scene settings."
+    "comment": "ReMoGen combines a frozen text-conditioned motion prior with domain-specific interaction modules and frame-wise refinement to generate low-latency reactions across human-human and human-scene settings.",
+    "referenceNumber": 98
   },
   {
     "key": "Hwang2026ScaleMoGen",
@@ -679,7 +506,8 @@
     "chapters": [
       "chapter4"
     ],
-    "comment": "ScaleMoGen uses scale-wise autoregressive prediction to generate text-driven human motion from coarse to fine temporal resolutions."
+    "comment": "ScaleMoGen uses scale-wise autoregressive prediction to generate text-driven human motion from coarse to fine temporal resolutions.",
+    "referenceNumber": 48
   },
   {
     "key": "HSI16",
@@ -693,7 +521,8 @@
     ],
     "paper": "https://arxiv.org/abs/2602.20476",
     "code": "https://github.com/anindita127/SceMoS",
-    "comment": "Separates global scene planning from local motion execution using bird’s-eye semantic features and geometry-grounded motion tokens."
+    "comment": "Separates global scene planning from local motion execution using bird’s-eye semantic features and geometry-grounded motion tokens.",
+    "referenceNumber": 126
   },
   {
     "key": "Dang2026SegMo",
@@ -706,20 +535,8 @@
       "chapter4"
     ],
     "paper": "https://openaccess.thecvf.com/content/WACV2026/html/Dang_SegMo_Segment-aligned_Text_to_3D_Human_Motion_Generation_WACV_2026_paper.html",
-    "comment": "Aligns text and motion at segment level by extracting ordered action phrases and corresponding motion segments."
-  },
-  {
-    "key": "HOI34",
-    "title": "TeamHOI: Learning a unified policy for cooperative human-object interactions with any team size",
-    "authors": "S. Lionar and G. H. Lee",
-    "year": "2026",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://arxiv.org/abs/2603.07988",
-    "comment": "Trains one decentralized policy for cooperative object interaction across varying team sizes using teammate tokens and masked motion priors."
+    "comment": "Aligns text and motion at segment level by extracting ordered action phrases and corresponding motion segments.",
+    "referenceNumber": 55
   },
   {
     "key": "HOI01",
@@ -733,7 +550,8 @@
     ],
     "paper": "https://arxiv.org/abs/2603.24383",
     "code": "https://github.com/Songjin-Cai/ViHOI",
-    "comment": "Extracts visual and textual interaction cues from reference images and conditions a diffusion model to generalize human-object motion to new tasks."
+    "comment": "Extracts visual and textual interaction cues from reference images and conditions a diffusion model to generalize human-object motion to new tasks.",
+    "referenceNumber": 68
   },
   {
     "key": "HHI07",
@@ -747,20 +565,22 @@
     "chapters": [
       "chapter6"
     ],
-    "comment": "Combines continual language-model pretraining on motion-text data with instruction tuning across motion description, generation, prediction, and reaction, providing one framework for motion reasoning and synthesis."
+    "comment": "Combines continual language-model pretraining on motion-text data with instruction tuning across motion description, generation, prediction, and reaction, providing one framework for motion reasoning and synthesis.",
+    "referenceNumber": 117
   },
   {
     "key": "HOI49",
     "title": "Auto-regressive diffusion for generating 3D human-object interactions",
     "authors": "Z. Geng and Z. Hayder and W. Liu and A. S. Mian",
     "year": "2025",
-    "venue": "Proc. AAAI Conf. Artif. Intell. (AAAI)",
+    "venue": "AAAI 2025, 39(3), 3131–3139",
     "type": "inproceedings",
     "chapters": [
       "chapter5"
     ],
     "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/32322/34477",
-    "comment": "Generates long 3D human-object sequences autoregressively while preserving interaction consistency across time."
+    "comment": "Generates long 3D human-object sequences autoregressively while preserving interaction consistency across time.",
+    "referenceNumber": 73
   },
   {
     "key": "HOI15",
@@ -773,7 +593,8 @@
       "chapter5"
     ],
     "paper": "https://arxiv.org/abs/2410.07164",
-    "comment": "Generates animatable 4D human-object interactions from text by estimating contact regions and optimizing human-object motion correspondence."
+    "comment": "Generates animatable 4D human-object interactions from text by estimating contact regions and optimizing human-object motion correspondence.",
+    "referenceNumber": 87
   },
   {
     "key": "HOI19",
@@ -787,21 +608,8 @@
     ],
     "paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Zeng_ChainHOI_Joint-based_Kinematic_Chain_Modeling_for_Human-Object_Interaction_Generation_CVPR_2025_paper.html",
     "code": "https://github.com/qinghuannn/ChainHOI",
-    "comment": "Models object interaction through joint graphs and kinematic chains to generate semantically consistent human-object motion."
-  },
-  {
-    "key": "HHI54",
-    "title": "CoheDancers: Enhancing interactive group dance generation through music-driven coherence decomposition",
-    "paper": "https://arxiv.org/abs/2412.19123",
-    "project": "https://sun-happy-ykx.github.io/CoheDancers/",
-    "authors": "K. Yang and X. Tang and H. Wu and B. Qin and H. Liu and J. He and Z. Fan",
-    "year": "2025",
-    "venue": "arXiv",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "comment": "Decomposes group-dance coherence into synchronization, naturalness, and fluidity, and introduces the I-Dancers interaction dataset."
+    "comment": "Models object interaction through joint graphs and kinematic chains to generate semantically consistent human-object motion.",
+    "referenceNumber": 75
   },
   {
     "key": "HHI39",
@@ -816,21 +624,8 @@
       "chapter6",
       "chapter8"
     ],
-    "comment": "CORE4D presents a real and synthetic dataset for collaborative human-object rearrangement, with 1,000 captured sequences and retargeted data extending the collection to 11,000 sequences across 3,000 object shapes."
-  },
-  {
-    "key": "HHI13",
-    "title": "DuetGen: Music driven two-person dance generation via hierarchical masked modeling",
-    "paper": "https://arxiv.org/abs/2506.18680",
-    "project": "https://anindita127.github.io/DuetGen/",
-    "authors": "A. Ghosh and B. Zhou and R. Dabral and J. Wang and V. Golyanik and C. Theobalt and P. Slusallek and C. Guo",
-    "year": "2025",
-    "venue": "arXiv",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "comment": "Generates duet dances from music with hierarchical motion tokens and masked transformers for partner coordination."
+    "comment": "CORE4D presents a real and synthetic dataset for collaborative human-object rearrangement, with 1,000 captured sequences and retargeted data extending the collection to 11,000 sequences across 3,000 object shapes.",
+    "referenceNumber": 195
   },
   {
     "key": "HHI26",
@@ -838,12 +633,13 @@
     "paper": "https://openaccess.thecvf.com/content/CVPR2025W/HuMoGen/html/Tanke_Dyadic_Mamba_Long-term_Dyadic_Human_Motion_Synthesis_CVPRW_2025_paper.html",
     "authors": "J. Tanke and T. Shibuya and K. Uchida and K. Saito and Y. Mitsufuji",
     "year": "2025",
-    "venue": "CVPR Workshop 2025",
+    "venue": "CVPR 2025 Workshop on Human Motion Generation (HuMoGen)",
     "type": "misc",
     "chapters": [
       "chapter6"
     ],
-    "comment": "Dyadic Mamba uses state-space models to synthesize text-conditioned two-person motion over long durations and introduces a benchmark for assessing long-term motion quality."
+    "comment": "Dyadic Mamba uses state-space models to synthesize text-conditioned two-person motion over long durations and introduces a benchmark for assessing long-term motion quality.",
+    "referenceNumber": 107
   },
   {
     "key": "HOI28",
@@ -857,7 +653,8 @@
     ],
     "paper": "https://arxiv.org/abs/2503.23121",
     "code": "https://github.com/Huanggh531/EJIM",
-    "comment": "Uses dual-branch Mamba modules and progressive joint selection to model detailed text-guided human-object interaction efficiently."
+    "comment": "Uses dual-branch Mamba modules and progressive joint selection to model detailed text-guided human-object interaction efficiently.",
+    "referenceNumber": 77
   },
   {
     "key": "Zhang2025EnergyMoGen",
@@ -871,7 +668,8 @@
     ],
     "paper": "https://arxiv.org/abs/2412.14706",
     "project": "https://jiro-zhang.github.io/EnergyMoGen/",
-    "comment": "Composes motion diffusion and semantic energy models to generate complex motions from multiple text concepts."
+    "comment": "Composes motion diffusion and semantic energy models to generate complex motions from multiple text concepts.",
+    "referenceNumber": 62
   },
   {
     "key": "HHI04",
@@ -886,7 +684,8 @@
     "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Lim_Event-Driven_Storytelling_with_Multiple_Lifelike_Humans_in_a_3D_Scene_ICCV_2025_paper.html",
     "project": "https://rms0329.github.io/Event-Driven-Storytelling/",
     "code": "https://github.com/rms0329/Event-Driven-Storytelling",
-    "comment": "Plans multi-person scene narratives as short events, then generates context-aware character motion and spatial arrangements."
+    "comment": "Plans multi-person scene narratives as short events, then generates context-aware character motion and spatial arrangements.",
+    "referenceNumber": 118
   },
   {
     "key": "Fan2025BOCO",
@@ -899,23 +698,22 @@
       "chapter4"
     ],
     "paper": "https://doi.org/10.1109/ICME59968.2025.11209885",
-    "comment": "Enables fine-grained body-part control in text-driven motion synthesis with interactive intention conditions."
+    "comment": "Enables fine-grained body-part control in text-driven motion synthesis with interactive intention conditions.",
+    "referenceNumber": 37
   },
   {
-    "key": "HHI47",
-    "title": "FreeDance: Towards harmonic free-number group dance generation via a unified framework",
-    "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhao_FreeDance_Towards_Harmonic_Free-Number_Group_Dance_Generation_via_a_Unified_ICCV_2025_paper.html",
-    "project": "https://tsukasane.github.io/FreeDance/",
-    "code": "https://github.com/Tsukasane/FreeDance",
-    "authors": "Y. Zhao and Y. Wang and L. Wen and H. Zhang and X. Qi",
+    "key": "Wu2025FineMotion",
+    "title": "FineMotion: A Dataset and Benchmark with Both Spatial and Temporal Annotation for Fine-Grained Motion Generation and Editing",
+    "authors": "Wu, Bizhu and Xie, Jinheng and Ding, Meidan and Kong, Zhe and Ren, Jianfeng and Bai, Ruibin and Qu, Rong and Shen, Linlin",
     "year": "2025",
-    "venue": "ICCV 2025",
-    "type": "misc",
+    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
+    "type": "inproceedings",
     "chapters": [
-      "chapter6",
-      "chapter9"
+      "chapter8"
     ],
-    "comment": "Uses masked motion tokens, music alignment, and temporal interaction modeling to generate group dance for variable dancer counts."
+    "paper": "https://arxiv.org/abs/2507.19850",
+    "comment": "Introduces a fine-grained motion dataset with body-part descriptions at snippet and sequence levels, plus generation and editing benchmarks.",
+    "referenceNumber": 167
   },
   {
     "key": "HSI05",
@@ -928,7 +726,8 @@
     "chapters": [
       "chapter7"
     ],
-    "comment": "Grounds text-driven motion in open-vocabulary scene features distilled from segmentation models, improving target-object localization."
+    "comment": "Grounds text-driven motion in open-vocabulary scene features distilled from segmentation models, improving target-object localization.",
+    "referenceNumber": 122
   },
   {
     "key": "HOI13",
@@ -942,22 +741,24 @@
     ],
     "paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Xue_Guiding_Human-Object_Interactions_with_Rich_Geometry_and_Relations_CVPR_2025_paper.html",
     "project": "https://lalalfdhh.github.io/rog_page/",
-    "comment": "Uses detailed object keypoints and interaction distance fields to guide diffusion toward geometry-aware human-object motion."
+    "comment": "Uses detailed object keypoints and interaction distance fields to guide diffusion toward geometry-aware human-object motion.",
+    "referenceNumber": 74
   },
   {
-    "key": "HOI50",
-    "title": "HOComp: Interaction-aware human-object composition",
-    "authors": "D. Liang and J. Jia and Y. Liu and R. W. H. Lau",
+    "key": "HOI10",
+    "title": "HOI-Diff: Text-driven synthesis of 3D human-object interactions using diffusion models",
+    "authors": "X. Peng and Y. Xie and Z. Wu and V. Jampani and D. Sun and H. Jiang",
     "year": "2025",
-    "venue": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
+    "venue": "CVPR 2025 Workshop (HuMoGen)",
     "type": "inproceedings",
     "chapters": [
       "chapter5"
     ],
-    "paper": "https://arxiv.org/abs/2507.16813",
-    "project": "https://dliang293.github.io/HOComp-project/",
-    "code": "https://github.com/dliang293/HOComp",
-    "comment": "Composes foreground objects into human images with pose and appearance constraints for natural interaction, alongside the IHOC dataset."
+    "paper": "https://openaccess.thecvf.com/content/CVPR2025W/HuMoGen/papers/Peng_HOI-Diff_Text-Driven_Synthesis_of_3D_Human-Object_Interactions_using_Diffusion_Models_CVPRW_2025_paper.pdf",
+    "project": "https://neu-vi.github.io/HOI-Diff/",
+    "code": "https://github.com/neu-vi/HOI-Diff",
+    "comment": "Combines human-object diffusion with text-conditioned contact prediction to generate diverse interactions with close physical contact.",
+    "referenceNumber": 82
   },
   {
     "key": "HOI48",
@@ -971,7 +772,8 @@
     ],
     "paper": "https://arxiv.org/abs/2507.01737",
     "project": "https://wulin97.github.io/hoi-dyn/",
-    "comment": "Treats human motion as the driver and object motion as the response, using a learned dynamics model to improve interaction consistency."
+    "comment": "Treats human motion as the driver and object motion as the response, using a learned dynamics model to improve interaction consistency.",
+    "referenceNumber": 84
   },
   {
     "key": "HOI05",
@@ -985,22 +787,8 @@
     ],
     "paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Huang_HOIGPT_Learning_Long-Sequence_Hand-Object_Interaction_with_Language_Models_CVPR_2025_paper.html",
     "code": "https://github.com/Mingzhen-Huang/HOIGPT",
-    "comment": "Uses a language model and physical interaction tokens to caption, generate, and complete hand-object motion sequences."
-  },
-  {
-    "key": "HOI40",
-    "title": "How do I do that? Synthesizing 3D hand motion and contacts for everyday interactions",
-    "authors": "A. Prakash and B. Lundell and D. Andreychuk and D. Forsyth and S. Gupta and H. Sawhney",
-    "year": "2025",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Prakash_How_Do_I_Do_That_Synthesizing_3D_Hand_Motion_and_Contacts_for_Everyday_Interactions_CVPR_2025_paper.html",
-    "project": "https://bit.ly/LatentAct",
-    "code": "https://github.com/ap229997/latentact",
-    "comment": "Synthesizes everyday hand-object motion and contact from text to support everyday interaction scenarios."
+    "comment": "Uses a language model and physical interaction tokens to caption, generate, and complete hand-object motion sequences.",
+    "referenceNumber": 76
   },
   {
     "key": "HSI23",
@@ -1013,7 +801,8 @@
       "chapter7"
     ],
     "paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_HSI-GPT_A_General-Purpose_Large_Scene-Motion-Language_Model_for_Human_Scene_Interaction_CVPR_2025_paper.html",
-    "comment": "Introduces a general-purpose scene-motion-language model for multimodal human-scene interaction generation, understanding, and completion."
+    "comment": "Introduces a general-purpose scene-motion-language model for multimodal human-scene interaction generation, understanding, and completion.",
+    "referenceNumber": 129
   },
   {
     "key": "HHI44",
@@ -1027,7 +816,8 @@
     "chapters": [
       "chapter6"
     ],
-    "comment": "Introduces a large two-person activity dataset and models long, expressive interactions from multimodal recordings."
+    "comment": "Introduces a large two-person activity dataset and models long, expressive interactions from multimodal recordings.",
+    "referenceNumber": 199
   },
   {
     "key": "HOI37",
@@ -1042,21 +832,8 @@
     "paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Xu_InterAct_Advancing_Large-Scale_Versatile_3D_Human-Object_Interaction_Generation_CVPR_2025_paper.html",
     "project": "https://sirui-xu.github.io/InterAct/",
     "code": "https://github.com/wzyabcas/InterAct",
-    "comment": "Standardizes and expands human-object interaction motion data, corrects contact artifacts, and defines generation benchmarks."
-  },
-  {
-    "key": "HOI02",
-    "title": "InteractAnything: Zero-shot human object interaction synthesis via LLM feedback and object affordance parsing",
-    "authors": "J. Zhang and Y. Chen and Z. Wang and J. Yang and Y. Wang and S. Huang",
-    "year": "2025",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://arxiv.org/abs/2505.24315",
-    "project": "https://jinluzhang.site/projects/interactanything/",
-    "comment": "Combines language-model reasoning, image-based affordance extraction, and contact optimization for zero-shot interaction with unseen objects."
+    "comment": "Standardizes and expands human-object interaction motion data, corrects contact artifacts, and defines generation benchmarks.",
+    "referenceNumber": 183
   },
   {
     "key": "HSI41",
@@ -1070,7 +847,8 @@
     ],
     "paper": "https://arxiv.org/abs/2509.23612",
     "project": "https://cxhcmhhh.github.io/InteractMoveProject/",
-    "comment": "Introduces movable-object scene interactions and predicts object affordances and hand contacts before optimizing collision-aware motion."
+    "comment": "Introduces movable-object scene interactions and predicts object affordances and hand contacts before optimizing collision-aware motion.",
+    "referenceNumber": 143
   },
   {
     "key": "HHI29",
@@ -1084,21 +862,8 @@
       "chapter6",
       "chapter9"
     ],
-    "comment": "InterMask represents two-person motion as 2D discrete token maps and uses collaborative masked modeling to generate interacting motions, with support for reaction generation."
-  },
-  {
-    "key": "HOI23",
-    "title": "InterMimic: Towards universal whole-body control for physics-based human-object interactions",
-    "authors": "S. Xu and H. Y. Ling and Y.-X. Wang and L.-Y. Gui",
-    "year": "2025",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Xu_InterMimic_Towards_Universal_Whole-Body_Control_for_Physics-Based_Human-Object_Interactions_CVPR_2025_paper.html",
-    "project": "https://sirui-xu.github.io/InterMimic/",
-    "comment": "Scales whole-body physics-based interaction learning through expert imitation, policy distillation, and reinforcement learning."
+    "comment": "InterMask represents two-person motion as 2D discrete token maps and uses collaborative masked modeling to generate interacting motions, with support for reaction generation.",
+    "referenceNumber": 104
   },
   {
     "key": "Zhang2025KinMo",
@@ -1113,7 +878,8 @@
     ],
     "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_KinMo_Kinematic-aware_Human_Motion_Understanding_and_Generation_ICCV_2025_paper.html",
     "project": "https://andypinxinliu.github.io/KinMo/",
-    "comment": "Adds hierarchical kinematic descriptions and coarse-to-fine text-motion alignment for detailed motion understanding, generation, and editing."
+    "comment": "Adds hierarchical kinematic descriptions and coarse-to-fine text-motion alignment for detailed motion understanding, generation, and editing.",
+    "referenceNumber": 18
   },
   {
     "key": "HHI48",
@@ -1127,7 +893,8 @@
       "chapter9"
     ],
     "paper": "https://arxiv.org/abs/2505.14087",
-    "comment": "Combines multi-character interaction synthesis with transition planning to coordinate dense group interactions."
+    "comment": "Combines multi-character interaction synthesis with transition planning to coordinate dense group interactions.",
+    "referenceNumber": 116
   },
   {
     "key": "HOI36",
@@ -1140,7 +907,8 @@
       "chapter5"
     ],
     "paper": "https://arxiv.org/abs/2511.20446",
-    "comment": "Introduces human-human-object interaction data and combines text-to-person and text-to-object interaction models to synthesize shared activities."
+    "comment": "Introduces human-human-object interaction data and combines text-to-person and text-to-object interaction models to synthesize shared activities.",
+    "referenceNumber": 78
   },
   {
     "key": "Pinyoanuntapong2025MaskControl",
@@ -1154,7 +922,8 @@
     ],
     "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Pinyoanuntapong_MaskControl_Spatio-Temporal_Control_for_Masked_Motion_Synthesis_ICCV_2025_paper.html",
     "code": "https://github.com/exitudio/MaskControl",
-    "comment": "Adds precise spatial and temporal joint control to masked motion generation through differentiable sampling, logit regularization, and inference-time logit optimization."
+    "comment": "Adds precise spatial and temporal joint control to masked motion generation through differentiable sampling, logit regularization, and inference-time logit optimization.",
+    "referenceNumber": 31
   },
   {
     "key": "HHI41",
@@ -1168,7 +937,8 @@
     "chapters": [
       "chapter6"
     ],
-    "comment": "MDD is a duet-dance dataset combining motion capture, music, and over 10,000 fine-grained text descriptions across 15 genres. It supports text-and-music-conditioned duet generation and dance accompaniment tasks."
+    "comment": "MDD is a duet-dance dataset combining motion capture, music, and over 10,000 fine-grained text descriptions across 15 genres. It supports text-and-music-conditioned duet generation and dance accompaniment tasks.",
+    "referenceNumber": 198
   },
   {
     "key": "HHI12",
@@ -1181,20 +951,8 @@
     "chapters": [
       "chapter6"
     ],
-    "comment": "Learns to mix pre-trained motion diffusion models dynamically according to text conditions for fine-grained multi-person control."
-  },
-  {
-    "key": "HHI28",
-    "title": "Motion in-betweening for densely interacting characters",
-    "authors": "X. Zhang and Z. Chang and Q. Men and H. P. H. Shum",
-    "year": "2025",
-    "venue": "arXiv",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "paper": "https://arxiv.org/abs/2510.00314",
-    "comment": "Introduces cross-space in-betweening with long-horizon stabilization for two characters performing coordinated actions between key poses."
+    "comment": "Learns to mix pre-trained motion diffusion models dynamically according to text conditions for fine-grained multi-person control.",
+    "referenceNumber": 101
   },
   {
     "key": "Wu2025MotionAgent",
@@ -1209,7 +967,8 @@
     "paper": "https://arxiv.org/abs/2405.17013",
     "project": "https://knoxzhao.github.io/Motion-Agent",
     "code": "https://github.com/szqwu/Motion-Agent",
-    "comment": "A conversational framework for motion generation, editing, and understanding that connects an LLM-based motion agent with discrete motion tokens."
+    "comment": "A conversational framework for motion generation, editing, and understanding that connects an LLM-based motion agent with discrete motion tokens.",
+    "referenceNumber": 19
   },
   {
     "key": "Bian2025MotionCraft",
@@ -1223,22 +982,8 @@
     "chapters": [
       "chapter4"
     ],
-    "comment": "MotionCraft is a diffusion transformer for whole-body motion generation with plug-and-play text, speech, and music controls."
-  },
-  {
-    "key": "Guo2025MotionLab",
-    "title": "MotionLab: Unified human motion generation and editing via the motion-condition-motion paradigm",
-    "authors": "Guo, Z. and Hu, Z. and Soh, D. W. and Zhao, N.",
-    "year": "2025",
-    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Guo_MotionLab_Unified_Human_Motion_Generation_and_Editing_via_the_Motion-Condition-Motion_ICCV_2025_paper.html",
-    "project": "https://diouo.github.io/motionlab.github.io/",
-    "code": "https://github.com/Diouo/MotionLab",
-    "comment": "Unifies motion generation and editing as a source-motion-to-target-motion mapping guided by task conditions."
+    "comment": "MotionCraft is a diffusion transformer for whole-body motion generation with plug-and-play text, speech, and music controls.",
+    "referenceNumber": 38
   },
   {
     "key": "HHI46",
@@ -1252,21 +997,8 @@
     ],
     "paper": "https://arxiv.org/abs/2505.17860",
     "code": "https://github.com/wenningxu/multi-person-interaction",
-    "comment": "Builds multi-person interactions from pairwise motion priors and graph-based coordination."
-  },
-  {
-    "key": "HHI43",
-    "title": "Music-aligned holistic 3D dance generation via hierarchical motion modeling",
-    "authors": "X. Li and R. Li and S. Fang and S. Xie and X. Guo and J. Zhou and J. Peng and Z. Wang",
-    "year": "2025",
-    "venue": "ICCV 2025",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Li_Music-Aligned_Holistic_3D_Dance_Generation_via_Hierarchical_Motion_Modeling_ICCV_2025_paper.html",
-    "code": "https://github.com/xjli360/SoulDance-Official",
-    "comment": "Introduces a professional-capture holistic dance dataset and a music-aligned model for coordinated body, hand, and face motion."
+    "comment": "Builds multi-person interactions from pairwise motion priors and graph-based coordination.",
+    "referenceNumber": 112
   },
   {
     "key": "HOI06",
@@ -1280,7 +1012,8 @@
     ],
     "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f376f5dff6f6ec6364aea7a46ab49574-Abstract-Conference.html",
     "code": "https://github.com/Zhenhao-Zhang/OpenHOI",
-    "comment": "Uses multimodal language models to generate open-world hand-object interactions for novel objects from free-form commands."
+    "comment": "Uses multimodal language models to generate open-world hand-object interactions for novel objects from free-form commands.",
+    "referenceNumber": 67
   },
   {
     "key": "HOI39",
@@ -1295,20 +1028,8 @@
     ],
     "paper": "https://arxiv.org/abs/2401.10232",
     "code": "https://github.com/snuvclab/ParaHome",
-    "comment": "Introduces a multi-view capture system and home-interaction dataset covering contextual, sequential, and articulated-object manipulations."
-  },
-  {
-    "key": "HHI40",
-    "title": "Perceiving and acting in first-person: A dataset and benchmark for egocentric human-object-human interactions",
-    "authors": "L. Xu and C. Yang and Z. Lin and F. Xu and Y. Liu and C. Xu and Y. Zhang and J. Qin and X. Sheng and Y. Liu and X. Jin and Y. Yan and W. Zeng and X. Yang",
-    "year": "2025",
-    "venue": "ICCV 2025",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Xu_Perceiving_and_Acting_in_First-Person_A_Dataset_and_Benchmark_for_Egocentric_Human-Object-Human_Interactions_ICCV_2025_paper.html",
-    "comment": "Introduces an egocentric human-object-human dataset and benchmark for perceiving and performing first-person interactions."
+    "comment": "Introduces a multi-view capture system and home-interaction dataset covering contextual, sequential, and articulated-object manipulations.",
+    "referenceNumber": 187
   },
   {
     "key": "HHI51",
@@ -1323,34 +1044,8 @@
     "chapters": [
       "chapter6"
     ],
-    "comment": "PINO composes arbitrary-sized group interactions from pairwise motion diffusion models, optimizing noise with physical and spatiotemporal constraints to support controllable, long-duration generation."
-  },
-  {
-    "key": "HHI34",
-    "title": "Ponimator: Unfolding interactive pose for versatile human-human interaction animation",
-    "paper": "https://arxiv.org/abs/2510.14976",
-    "authors": "S. Liu and C. Guo and B. Zhou and J. Wang",
-    "year": "2025",
-    "venue": "arXiv",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "comment": "Uses temporal and spatial priors with diffusion to animate two-person interactions from poses, text, or images."
-  },
-  {
-    "key": "HSI46",
-    "title": "Populate-A-Scene: Affordance-Aware Human Video Generation",
-    "authors": "Shan, Mengyi and He, Zecheng and Ma, Haoyu and Juefei-Xu, Felix and Zhang, Peizhao and Hou, Tingbo and Vajda, Peter and Chuang, Ching-Yao",
-    "year": "2025",
-    "venue": "arXiv",
-    "type": "misc",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://arxiv.org/abs/2507.00334",
-    "project": "https://shanmy.github.io/Populate-A-Scene/",
-    "comment": "Fine-tunes a video generator to place people into scene images and produce affordance-aware human activity videos."
+    "comment": "PINO composes arbitrary-sized group interactions from pairwise motion diffusion models, optimizing noise with physical and spatiotemporal constraints to support controllable, long-duration generation.",
+    "referenceNumber": 113
   },
   {
     "key": "HHI25",
@@ -1365,35 +1060,8 @@
     "paper": "https://arxiv.org/abs/2502.20370",
     "project": "https://zju3dv.github.io/ready_to_react/",
     "code": "https://github.com/zju3dv/ready_to_react",
-    "comment": "Generates each character’s next pose from observed partner motion using an online diffusion-based reaction policy."
-  },
-  {
-    "key": "Meng2025RethinkingDiffusion",
-    "title": "Rethinking diffusion for text-driven human motion generation: Redundant representations, evaluation, and masked autoregression",
-    "authors": "Meng, Z. and Xie, Y. and Peng, X. and Han, Z. and Jiang, H.",
-    "year": "2025",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Meng_Rethinking_Diffusion_for_Text-Driven_Human_Motion_Generation_Redundant_Representations_Evaluation_and_Masked_Autoregression_CVPR_2025_paper.html",
-    "project": "https://neu-vi.github.io/MARDM/",
-    "comment": "Reforms motion representations and evaluation, then uses masked autoregressive diffusion for text-conditioned generation."
-  },
-  {
-    "key": "HSI20",
-    "title": "SceneMI: Motion In-Betweening for Modeling Human-Scene Interaction",
-    "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Hwang_SceneMI_Motion_In-betweening_for_Modeling_Human-Scene_Interaction_ICCV_2025_paper.html",
-    "project": "https://inwoohwang.me/SceneMI",
-    "authors": "Hwang, Inwoo and Zhou, Bing and Kim, Young Min and Wang, Jian and Guo, Chuan",
-    "year": "2025",
-    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "comment": "SceneMI models scene-aware motion in-betweening, synthesizing plausible transitions between keyframes while accounting for global and local scene geometry. It also targets noisy keyframes and real-world scene data."
+    "comment": "Generates each character’s next pose from observed partner motion using an online diffusion-based reaction policy.",
+    "referenceNumber": 97
   },
   {
     "key": "HSI11",
@@ -1408,7 +1076,8 @@
     "paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Cong_SemGeoMo_Dynamic_Contextual_Human_Motion_Generation_with_Semantic_and_Geometric_Guidance_CVPR_2025_paper.html",
     "project": "https://4dvlab.github.io/project_page/semgeomo/",
     "code": "https://github.com/4DVLab/SemGeoMo",
-    "comment": "Combines text, affordance, and joint-level geometric guidance for motion that responds to changing scene context."
+    "comment": "Combines text, affordance, and joint-level geometric guidance for motion that responds to changing scene context.",
+    "referenceNumber": 128
   },
   {
     "key": "HSI12",
@@ -1423,7 +1092,8 @@
     "paper": "https://arxiv.org/abs/2410.10790",
     "project": "https://windvchen.github.io/Sitcom-Crafter/",
     "code": "https://github.com/WindVChen/Sitcom-Crafter",
-    "comment": "Combines plot parsing, scene-aware interactions, locomotion, and motion-fusion modules into a system for generating varied 3D scene sequences."
+    "comment": "Combines plot parsing, scene-aware interactions, locomotion, and motion-fusion modules into a system for generating varied 3D scene sequences.",
+    "referenceNumber": 140
   },
   {
     "key": "HOI51",
@@ -1436,21 +1106,8 @@
       "chapter5"
     ],
     "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/He_SyncDiff_Synchronized_Motion_Diffusion_for_Multi-Body_Human-Object_Interaction_Synthesis_ICCV_2025_paper.html",
-    "comment": "Uses dynamic graphical synchronization and frequency decomposition to synthesize interactions among multiple people, hands, and objects."
-  },
-  {
-    "key": "HOI17",
-    "title": "Task-oriented human grasp synthesis via context- and task-aware diffusers",
-    "authors": "A.-L. Liu and Y.-W. Chao and Y.-T. Chen",
-    "year": "2025",
-    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_Task-Oriented_Human_Grasp_Synthesis_via_Context-_and_Task-Aware_Diffusers_ICCV_2025_paper.html",
-    "project": "https://hcis-lab.github.io/TOHGS/",
-    "comment": "Generates task-aware grasps from contact maps that encode both object context and the intended task."
+    "comment": "Uses dynamic graphical synchronization and frequency decomposition to synthesize interactions among multiple people, hands, and objects.",
+    "referenceNumber": 83
   },
   {
     "key": "HSI43",
@@ -1463,7 +1120,8 @@
       "chapter7"
     ],
     "paper": "https://im.sanken.osaka-u.ac.jp/en/publication/teshima-2025-text-guided/",
-    "comment": "Separates action and scene factors to generate diverse scene interactions from text."
+    "comment": "Separates action and scene factors to generate diverse scene interactions from text.",
+    "referenceNumber": 132
   },
   {
     "key": "HHI02",
@@ -1477,7 +1135,8 @@
     "chapters": [
       "chapter6"
     ],
-    "comment": "Think-Then-React first infers an actor’s intent and describes a likely response, then generates the reaction using a shared motion tokenizer for both people."
+    "comment": "Think-Then-React first infers an actor’s intent and describes a likely response, then generates the reaction using a shared motion tokenizer for both people.",
+    "referenceNumber": 96
   },
   {
     "key": "HHI27",
@@ -1492,35 +1151,8 @@
     "paper": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_TIMotion_Temporal_and_Interactive_Framework_for_Efficient_Human-Human_Motion_Generation_CVPR_2025_paper.pdf",
     "project": "https://aigc-explorer.github.io/TIMotion-page/",
     "code": "https://github.com/AIGC-Explorer/TIMotion",
-    "comment": "Models two-person motion with causal interaction injection, evolving participant roles, and local motion patterns for efficient interaction synthesis."
-  },
-  {
-    "key": "HSI42",
-    "title": "TokenHSI: Unified Synthesis of Physical Human-Scene Interactions through Task Tokenization",
-    "authors": "Pan, Liang and Yang, Zeshi and Dou, Zhiyang and Wang, Wenjia and Huang, Buzhen and Dai, Bo and Komura, Taku and Wang, Jingbo",
-    "year": "2025",
-    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Pan_TokenHSI_Unified_Synthesis_of_Physical_Human-Scene_Interactions_through_Task_Tokenization_CVPR_2025_paper.html",
-    "project": "https://liangpan99.github.io/TokenHSI/",
-    "comment": "TokenHSI uses task tokens to unify multiple human-scene interaction synthesis settings within a shared representation designed to maintain physical grounding."
-  },
-  {
-    "key": "HOI29",
-    "title": "TriDi: Trilateral diffusion of 3D humans, objects, and interactions",
-    "authors": "I. A. Petrov and R. Marin and J. Chibane and G. Pons-Moll",
-    "year": "2025",
-    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Petrov_TriDi_Trilateral_Diffusion_of_3D_Humans_Objects_and_Interactions_ICCV_2025_paper.html",
-    "project": "https://virtualhumans.mpi-inf.mpg.de/tridi/",
-    "comment": "TriDi jointly models human motion, object motion, and their interaction through a trilateral diffusion process for coordinated 3D human-object synthesis."
+    "comment": "Models two-person motion with causal interaction injection, evolving participant roles, and local motion patterns for efficient interaction synthesis.",
+    "referenceNumber": 108
   },
   {
     "key": "HSI07",
@@ -1534,7 +1166,8 @@
     ],
     "paper": "https://arxiv.org/abs/2505.01182",
     "project": "https://tstmotion.github.io/",
-    "comment": "Adds scene awareness to pre-trained text-to-motion generators without retraining, using foundation models to derive and validate motion guidance."
+    "comment": "Adds scene awareness to pre-trained text-to-motion generators without retraining, using foundation models to derive and validate motion guidance.",
+    "referenceNumber": 135
   },
   {
     "key": "HSI15",
@@ -1547,33 +1180,8 @@
       "chapter7"
     ],
     "paper": "https://arxiv.org/abs/2511.13032",
-    "comment": "Unifies human-human, human-object, and human-scene motion using a shared spatial representation of interacting entities."
-  },
-  {
-    "key": "Wang2025UniTMGE",
-    "title": "UniTMGE: Uniform text-motion generation and editing model via diffusion",
-    "authors": "Wang, R. and He, Y. and Sun, T. and Li, X. and Shi, T.",
-    "year": "2025",
-    "venue": "Proc. IEEE/CVF Winter Conf. Appl. Comput. Vis. (WACV)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/WACV2025/html/Wang_UniTMGE_Uniform_Text-Motion_Generation_and_Editing_Model_via_Diffusion_WACV_2025_paper.html",
-    "comment": "Unifies text-motion generation, captioning, completion, and multimodal editing through shared embeddings and conditional diffusion."
-  },
-  {
-    "key": "HHI32",
-    "title": "Attention-based variational autoencoder models for human-human interaction recognition via generation",
-    "authors": "B. Banerjee and M. Baruah",
-    "year": "2024",
-    "venue": "Sensors, 24(12), 3922 (2024)",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "paper": "https://www.mdpi.com/1424-8220/24/12/3922",
-    "comment": "Uses an attention-based variational autoencoder to recognize human-human interaction from motion sequences."
+    "comment": "Unifies human-human, human-object, and human-scene motion using a shared spatial representation of interacting entities.",
+    "referenceNumber": 127
   },
   {
     "key": "HSI25",
@@ -1587,7 +1195,8 @@
     ],
     "paper": "https://arxiv.org/abs/2410.03187",
     "code": "https://github.com/hygenie1228/LINGO",
-    "comment": "Autonomous Character-Scene Interaction Synthesis translates text instructions into staged actions and synthesizes the character motion in the surrounding scene."
+    "comment": "Autonomous Character-Scene Interaction Synthesis translates text instructions into staged actions and synthesizes the character motion in the surrounding scene.",
+    "referenceNumber": 137
   },
   {
     "key": "Zhou2024AvatarGPT",
@@ -1601,21 +1210,8 @@
     ],
     "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Zhou_AvatarGPT_All-in-One_Framework_for_Motion_Understanding_Planning_Generation_and_Beyond_CVPR_2024_paper.html",
     "code": "https://github.com/zixiangzhou916/AvatarGPT",
-    "comment": "Unifies motion generation, understanding, planning, and in-between synthesis by representing motion as discrete tokens in an instruction-tuned language model."
-  },
-  {
-    "key": "Pinyoanuntapong2024BAMM",
-    "title": "BAMM: Bidirectional autoregressive motion model",
-    "authors": "Pinyoanuntapong, E. and Saleem, M. U. and Wang, P. and Lee, M. and Das, S. and Chen, C.",
-    "year": "2024",
-    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4"
-    ],
-    "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/2316_ECCV_2024_paper.php",
-    "project": "https://exitudio.github.io/BAMM-page/",
-    "comment": "Combines masked modeling with autoregressive prediction to generate variable-length text-conditioned motion while retaining motion quality and editing capability."
+    "comment": "Unifies motion generation, understanding, planning, and in-between synthesis by representing motion as discrete tokens in an instruction-tuned language model.",
+    "referenceNumber": 58
   },
   {
     "key": "HHI36",
@@ -1628,20 +1224,8 @@
       "chapter6"
     ],
     "paper": "https://openaccess.thecvf.com/content/WACV2024/papers/Chopin_Bipartite_Graph_Diffusion_Model_for_Human_Interaction_Generation_WACV_2024_paper.pdf",
-    "comment": "Generates two-person interactions with a bipartite skeleton graph and transformer-based diffusion that models cross-person geometry."
-  },
-  {
-    "key": "HHI18",
-    "title": "Capturing closely interacted two-person motions with reaction priors",
-    "authors": "Q. Fang and Y. Fan and Y. Li and J. Dong and D. Wu and W. Zhang and K. Chen",
-    "year": "2024",
-    "venue": "CVPR 2024",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Fang_Capturing_Closely_Interacted_Two-Person_Motions_with_Reaction_Priors_CVPR_2024_paper.html",
-    "comment": "Uses interaction reaction priors to estimate occluded poses in close two-person videos and introduces the Dual-Human dataset."
+    "comment": "Generates two-person interactions with a bipartite skeleton graph and transformer-based diffusion that models cross-person geometry.",
+    "referenceNumber": 110
   },
   {
     "key": "HOI21",
@@ -1654,35 +1238,8 @@
       "chapter5"
     ],
     "paper": "https://arxiv.org/abs/2311.16097",
-    "comment": "Generates dynamic human-object interactions from text by jointly modeling human motion, object motion, and contact, using contact guidance to improve physical coherence."
-  },
-  {
-    "key": "HHI53",
-    "title": "CoDancers: Music-driven coherent group dance generation with choreographic unit",
-    "authors": "K. Yang and X. Tang and R. Diao and H. Liu and J. He and Z. Fan",
-    "year": "2024",
-    "venue": "Proceedings of the 2024 International Conference on Multimedia Retrieval (ICMR), 675–683",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "paper": "https://doi.org/10.1145/3652583.3657998",
-    "code": "https://github.com/XulongT/CoDancers",
-    "comment": "CoDancers uses choreographic units to organize music-driven group dance, promoting coherent movement across dancers."
-  },
-  {
-    "key": "HHI21",
-    "title": "ContactGen: Contact-guided interactive 3D human generation for partners",
-    "authors": "D. Gu and J. Shim and J. Jang and C. Kang and K. Joo",
-    "year": "2024",
-    "venue": "arXiv",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "paper": "https://arxiv.org/abs/2401.17212",
-    "project": "https://dongjunku.github.io/contactgen/",
-    "comment": "Predicts likely contact regions between two people and uses them to guide diverse, physically plausible partner poses."
+    "comment": "Generates dynamic human-object interactions from text by jointly modeling human motion, object motion, and contact, using contact guidance to improve physical coherence.",
+    "referenceNumber": 81
   },
   {
     "key": "HOI12",
@@ -1695,48 +1252,8 @@
       "chapter5"
     ],
     "paper": "https://arxiv.org/abs/2312.03913",
-    "comment": "Jointly generates human and object motion from text, initial states, and waypoints, with geometric and contact guidance."
-  },
-  {
-    "key": "HOI35",
-    "title": "CooHOI: Learning cooperative human-object interaction with manipulated object dynamics",
-    "authors": "J. Gao and Z. Wang and Z. Xiao and J. Wang and T. Wang and J. Cao and X. Hu and S. Liu and J. Dai and J. Pang",
-    "year": "2024",
-    "venue": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://arxiv.org/abs/2406.14558",
-    "comment": "Learns individual object-handling skills and transfers them to decentralized multi-humanoid collaboration using shared object dynamics."
-  },
-  {
-    "key": "HHI14",
-    "title": "Duolando: Follower GPT with off-policy reinforcement learning for dance accompaniment",
-    "authors": "L. Siyao and T. Gu and Z. Yang and Z. Lin and Z. Liu and H. Ding and L. Yang and C. C. Loy",
-    "year": "2024",
-    "venue": "arXiv",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "paper": "https://arxiv.org/abs/2403.18811",
-    "code": "https://github.com/lisiyao21/Duolando",
-    "comment": "Introduces duet dance accompaniment and DD100, using a follower GPT with off-policy reinforcement learning to react to a lead dancer and music."
-  },
-  {
-    "key": "HHI35",
-    "title": "Dyadic interaction modeling for social behavior generation",
-    "authors": "M. Tran and D. Chang and M. Siniukov and M. Soleymani",
-    "year": "2024",
-    "venue": "arXiv",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "paper": "https://arxiv.org/abs/2403.09069",
-    "code": "https://github.com/Boese0601/Dyadic-Interaction-Modeling",
-    "comment": "Pretrains on paired speaker-listener motion and fine-tunes a discrete latent model to generate varied listener facial and head behavior."
+    "comment": "Jointly generates human and object motion from text, initial states, and waypoints, with geometric and contact guidance.",
+    "referenceNumber": 70
   },
   {
     "key": "HOI09",
@@ -1751,22 +1268,8 @@
     ],
     "paper": "https://arxiv.org/abs/2407.12435",
     "project": "https://f-hoi.github.io/",
-    "comment": "Introduces fine-grained state descriptions and a unified multimodal model for understanding, reasoning, generating, and reconstructing interactions."
-  },
-  {
-    "key": "Barquero2024FlowMDM",
-    "title": "FlowMDM: Seamless human motion composition with blended positional encodings",
-    "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Barquero_Seamless_Human_Motion_Composition_with_Blended_Positional_Encodings_CVPR_2024_paper.html",
-    "project": "https://barquerogerman.github.io/FlowMDM/",
-    "code": "https://github.com/BarqueroGerman/FlowMDM",
-    "authors": "Barquero, G. and Escalera, S. and Palmero, C.",
-    "year": "2024",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4"
-    ],
-    "comment": "FlowMDM generates long, continuous human motion compositions from a sequence of text descriptions using blended absolute and relative positional encodings and pose-centric cross-attention."
+    "comment": "Introduces fine-grained state descriptions and a unified multimodal model for understanding, reasoning, generating, and reconstructing interactions.",
+    "referenceNumber": 65
   },
   {
     "key": "HHI52",
@@ -1780,20 +1283,8 @@
     ],
     "paper": "https://arxiv.org/abs/2405.15763",
     "project": "https://vankouf.github.io/FreeMotion/",
-    "comment": "Separates motion generation from interaction modeling to support text-driven synthesis for varying numbers of people."
-  },
-  {
-    "key": "HSI27",
-    "title": "Generating Continual Human Motion in Diverse 3D Scenes",
-    "authors": "Mir, Aymen and Puig, Xavier and Kanazawa, Angjoo and Pons-Moll, Gerard",
-    "year": "2024",
-    "venue": "International Conference on 3D Vision",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://arxiv.org/abs/2304.02061",
-    "comment": "Chains actions and path-following from sparse keypoints and a seed motion, enabling long scene-compatible sequences without scene-specific training."
+    "comment": "Separates motion generation from interaction modeling to support text-driven synthesis for varying numbers of people.",
+    "referenceNumber": 114
   },
   {
     "key": "HSI03",
@@ -1807,7 +1298,8 @@
     ],
     "paper": "https://arxiv.org/abs/2404.10685",
     "project": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/549_ECCV_2024_paper.php",
-    "comment": "Fine-tunes a text-to-motion diffusion model with scene geometry and interaction data to generate navigation and object-use motions."
+    "comment": "Fine-tunes a text-to-motion diffusion model with scene geometry and interaction data to generate navigation and object-use motions.",
+    "referenceNumber": 131
   },
   {
     "key": "HSI02",
@@ -1821,49 +1313,23 @@
     ],
     "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Cen_Generating_Human_Motion_in_3D_Scenes_from_Text_Descriptions_CVPR_2024_paper.html",
     "code": "https://github.com/zju3dv/text_scene_motion",
-    "comment": "Generates human motion in indoor 3D scenes by grounding language to a target object and using object-centric representations for motion synthesis."
+    "comment": "Generates human motion in indoor 3D scenes by grounding language to a target object and using object-centric representations for motion synthesis.",
+    "referenceNumber": 121
   },
   {
-    "key": "HHI42",
-    "title": "Generative proxemics: A prior for 3D social interaction from images",
-    "authors": "L. Müller and V. Ye and G. Pavlakos and M. Black and A. Kanazawa",
+    "key": "Lv2024HIMO",
+    "title": "HIMO: A New Benchmark for Full-Body Human Interacting with Multiple Objects",
+    "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/564_ECCV_2024_paper.php",
+    "project": "https://lvxintao.github.io/himo/",
+    "authors": "Lv, Xintao and Xu, Liang and Yan, Yichao and Jin, Xin and Xu, Congsheng and Wu, Shuwen and Liu, Yifan and Li, Lincheng and Bi, Mengxiao and Zeng, Wenjun and Yang, Xiaokang",
     "year": "2024",
-    "venue": "arXiv",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "paper": "https://arxiv.org/abs/2306.09337",
-    "comment": "Learns a diffusion prior for close two-person poses and uses it to generate interactions and improve 3D reconstruction from a single image."
-  },
-  {
-    "key": "HSI09",
-    "title": "GenZI: Zero-Shot 3D Human-Scene Interaction Generation",
-    "authors": "Li, Lei and Dai, Angela",
-    "year": "2024",
-    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "venue": "Computer Vision -- ECCV 2024",
     "type": "inproceedings",
     "chapters": [
-      "chapter7"
+      "chapter8"
     ],
-    "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Li_GenZI_Zero-Shot_3D_Human-Scene_Interaction_Generation_CVPR_2024_paper.html",
-    "project": "https://craigleili.github.io/projects/genzi/",
-    "comment": "Distills interaction cues from vision-language models and optimizes 3D poses from text and rendered scene views without interaction training data."
-  },
-  {
-    "key": "HOI10",
-    "title": "HOI-Diff: Text-driven synthesis of 3D human-object interactions using diffusion models",
-    "authors": "X. Peng and Y. Xie and Z. Wu and V. Jampani and D. Sun and H. Jiang",
-    "year": "2024",
-    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://arxiv.org/abs/2312.06553",
-    "project": "https://neu-vi.github.io/HOI-Diff/",
-    "code": "https://github.com/neu-vi/HOI-Diff",
-    "comment": "Combines human-object diffusion with text-conditioned contact prediction to generate diverse interactions with close physical contact."
+    "comment": "HIMO is a motion-capture benchmark for full-body interaction with multiple objects, containing 3,300 sequences with detailed text and temporal segments for fine-grained interaction generation.",
+    "referenceNumber": 186
   },
   {
     "key": "HOI11",
@@ -1877,7 +1343,8 @@
     ],
     "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Song_HOIAnimator_Generating_Text-prompt_Human-object_Animations_using_Novel_Perceptive_Diffusion_Models_CVPR_2024_paper.html",
     "project": "https://zxylinkstart.github.io/HOIAnimator-Web/",
-    "comment": "Combines human and object diffusion with perceptual message passing and a contact field for text-guided interaction animation."
+    "comment": "Combines human and object diffusion with perceptual message passing and a contact field for text-guided interaction animation.",
+    "referenceNumber": 80
   },
   {
     "key": "Shafir2024priorMDM",
@@ -1892,7 +1359,8 @@
     "chapters": [
       "chapter4"
     ],
-    "comment": "Composes pre-trained motion diffusion models for long sequences, two-person generation, and fine-grained joint or trajectory control."
+    "comment": "Composes pre-trained motion diffusion models for long sequences, two-person generation, and fine-grained joint or trajectory control.",
+    "referenceNumber": 29
   },
   {
     "key": "Lu2024HumanTOMATO",
@@ -1906,7 +1374,8 @@
     ],
     "paper": "https://arxiv.org/abs/2310.12978",
     "code": "https://github.com/IDEA-Research/HumanTOMATO",
-    "comment": "Generates whole-body motion, including body movement, hand gestures, and facial expressions, using hierarchical motion tokens and explicit text-motion alignment."
+    "comment": "Generates whole-body motion, including body movement, hand gestures, and facial expressions, using hierarchical motion tokens and explicit text-motion alignment.",
+    "referenceNumber": 33
   },
   {
     "key": "HHI01",
@@ -1920,7 +1389,8 @@
     "chapters": [
       "chapter6"
     ],
-    "comment": "Conditions interaction diffusion on both shared descriptions and individual actions, with model composition to increase personal motion diversity."
+    "comment": "Conditions interaction diffusion on both shared descriptions and individual actions, with model composition to increase personal motion diversity.",
+    "referenceNumber": 89
   },
   {
     "key": "HHI38",
@@ -1935,7 +1405,8 @@
       "chapter6",
       "chapter8"
     ],
-    "comment": "Inter-X is a human-human interaction dataset with about 11,000 sequences, detailed body and hand motion, fine-grained text, and annotations for interaction categories, order, and participant relationships."
+    "comment": "Inter-X is a human-human interaction dataset with about 11,000 sequences, detailed body and hand motion, fine-grained text, and annotations for interaction categories, order, and participant relationships.",
+    "referenceNumber": 119
   },
   {
     "key": "HHI23",
@@ -1949,7 +1420,8 @@
     "chapters": [
       "chapter6"
     ],
-    "comment": "Enables zero-shot interaction generation by controlling individual joints in human motion."
+    "comment": "Enables zero-shot interaction generation by controlling individual joints in human motion.",
+    "referenceNumber": 92
   },
   {
     "key": "HOI08",
@@ -1963,22 +1435,8 @@
     ],
     "paper": "https://arxiv.org/abs/2403.19652",
     "project": "https://sirui-xu.github.io/InterDreamer/",
-    "comment": "Combines language and text-to-motion models with a simple physics world model to generate text-aligned human-object interactions without paired training data."
-  },
-  {
-    "key": "HOI04",
-    "title": "InterFusion: Text-driven generation of 3D human-object interaction",
-    "authors": "S. Dai and W. Li and H. Sun and H. Huang and C. Ma and H. Huang and K. Xu and R. Hu",
-    "year": "2024",
-    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/06414.pdf",
-    "project": "https://sisidai.github.io/InterFusion/",
-    "code": "https://github.com/sisidai/InterFusion",
-    "comment": "Generates text-driven human-object interaction using a diffusion framework."
+    "comment": "Combines language and text-to-motion models with a simple physics world model to generate text-aligned human-object interactions without paired training data.",
+    "referenceNumber": 66
   },
   {
     "key": "HHI11",
@@ -1993,7 +1451,8 @@
     ],
     "paper": "https://doi.org/10.1007/s11263-024-02042-6",
     "code": "https://github.com/tr3e/intergen",
-    "comment": "A diffusion-based approach for generating coordinated two-person motion sequences from text, with human interaction modeled in the generation process."
+    "comment": "A diffusion-based approach for generating coordinated two-person motion sequences from text, with human interaction modeled in the generation process.",
+    "referenceNumber": 100
   },
   {
     "key": "Cong2024LaserHuman",
@@ -2006,7 +1465,8 @@
       "chapter8"
     ],
     "paper": "https://arxiv.org/abs/2403.13307",
-    "comment": "Introduces LaserHuman, a dataset of free-form language and real human motion in dynamic indoor and outdoor scenes, with conditional diffusion."
+    "comment": "Introduces LaserHuman, a dataset of free-form language and real human motion in dynamic indoor and outdoor scenes, with conditional diffusion.",
+    "referenceNumber": 136
   },
   {
     "key": "Sun2024LGTM",
@@ -2019,7 +1479,8 @@
       "chapter4"
     ],
     "paper": "https://arxiv.org/abs/2405.03485",
-    "comment": "Decomposes global text into body-part instructions, generates local motions, and optimizes them into a coherent full-body sequence."
+    "comment": "Decomposes global text into body-part instructions, generates local motions, and optimizes them into a coherent full-body sequence.",
+    "referenceNumber": 34
   },
   {
     "key": "Luo2024M3GPT",
@@ -2033,12 +1494,13 @@
     ],
     "paper": "https://arxiv.org/abs/2405.16273",
     "code": "https://github.com/luomingshuang/M3GPT",
-    "comment": "A multimodal multitask framework that unifies motion comprehension and generation by connecting text, music, and motion representations through a language model."
+    "comment": "A multimodal multitask framework that unifies motion comprehension and generation by connecting text, music, and motion representations through a language model.",
+    "referenceNumber": 59
   },
   {
     "key": "Yuan2024MoGenTS",
     "title": "MoGenTS: Motion generation based on spatial-temporal joint modeling",
-    "authors": "Yuan, W. and Shen, W. and He, Y. and Dong, Y. and Gu, X. and Dong, Z. and Bo, L. and Huang, Q.",
+    "authors": "Yuan, W. and He, Y. and Shen, W. and Dong, Y. and Gu, X. and Dong, Z. and Bo, L. and Huang, Q.",
     "year": "2024",
     "venue": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
     "type": "inproceedings",
@@ -2046,7 +1508,8 @@
       "chapter4"
     ],
     "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/ebf8764ecf0688cdd9fe1e5a9c525d0d-Abstract-Conference.html",
-    "comment": "Models motion as spatial-temporal joint tokens to improve motion generation with joint and temporal context."
+    "comment": "Models motion as spatial-temporal joint tokens to improve motion generation with joint and temporal context.",
+    "referenceNumber": 45
   },
   {
     "key": "Guo2024MoMask",
@@ -2062,21 +1525,8 @@
     "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Guo_MoMask_Generative_Masked_Modeling_of_3D_Human_Motions_CVPR_2024_paper.html",
     "project": "https://ericguo5513.github.io/momask/",
     "code": "https://github.com/EricGuo5513/momask-codes",
-    "comment": "A hierarchical masked-modeling framework that predicts discrete motion tokens and residual details for text-to-motion generation and temporal inpainting."
-  },
-  {
-    "key": "Zhang2024MotionMamba",
-    "title": "Motion Mamba: Efficient and long sequence motion generation",
-    "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/161_ECCV_2024_paper.php",
-    "project": "https://steve-zeyu-zhang.github.io/MotionMamba/",
-    "authors": "Zhang, Z. and Liu, A. and Reid, I. and Hartley, R. and Zhuang, B. and Tang, H.",
-    "year": "2024",
-    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4"
-    ],
-    "comment": "Uses Mamba-based sequence modeling for efficient generation of long human-motion sequences."
+    "comment": "A hierarchical masked-modeling framework that predicts discrete motion tokens and residual details for text-to-motion generation and temporal inpainting.",
+    "referenceNumber": 11
   },
   {
     "key": "Jiang2024MotionChain",
@@ -2089,22 +1539,24 @@
     "chapters": [
       "chapter4"
     ],
-    "comment": "Uses multimodal tokenizers and a vision-motion language model to control continuous motion through multi-turn conversational prompts."
+    "comment": "Uses multimodal tokenizers and a vision-motion language model to control continuous motion through multi-turn conversational prompts.",
+    "referenceNumber": 16
   },
   {
     "key": "Zhang2024MotionDiffuse",
     "title": "MotionDiffuse: Text-driven human motion generation with diffusion model",
     "authors": "Zhang, M. and Cai, Z. and Pan, L. and Hong, F. and Guo, X. and Yang, L. and Liu, Z.",
     "year": "2024",
-    "venue": "IEEE Trans. Pattern Anal. Mach. Intell.",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 46(6), 4115–4128 (2024)",
     "type": "article",
     "chapters": [
       "chapter4"
     ],
-    "paper": "https://arxiv.org/abs/2208.15001",
+    "paper": "https://doi.org/10.1109/TPAMI.2024.3355414",
     "project": "https://mingyuan-zhang.github.io/projects/MotionDiffuse.html",
     "code": "https://github.com/MotrixLab/MotionDiffuse",
-    "comment": "A diffusion-based text-to-motion framework supporting diverse synthesis and fine-grained body-part and time-varying text control."
+    "comment": "A diffusion-based text-to-motion framework supporting diverse synthesis and fine-grained body-part and time-varying text control.",
+    "referenceNumber": 35
   },
   {
     "key": "Athanasiou2024MotionFix",
@@ -2118,23 +1570,8 @@
     "chapters": [
       "chapter4"
     ],
-    "comment": "Introduces text-driven 3D motion editing using paired source motions, target motions, and edit descriptions."
-  },
-  {
-    "key": "Dai2024MotionLCM",
-    "title": "MotionLCM: Real-time controllable motion generation via latent consistency model",
-    "paper": "https://arxiv.org/abs/2404.19759",
-    "project": "https://dai-wenxun.github.io/MotionLCM-page",
-    "code": "https://github.com/Dai-Wenxun/MotionLCM",
-    "authors": "Dai, W. and Chen, L.-H. and Wang, J. and Liu, J. and Dai, B. and Tang, Y.",
-    "year": "2024",
-    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4",
-      "chapter9"
-    ],
-    "comment": "Uses a latent consistency model and motion ControlNet to generate controllable human motion in one or a few steps."
+    "comment": "Introduces text-driven 3D motion editing using paired source motions, target motions, and edit descriptions.",
+    "referenceNumber": 168
   },
   {
     "key": "HSI06",
@@ -2149,7 +1586,8 @@
     "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Wang_Move_as_You_Say_Interact_as_You_Can_Language-guided_Human_CVPR_2024_paper.html",
     "project": "https://afford-motion.github.io/",
     "code": "https://github.com/afford-motion/afford-motion",
-    "comment": "Uses scene affordance as an intermediate representation to connect 3D scene grounding with language-conditioned human motion generation."
+    "comment": "Uses scene affordance as an intermediate representation to connect 3D scene grounding with language-conditioned human motion generation.",
+    "referenceNumber": 123
   },
   {
     "key": "Petrovich2024MultiTrackTimeline",
@@ -2163,7 +1601,8 @@
     ],
     "paper": "https://arxiv.org/abs/2401.08559",
     "project": "https://xbpeng.github.io/projects/STMC/index.html",
-    "comment": "Introduces multi-track timelines for overlapping text instructions and a test-time denoising method that composes their motions."
+    "comment": "Introduces multi-track timelines for overlapping text instructions and a test-time denoising method that composes their motions.",
+    "referenceNumber": 30
   },
   {
     "key": "HOI26",
@@ -2178,20 +1617,8 @@
     "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Kulkarni_NIFTY_Neural_Object_Interaction_Fields_for_Guided_Human_Motion_Synthesis_CVPR_2024_paper.html",
     "project": "https://nileshkulkarni.github.io/nifty/",
     "code": "https://github.com/nileshkulkarni/nifty",
-    "comment": "Uses object-specific neural interaction fields to guide diffusion toward plausible contact and task completion with limited capture data."
-  },
-  {
-    "key": "HOI07",
-    "title": "NL2Contact: Natural language guided 3D hand-object contact modeling with diffusion model",
-    "authors": "Z. Zhang and H. Wang and Z. Yu and Y. Cheng and A. Yao and H. J. Chang",
-    "year": "2024",
-    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04090.pdf",
-    "comment": "Introduces NL2Contact, which generates hand-object contact from text and supports grasp optimization using a contact-description dataset."
+    "comment": "Uses object-specific neural interaction fields to guide diffusion toward plausible contact and task completion with limited capture data.",
+    "referenceNumber": 88
   },
   {
     "key": "Liang2024OMG",
@@ -2205,7 +1632,8 @@
     "chapters": [
       "chapter4"
     ],
-    "comment": "OMG pretrains a large unconditional motion diffusion model on unpaired motion data, then fine-tunes it with a text-conditioned Motion ControlNet and token-specific Mixture-of-Controllers for open-vocabulary prompts."
+    "comment": "OMG pretrains a large unconditional motion diffusion model on unpaired motion data, then fine-tunes it with a text-conditioned Motion ControlNet and token-specific Mixture-of-Controllers for open-vocabulary prompts.",
+    "referenceNumber": 60
   },
   {
     "key": "Xie2024OmniControl",
@@ -2220,7 +1648,8 @@
     "paper": "https://arxiv.org/abs/2310.08580",
     "project": "https://neu-vi.github.io/omnicontrol/",
     "code": "https://github.com/neu-3dvi/OmniControl",
-    "comment": "Adds flexible control over arbitrary joints at arbitrary times to text-conditioned motion diffusion using spatial and realism guidance."
+    "comment": "Adds flexible control over arbitrary joints at arbitrary times to text-conditioned motion diffusion using spatial and realism guidance.",
+    "referenceNumber": 28
   },
   {
     "key": "Karunratanakul2024DNO",
@@ -2234,7 +1663,8 @@
     ],
     "paper": "https://openaccess.thecvf.com/content/CVPR2024/papers/Karunratanakul_Optimizing_Diffusion_Noise_Can_Serve_As_Universal_Motion_Priors_CVPR_2024_paper.pdf",
     "code": "https://github.com/korrawe/Diffusion-Noise-Optimization",
-    "comment": "Optimizes the noise input of a pre-trained diffusion model to use it as a flexible motion prior."
+    "comment": "Optimizes the noise input of a pre-trained diffusion model to use it as a flexible motion prior.",
+    "referenceNumber": 26
   },
   {
     "key": "Zou2024ParCo",
@@ -2248,33 +1678,8 @@
     "chapters": [
       "chapter4"
     ],
-    "comment": "ParCo discretizes whole-body motion into body-part streams and uses lightweight part generators coordinated by a dedicated module to improve fine-grained text-to-motion synthesis."
-  },
-  {
-    "key": "HHI19",
-    "title": "PhysReaction: Physically plausible real-time humanoid reaction synthesis via forward dynamics guided 4D imitation",
-    "authors": "Y. Liu and C. Chen and C. Ding and L. Yi",
-    "year": "2024",
-    "venue": "arXiv",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "paper": "https://arxiv.org/abs/2404.01081",
-    "comment": "Uses forward-dynamics-guided imitation to synthesize physically plausible humanoid reactions in real time."
-  },
-  {
-    "key": "HSI29",
-    "title": "Purposer: Putting Human Motion Generation in Context",
-    "authors": "Ugrinovic, Nicolas and Lucas, Thomas and Baradel, Fabien and Weinzaepfel, Philippe and Rogez, Gregory and Moreno-Noguer, Francesc",
-    "year": "2024",
-    "venue": "International Conference on 3D Vision",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://europe.naverlabs.com/research/publications/purposer-putting-human-motion-generation-in-context/",
-    "comment": "Places human motion generation in scene context by conditioning movement on surrounding objects and layout."
+    "comment": "ParCo discretizes whole-body motion into body-part streams and uses lightweight part generators coordinated by a dedicated module to improve fine-grained text-to-motion synthesis.",
+    "referenceNumber": 36
   },
   {
     "key": "HHI16",
@@ -2288,7 +1693,8 @@
     ],
     "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Xu_ReGenNet_Towards_Human_Action-Reaction_Synthesis_CVPR_2024_paper.html",
     "project": "https://liangxuy.github.io/ReGenNet/",
-    "comment": "ReGenNet predicts a person’s online reaction to another’s action using diffusion and explicit interaction-distance constraints."
+    "comment": "ReGenNet predicts a person’s online reaction to another’s action using diffusion and explicit interaction-distance constraints.",
+    "referenceNumber": 95
   },
   {
     "key": "HHI15",
@@ -2302,35 +1708,8 @@
     ],
     "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/05358.pdf",
     "code": "https://github.com/anindita127/ReMoS",
-    "comment": "Generates a reactive person’s full-body and hand motion from a partner’s movement and introduces the ReMoCap dataset."
-  },
-  {
-    "key": "HSI19",
-    "title": "Revisit Human-Scene Interaction via Space Occupancy",
-    "authors": "Liu, Xinpeng and Hou, Haowen and Yang, Yanchao and Li, Yong-Lu and Lu, Cewu",
-    "year": "2024",
-    "venue": "European Conference on Computer Vision",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/06630.pdf",
-    "project": "https://foruck.github.io/occu-page/",
-    "comment": "Treats human-scene interaction as motion against scene occupancy and trains a controller from motion-only data."
-  },
-  {
-    "key": "HHI49",
-    "title": "Scalable group choreography via variational phase manifold learning",
-    "authors": "N. Le and K. Do and X. Bui and T. Do and E. Tjiputra and Q. D. Tran and A. Nguyen",
-    "year": "2024",
-    "venue": "ECCV 2024",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/02766.pdf",
-    "project": "https://aioz-ai.github.io/VAE/",
-    "comment": "Uses a phase-conditioned variational model to generate synchronized group dance at variable dancer counts."
+    "comment": "Generates a reactive person’s full-body and hand motion from a partner’s movement and introduces the ReMoCap dataset.",
+    "referenceNumber": 94
   },
   {
     "key": "HSI17",
@@ -2343,34 +1722,8 @@
       "chapter7"
     ],
     "paper": "https://openaccess.thecvf.com/content/CVPR2024/papers/Jiang_Scaling_Up_Dynamic_Human-Scene_Interaction_Modeling_CVPR_2024_paper.pdf",
-    "comment": "Introduces TRUMANS, a large motion-capture dataset, and an autoregressive diffusion model for scene-aware motion of arbitrary length."
-  },
-  {
-    "key": "HSI33",
-    "title": "Synthesizing Physically Plausible Human Motions in 3D Scenes",
-    "authors": "Pan, Liang and Wang, Jingbo and Huang, Buzhen and Zhang, Junyu and Wang, Haofan and Tang, Xu and Wang, Yangang",
-    "year": "2024",
-    "venue": "International Conference on 3D Vision",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://arxiv.org/abs/2308.09036",
-    "code": "https://github.com/liangpan99/InterScene",
-    "comment": "Separates object interaction from navigation into reusable physics-based controllers for long motions in cluttered scenes."
-  },
-  {
-    "key": "HSI40",
-    "title": "Task-Oriented Human-Object Interactions Generation with Implicit Neural Representations",
-    "authors": "Li, Quanzhou and Wang, Jingbo and Loy, Chen Change and Dai, Bo",
-    "year": "2024",
-    "venue": "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://arxiv.org/abs/2303.13129",
-    "comment": "Generates task-specific human-object motion from task, object, and initial human state using keyframes and implicit representations."
+    "comment": "Introduces TRUMANS, a large motion-capture dataset, and an autoregressive diffusion model for scene-aware motion of arbitrary length.",
+    "referenceNumber": 152
   },
   {
     "key": "HOI03",
@@ -2385,7 +1738,8 @@
     "paper": "https://arxiv.org/abs/2404.00562",
     "project": "https://junukcha.github.io/project/text2hoi/",
     "code": "https://github.com/JunukCha/Text2HOI",
-    "comment": "Combines text-conditioned contact prediction, hand-object diffusion, and refinement to generate plausible interactions with varied objects."
+    "comment": "Combines text-conditioned contact prediction, hand-object diffusion, and refinement to generate plausible interactions with varied objects.",
+    "referenceNumber": 64
   },
   {
     "key": "Xie2024B2AHDM",
@@ -2398,7 +1752,8 @@
       "chapter4"
     ],
     "paper": "https://arxiv.org/abs/2312.10960",
-    "comment": "Combines low-dimensional text-aligned diffusion with high-dimensional detail refinement for more faithful and varied motion synthesis."
+    "comment": "Combines low-dimensional text-aligned diffusion with high-dimensional detail refinement for more faithful and varied motion synthesis.",
+    "referenceNumber": 44
   },
   {
     "key": "HHI50",
@@ -2412,7 +1767,8 @@
     "chapters": [
       "chapter6"
     ],
-    "comment": "This work estimates pose and motion from large-scale image and video sources, then trains a transformer diffusion framework for generating multi-person poses and motion sequences from open-domain text."
+    "comment": "This work estimates pose and motion from large-scale image and video sources, then trains a transformer diffusion framework for generating multi-person poses and motion sequences from open-domain text.",
+    "referenceNumber": 115
   },
   {
     "key": "HSI22",
@@ -2425,12 +1781,13 @@
       "chapter7"
     ],
     "paper": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/6a6ecedac816a24f92ad1f444b1edcb0-Abstract-Conference.html",
-    "comment": "Plans human-scene interactions as prompted chains of body-part and object contacts."
+    "comment": "Plans human-scene interactions as prompted chains of body-part and object contacts.",
+    "referenceNumber": 146
   },
   {
     "key": "Jin2023ActAsYouWish",
     "title": "Act as you wish: Fine-grained control of motion diffusion model with hierarchical semantic graphs",
-    "authors": "Jin, P. and Wu, Y. and Fan, Y. and Sun, Z. and Wei, Y. and Yuan, L.",
+    "authors": "Jin, P. and Wu, Y. and Fan, Y. and Sun, Z. and Yang, W. and Yuan, L.",
     "year": "2023",
     "venue": "Adv. Neural Inf. Process. Syst. (NeurIPS)",
     "type": "inproceedings",
@@ -2440,21 +1797,8 @@
     ],
     "paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/31fc85f7461ce71eadf27fb7281973bd-Abstract.html",
     "code": "https://github.com/jpthu17/GraphMotion",
-    "comment": "The method represents descriptions with hierarchical semantic graphs at motion, action, and detail levels, enabling coarse-to-fine control of motion diffusion."
-  },
-  {
-    "key": "Xu2022ActFormer",
-    "title": "ActFormer: A GAN-based transformer towards general action-conditioned 3D human motion generation",
-    "paper": "https://openaccess.thecvf.com/content/ICCV2023/html/Xu_ActFormer_A_GAN-based_Transformer_towards_General_Action-Conditioned_3D_Human_Motion_Generation_ICCV_2023_paper.html",
-    "code": "https://github.com/Szy-Young/ActFormer",
-    "authors": "Xu, L. and Song, Z. and Wang, D. and Su, J. and Fang, Z. and Ding, C. and Gan, W. and Yan, Y. and Jin, X. and Yang, X. and Zeng, W. and Wu, W.",
-    "year": "2023",
-    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4"
-    ],
-    "comment": "Uses a GAN-trained transformer and temporal latent prior for action-conditioned single-person and interactive motion generation."
+    "comment": "The method represents descriptions with hierarchical semantic graphs at motion, action, and detail levels, enabling coarse-to-fine control of motion diffusion.",
+    "referenceNumber": 15
   },
   {
     "key": "HOI46",
@@ -2469,7 +1813,8 @@
     ],
     "paper": "https://arxiv.org/abs/2204.13662",
     "project": "https://arctic.is.tue.mpg.de/",
-    "comment": "Builds multi-person motion from pairwise interaction graphs and diffusion guidance, reusing two-person motion models."
+    "comment": "Builds multi-person motion from pairwise interaction graphs and diffusion guidance, reusing two-person motion models.",
+    "referenceNumber": 188
   },
   {
     "key": "Zhong2023AttT2M",
@@ -2483,60 +1828,8 @@
     "chapters": [
       "chapter4"
     ],
-    "comment": "AttT2M combines body-part spatiotemporal attention with global and local motion-text attention, then generates motion from a learned discrete representation."
-  },
-  {
-    "key": "HSI44",
-    "title": "Automatic Human Scene Interaction through Contact Estimation and Motion Adaptation",
-    "authors": "Zhang, Mingrui and Chen, Ming and Zhou, Yan and Chen, Li and Jian, Weihua and Wan, Pengfei",
-    "year": "2023",
-    "venue": "ACM Multimedia 2023",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "project": "https://lacuna.tiptreesystems.com/work/automatic-human-scene-interaction-through-contact-estimation",
-    "comment": "Uses contact estimation and motion adaptation to generate human interaction with scene elements.",
-    "paper": "https://dl.acm.org/doi/10.1145/3581783.3612218"
-  },
-  {
-    "key": "HSI18",
-    "title": "CIMI4D: A Large Multimodal Climbing Motion Dataset under Human-Scene Interactions",
-    "authors": "Yan, Ming and Wang, Xin and Dai, Yudi and Shen, Siqi and Wen, Chenglu and Xu, Lan and Ma, Yuexin and Wang, Cheng",
-    "year": "2023",
-    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://arxiv.org/abs/2303.17948",
-    "comment": "Introduces CIMI4D, a multimodal climbing dataset with scene scans, body motion, sensor data, and frame-level contact annotations."
-  },
-  {
-    "key": "Yan2023DropTriple",
-    "title": "Cross-modal retrieval for motion and text via DropTriple loss",
-    "authors": "Yan, S. and Liu, Y. and Wang, H. and Du, X. and Liu, M. and Liu, H.",
-    "year": "2023",
-    "venue": "Proc. ACM Multimedia Asia (MM Asia)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4"
-    ],
-    "paper": "https://arxiv.org/abs/2305.04195",
-    "comment": "Introduces DropTriple loss to remove false negatives when training motion-text retrieval models on overlapping actions."
-  },
-  {
-    "key": "HSI30",
-    "title": "Diffusion-Based Generation, Optimization, and Planning in 3D Scenes",
-    "authors": "Huang, Siyuan and Wang, Zan and Li, Puhao and Jia, Baoxiong and Liu, Tengyu and Zhu, Yixin and Liang, Wei and Zhu, Song-Chun",
-    "year": "2023",
-    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://arxiv.org/abs/2301.06015",
-    "comment": "Introduces SceneDiffuser, a scene-aware diffusion framework for human motion, grasp generation, physics-based optimization, and motion planning."
+    "comment": "AttT2M combines body-part spatiotemporal attention with global and local motion-text attention, then generates motion from a learned discrete representation.",
+    "referenceNumber": 56
   },
   {
     "key": "Chen2023MLD",
@@ -2549,7 +1842,8 @@
       "chapter4"
     ],
     "paper": "https://arxiv.org/abs/2212.04048",
-    "comment": "Moves diffusion into a compact motion latent space to reduce computation while generating motions from text and action conditions."
+    "comment": "Moves diffusion into a compact motion latent space to reduce computation while generating motions from text and action conditions.",
+    "referenceNumber": 43
   },
   {
     "key": "Wang2023FgT2M",
@@ -2564,7 +1858,8 @@
     ],
     "paper": "https://openaccess.thecvf.com/content/ICCV2023/papers/Wang_Fg-T2M_Fine-Grained_Text-Driven_Human_Motion_Generation_via_Diffusion_Model_ICCV_2023_paper.pdf",
     "code": "https://github.com/LinghaoChan/FG-T2M",
-    "comment": "We introduce a fine-grained text-driven motion generation method that models linguistic structure and contextual semantic relations to produce motion aligned with detailed text conditions."
+    "comment": "We introduce a fine-grained text-driven motion generation method that models linguistic structure and contextual semantic relations to produce motion aligned with detailed text conditions.",
+    "referenceNumber": 14
   },
   {
     "key": "Zhang2023FineMoGen",
@@ -2579,21 +1874,8 @@
     "paper": "https://arxiv.org/abs/2312.15004",
     "project": "https://mingyuan-zhang.github.io/projects/FineMoGen.html",
     "code": "https://github.com/MotrixLab/FineMoGen",
-    "comment": "A diffusion-based framework for fine-grained spatio-temporal motion generation and editing from detailed user instructions."
-  },
-  {
-    "key": "Kim2023FLAME",
-    "title": "FLAME: Free-form language-based motion synthesis \\& editing",
-    "authors": "Kim, J. and Kim, J. and Choi, S.",
-    "year": "2023",
-    "venue": "Proc. AAAI Conf. Artif. Intell. (AAAI)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4"
-    ],
-    "paper": "https://arxiv.org/abs/2209.00349",
-    "project": "https://kakaobrain.github.io/flame/",
-    "comment": "Presents a diffusion model for free-form text-driven motion synthesis and frame- or joint-level editing without fine-tuning."
+    "comment": "A diffusion-based framework for fine-grained spatio-temporal motion generation and editing from detailed user instructions.",
+    "referenceNumber": 57
   },
   {
     "key": "HOI38",
@@ -2607,7 +1889,8 @@
       "chapter8"
     ],
     "paper": "https://arxiv.org/abs/2212.10621",
-    "comment": "Introduces CHAIRS, a motion-capture dataset of full-body interactions with articulated objects, and an interaction-based reconstruction model."
+    "comment": "Introduces CHAIRS, a motion-capture dataset of full-body interactions with articulated objects, and an interaction-based reconstruction model.",
+    "referenceNumber": 189
   },
   {
     "key": "Zhang2023T2MGPT",
@@ -2622,7 +1905,8 @@
     "paper": "https://arxiv.org/abs/2301.06052",
     "project": "https://mael-zys.github.io/T2M-GPT/",
     "code": "https://github.com/Mael-zys/T2M-GPT",
-    "comment": "Uses a VQ-VAE to learn discrete motion representations and a GPT model to generate motion sequences from text descriptions."
+    "comment": "Uses a VQ-VAE to learn discrete motion representations and a GPT model to generate motion sequences from text descriptions.",
+    "referenceNumber": 3
   },
   {
     "key": "Karunratanakul2024GMD",
@@ -2635,64 +1919,8 @@
       "chapter4"
     ],
     "paper": "https://arxiv.org/abs/2305.12577",
-    "comment": "Adds spatial constraints such as paths and sparse keyframes to text-driven motion diffusion through feature projection and dense guidance."
-  },
-  {
-    "key": "HHI45",
-    "title": "Hi4D: 4D instance segmentation of close human interaction",
-    "authors": "Y. Yin and C. Guo and M. Kaufmann and J. J. Zarate and J. Song and O. Hilliges",
-    "year": "2023",
-    "venue": "CVPR 2023",
-    "type": "misc",
-    "chapters": [
-      "chapter6",
-      "chapter8"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/CVPR2023/html/Yin_Hi4D_4D_Instance_Segmentation_of_Close_Human_Interaction_CVPR_2023_paper.html",
-    "comment": "Introduces Hi4D, a dataset of prolonged close interactions, and separates subjects in fused scans using neural avatars and pose refinement."
-  },
-  {
-    "key": "HOI30",
-    "title": "Hierarchical generation of human-object interactions with diffusion probabilistic models",
-    "authors": "H. Pi and S. Peng and M. Yang and X. Zhou and H. Bao",
-    "year": "2023",
-    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://arxiv.org/abs/2310.02242",
-    "project": "https://zju3dv.github.io/hghoi",
-    "comment": "Generates long human-object sequences hierarchically by planning milestones and synthesizing motion between them."
-  },
-  {
-    "key": "Tevet2023MDM",
-    "title": "Human motion diffusion model",
-    "paper": "https://arxiv.org/abs/2209.14916",
-    "code": "https://github.com/GuyTevet/motion-diffusion-model",
-    "authors": "Tevet, G. and Raab, S. and Gordon, B. and Shafir, Y. and Cohen-Or, D. and Bermano, A. H.",
-    "year": "2023",
-    "venue": "Proc. Int. Conf. Learn. Represent. (ICLR)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4"
-    ],
-    "comment": "Motion Diffusion Model (MDM) adapts classifier-free diffusion to human motion generation and supports tasks including text-conditioned synthesis, prediction, and motion in-betweening."
-  },
-  {
-    "key": "Chen2023HumanMAC",
-    "title": "HumanMAC: Masked motion completion for human motion prediction",
-    "paper": "https://arxiv.org/abs/2302.03665",
-    "project": "https://lhchen.top/Human-MAC/",
-    "code": "https://github.com/LinghaoChan/HumanMAC",
-    "authors": "Chen, L.-H. and Zhang, J. and Li, Y. and Pang, Y. and Xia, X. and Liu, T.",
-    "year": "2023",
-    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4"
-    ],
-    "comment": "Frames motion prediction as conditional completion by masking observed sequences and denoising to produce continuous future motion."
+    "comment": "Adds spatial constraints such as paths and sparse keyframes to text-driven motion diffusion through feature projection and dense guidance.",
+    "referenceNumber": 25
   },
   {
     "key": "HOI22",
@@ -2706,20 +1934,8 @@
     ],
     "paper": "https://openaccess.thecvf.com/content/ICCV2023/html/Xu_InterDiff_Generating_3D_Human-Object_Interactions_with_Physics-Informed_Diffusion_ICCV_2023_paper.html",
     "project": "https://sirui-xu.github.io/InterDiff/",
-    "comment": "Predicts long-term human-object interaction with diffusion and a physics-informed correction step."
-  },
-  {
-    "key": "HSI32",
-    "title": "Locomotion-Action-Manipulation: Synthesizing Human-Scene Interactions in Complex 3D Environments",
-    "authors": "Lee, Jiye and Joo, Hanbyul",
-    "year": "2023",
-    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/ICCV2023/papers/Lee_Locomotion-Action-Manipulation_Synthesizing_Human-Scene_Interactions_in_Complex_3D_Environments_ICCV_2023_paper.pdf",
-    "comment": "Combines reinforcement learning and motion matching to synthesize locomotion, scene interaction, and object manipulation without paired scene-motion training."
+    "comment": "Predicts long-term human-object interaction with diffusion and a physics-informed correction step.",
+    "referenceNumber": 79
   },
   {
     "key": "Lin2023MotionX",
@@ -2735,7 +1951,8 @@
     "paper": "https://arxiv.org/abs/2307.00818",
     "project": "https://motion-x-dataset.github.io/",
     "code": "https://github.com/IDEA-Research/Motion-X",
-    "comment": "Introduces Motion-X, a large expressive whole-body dataset with frame-level pose descriptions and scalable annotations from video."
+    "comment": "Introduces Motion-X, a large expressive whole-body dataset with frame-level pose descriptions and scalable annotations from video.",
+    "referenceNumber": 163
   },
   {
     "key": "Jiang2023MotionGPT",
@@ -2751,61 +1968,22 @@
       "chapter4",
       "chapter9"
     ],
-    "comment": "MotionGPT tokenizes 3D motion into a discrete motion vocabulary and trains a language model over motion and text for generation, captioning, prediction, and in-betweening."
-  },
-  {
-    "key": "HHI55",
-    "title": "Music-driven group choreography",
-    "authors": "N. Le and T. Pham and T. Do and E. Tjiputra and Q. D. Tran and A. Nguyen",
-    "year": "2023",
-    "venue": "arXiv",
-    "type": "misc",
-    "chapters": [
-      "chapter6"
-    ],
-    "paper": "https://arxiv.org/abs/2303.12337",
-    "comment": "Introduces AIOZ-GDANCE and a method for producing group choreography from music and dancer positions while measuring group coherence."
-  },
-  {
-    "key": "HSI04",
-    "title": "Narrator: Towards Natural Control of Human-Scene Interaction Generation via Relationship Reasoning",
-    "authors": "Xuan, Haibiao and Li, Xiongzheng and Zhang, Jinsong and Zhang, Hongwen and Liu, Yebin and Li, Kun",
-    "year": "2023",
-    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://arxiv.org/abs/2303.09410",
-    "comment": "Uses scene-graph relationship reasoning and body-part action states to generate controllable human-scene interactions from text."
+    "comment": "MotionGPT tokenizes 3D motion into a discrete motion vocabulary and trains a language model over motion and text for generation, captioning, prediction, and in-betweening.",
+    "referenceNumber": 9
   },
   {
     "key": "HOI16",
     "title": "Object motion guided human motion synthesis",
     "authors": "J. Li and J. Wu and C. K. Liu",
     "year": "2023",
-    "venue": "Proc. ACM SIGGRAPH Asia",
+    "venue": "ACM Transactions on Graphics, 42(6), Article 202 (2023)",
     "type": "inproceedings",
     "chapters": [
       "chapter5"
     ],
-    "paper": "https://arxiv.org/abs/2309.16237",
-    "comment": "Uses object motion to guide two-stage diffusion for full-body manipulation, with hand positions as an intermediate signal to preserve contact."
-  },
-  {
-    "key": "Yuan2023PhysDiff",
-    "title": "PhysDiff: Physics-guided human motion diffusion model",
-    "paper": "https://arxiv.org/abs/2212.02500",
-    "project": "https://nvlabs.github.io/PhysDiff/",
-    "authors": "Yuan, Y. and Song, J. and Iqbal, U. and Vahdat, A. and Kautz, J.",
-    "year": "2023",
-    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4",
-      "chapter9"
-    ],
-    "comment": "PhysDiff adds a physics-based motion projection step to the diffusion process, using simulated motion imitation to steer generated human motion toward physically plausible results."
+    "paper": "https://doi.org/10.1145/3618333",
+    "comment": "Uses object motion to guide two-stage diffusion for full-body manipulation, with hand positions as an intermediate signal to preserve contact.",
+    "referenceNumber": 69
   },
   {
     "key": "Zhang2024ReMoDiffuse",
@@ -2818,7 +1996,8 @@
       "chapter4"
     ],
     "paper": "https://arxiv.org/abs/2304.01116",
-    "comment": "Adds retrieval during diffusion denoising, using semantic and kinematic references to improve text-motion consistency and diversity."
+    "comment": "Adds retrieval during diffusion denoising, using semantic and kinematic references to improve text-motion consistency and diversity.",
+    "referenceNumber": 61
   },
   {
     "key": "HHI05",
@@ -2832,7 +2011,8 @@
     "chapters": [
       "chapter6"
     ],
-    "comment": "Generates role-aware two-person interactions by modeling active and passive motions separately and aligning them with role-specific text."
+    "comment": "Generates role-aware two-person interactions by modeling active and passive motions separately and aligning them with role-specific text.",
+    "referenceNumber": 90
   },
   {
     "key": "Athanasiou2023SINC",
@@ -2847,35 +2027,8 @@
     "chapters": [
       "chapter4"
     ],
-    "comment": "SINC uses action-to-body-part relations to compose simultaneous actions and creates GPT-guided synthetic training examples to improve generation of spatially composed motions."
-  },
-  {
-    "key": "HSI31",
-    "title": "Synthesizing Diverse Human Motions in 3D Indoor Scenes",
-    "authors": "Zhao, Kaifeng and Zhang, Yan and Wang, Shaofei and Beeler, Thabo and Tang, Siyu",
-    "year": "2023",
-    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/ICCV2023/html/Zhao_Synthesizing_Diverse_Human_Motions_in_3D_Indoor_Scenes_ICCV_2023_paper.html",
-    "project": "https://zkf1997.github.io/DIMOS/",
-    "comment": "Synthesizes varied human motion in indoor scenes while balancing navigation and object interaction."
-  },
-  {
-    "key": "HSI37",
-    "title": "Synthesizing Physical Character-Scene Interactions",
-    "authors": "Hassan, Mohamed and Guo, Yunrong and Wang, Tingwu and Black, Michael J. and Fidler, Sanja and Peng, Xue Bin",
-    "year": "2023",
-    "venue": "ACM SIGGRAPH Conference Proceedings",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://arxiv.org/abs/2302.00883",
-    "project": "https://xbpeng.github.io/projects/InterPhys/index.html",
-    "comment": "Trains simulated characters to carry, sit, and lie in scenes using adversarial imitation and reinforcement learning on unlabelled motion data."
+    "comment": "SINC uses action-to-body-part relations to compose simultaneous actions and creates GPT-guided synthetic training examples to improve generation of spatially composed motions.",
+    "referenceNumber": 32
   },
   {
     "key": "Petrovich2023TMR",
@@ -2890,22 +2043,8 @@
     "paper": "https://openaccess.thecvf.com/content/ICCV2023/html/Petrovich_TMR_Text-to-Motion_Retrieval_Using_Contrastive_3D_Human_Motion_Synthesis_ICCV_2023_paper.html",
     "project": "https://mathis.petrovich.fr/tmr",
     "code": "https://github.com/Mathux/TMR",
-    "comment": "Treats text-to-motion retrieval as a standalone task and learns a structured cross-modal space with contrastive and generation objectives."
-  },
-  {
-    "key": "Rempe2023TracePace",
-    "title": "Trace and pace: Controllable pedestrian animation via guided trajectory diffusion",
-    "authors": "Rempe, D. and Luo, Z. and Peng, X. B. and Yuan, Y. and Kitani, K. and Kreis, K. and Fidler, S. and Litany, O.",
-    "year": "2023",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/CVPR2023/html/Rempe_Trace_and_Pace_Controllable_Pedestrian_Animation_via_Guided_Trajectory_Diffusion_CVPR_2023_paper.html",
-    "project": "https://nv-tlabs.github.io/trace-pace/",
-    "code": "https://github.com/nv-tlabs/trace",
-    "comment": "Combines guided trajectory diffusion with a physics-based controller to create goal-directed pedestrian paths and full-body animation."
+    "comment": "Treats text-to-motion retrieval as a standalone task and learns a structured cross-modal space with contrastive and generation objectives.",
+    "referenceNumber": 203
   },
   {
     "key": "HOI45",
@@ -2920,20 +2059,8 @@
     ],
     "paper": "https://openaccess.thecvf.com/content/CVPR2022/html/Bhatnagar_BEHAVE_Dataset_and_Method_for_Tracking_Human_Object_Interactions_CVPR_2022_paper.html",
     "project": "https://virtualhumans.mpi-inf.mpg.de/behave/",
-    "comment": "Introduces BEHAVE, a multi-view RGB-D dataset and tracking method for human-object contact in natural environments."
-  },
-  {
-    "key": "HSI21",
-    "title": "Compositional Human-Scene Interaction Synthesis with Semantic Control",
-    "authors": "Zhao, Kaifeng and Wang, Shaofei and Zhang, Yan and Beeler, Thabo and Tang, Siyu",
-    "year": "2022",
-    "venue": "European Conference on Computer Vision",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/6216_ECCV_2022_paper.php",
-    "comment": "Composes semantic human-scene interactions from scene context and structured action control."
+    "comment": "Introduces BEHAVE, a multi-view RGB-D dataset and tracking method for human-object contact in natural environments.",
+    "referenceNumber": 182
   },
   {
     "key": "Guo2022HumanML3D",
@@ -2949,37 +2076,23 @@
       "chapter4",
       "chapter8"
     ],
-    "comment": "The work introduces a two-stage approach that samples motion length from text and then generates diverse 3D motion using a temporal VAE and motion-snippet representation. It also presents the HumanML3D dataset with 14,616 motions and 44,970 descriptions."
+    "comment": "The work introduces a two-stage approach that samples motion length from text and then generates diverse 3D motion using a temporal VAE and motion-snippet representation. It also presents the HumanML3D dataset with 14,616 motions and 44,970 descriptions.",
+    "referenceNumber": 153
   },
   {
-    "key": "HOI20",
-    "title": "GOAL: Generating 4D whole-body motion for hand-object grasping",
-    "paper": "https://openaccess.thecvf.com/content/CVPR2022/html/Taheri_GOAL_Generating_4D_Whole-Body_Motion_for_Hand-Object_Grasping_CVPR_2022_paper.html",
-    "project": "https://goal.is.tue.mpg.de/",
-    "code": "https://github.com/otaheri/GOAL",
-    "authors": "O. Taheri and V. Choutas and M. J. Black and D. Tzionas",
+    "key": "Tevet2023MDM",
+    "title": "Human motion diffusion model",
+    "paper": "https://arxiv.org/abs/2209.14916",
+    "code": "https://github.com/GuyTevet/motion-diffusion-model",
+    "authors": "Tevet, G. and Raab, S. and Gordon, B. and Shafir, Y. and Cohen-Or, D. and Bermano, A. H.",
     "year": "2022",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
-    "type": "inproceedings",
+    "venue": "arXiv:2209.14916",
+    "type": "misc",
     "chapters": [
-      "chapter5"
+      "chapter4"
     ],
-    "comment": "GOAL generates whole-body motion for approaching and grasping an object, combining a network for the goal grasp pose with autoregressive motion generation between the starting and goal poses."
-  },
-  {
-    "key": "HOI42",
-    "title": "HOI4D: A 4D egocentric dataset for category-level human-object interaction",
-    "authors": "Y. Liu and Y. Liu and C. Jiang and K. Lyu and W. Wan and H. Shen and B. Liang and Z. Fu and H. Wang and L. Yi",
-    "year": "2022",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5",
-      "chapter8"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/CVPR2022/html/Liu_HOI4D_A_4D_Egocentric_Dataset_for_Category-Level_Human-Object_Interaction_CVPR_2022_paper.html",
-    "project": "https://hoi4d.github.io/",
-    "comment": "Introduces HOI4D, an egocentric 4D dataset with hand, object, action, and scene annotations for category-level interaction tasks."
+    "comment": "Motion Diffusion Model (MDM) adapts classifier-free diffusion to human motion generation and supports tasks including text-conditioned synthesis, prediction, and motion in-betweening.",
+    "referenceNumber": 2
   },
   {
     "key": "HSI01",
@@ -2993,7 +2106,8 @@
     ],
     "paper": "https://arxiv.org/abs/2210.09729",
     "code": "https://github.com/Silverster98/HUMANISE",
-    "comment": "Introduces language-conditioned human motion generation in 3D scenes and the HUMANISE dataset for scene-aware motion synthesis."
+    "comment": "Introduces language-conditioned human motion generation in 3D scenes and the HUMANISE dataset for scene-aware motion synthesis.",
+    "referenceNumber": 120
   },
   {
     "key": "Tevet2022MotionCLIP",
@@ -3006,22 +2120,8 @@
     "chapters": [
       "chapter4"
     ],
-    "comment": "MotionCLIP aligns a transformer motion autoencoder's latent space with CLIP, enabling semantic motion generation, interpolation, editing, and recognition."
-  },
-  {
-    "key": "HOI43",
-    "title": "OakInk: A large-scale knowledge repository for understanding hand-object interaction",
-    "authors": "L. Yang and K. Li and X. Zhan and F. Wu and A. Xu and L. Liu and C. Lu",
-    "year": "2022",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://arxiv.org/abs/2203.15709",
-    "project": "https://oakink.net/",
-    "code": "https://github.com/oakink/OakInk",
-    "comment": "Builds OakInk, an affordance-aware repository of household objects and hand-object interactions, with benchmarks for pose and grasp generation."
+    "comment": "MotionCLIP aligns a transformer motion autoencoder's latent space with CLIP, enabling semantic motion generation, interpolation, editing, and recognition.",
+    "referenceNumber": 49
   },
   {
     "key": "Delmas2022PoseScript",
@@ -3036,7 +2136,8 @@
       "chapter4",
       "chapter8"
     ],
-    "comment": "Introduces natural-language descriptions of 3D human poses and methods for pose retrieval and description."
+    "comment": "Introduces natural-language descriptions of 3D human poses and methods for pose retrieval and description.",
+    "referenceNumber": 165
   },
   {
     "key": "Petrovich2022TEMOS",
@@ -3049,21 +2150,8 @@
     "chapters": [
       "chapter4"
     ],
-    "comment": "TEMOS is a text-conditioned variational model that represents text and motion distributions in a compatible latent space and samples multiple plausible motions from a description."
-  },
-  {
-    "key": "HSI26",
-    "title": "The Wanderings of Odysseus in 3D Scenes",
-    "authors": "Zhang, Yan and Tang, Siyu",
-    "year": "2022",
-    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://arxiv.org/abs/2112.09251",
-    "project": "https://yz-cnsdqz.github.io/eigenmotion/GAMMA/",
-    "comment": "Uses body-surface motion primitives, a conditional VAE, and goal-directed search to generate long, controllable movement through 3D scenes."
+    "comment": "TEMOS is a text-conditioned variational model that represents text and motion distributions in a compatible latent space and samples multiple plausible motions from a description.",
+    "referenceNumber": 50
   },
   {
     "key": "Guo2022TM2T",
@@ -3078,20 +2166,8 @@
     "chapters": [
       "chapter4"
     ],
-    "comment": "Uses stochastic tokenized modeling for reciprocal generation between 3D motion and text."
-  },
-  {
-    "key": "HSI28",
-    "title": "Towards Diverse and Natural Scene-Aware 3D Human Motion Synthesis",
-    "authors": "Wang, Jingbo and Rong, Yu and Liu, Jingyuan and Yan, Sijie and Lin, Dahua and Dai, Bo",
-    "year": "2022",
-    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://arxiv.org/abs/2205.13001",
-    "comment": "Separates scene-aware motion diversity into interaction, path, and movement variation, then models these factors in a hierarchical synthesis framework."
+    "comment": "Uses stochastic tokenized modeling for reciprocal generation between 3D motion and text.",
+    "referenceNumber": 42
   },
   {
     "key": "Punnakkal2021BABEL",
@@ -3105,78 +2181,24 @@
       "chapter4",
       "chapter8"
     ],
-    "comment": "BABEL is a dataset of language labels for motion-capture sequences, with action descriptions aligned to their time spans and multiple actions allowed to overlap."
-  },
-  {
-    "key": "HOI44",
-    "title": "DexYCB: A benchmark for capturing hand grasping of objects",
-    "paper": "https://openaccess.thecvf.com/content/CVPR2021/html/Chao_DexYCB_A_Benchmark_for_Capturing_Hand_Grasping_of_Objects_CVPR_2021_paper.html",
-    "project": "https://dex-ycb.github.io/",
-    "authors": "Y.-W. Chao and W. Yang and Y. Xiang and P. Molchanov and A. Handa and J. Tremblay and Y. S. Narang and K. Van Wyk and U. Iqbal and S. Birchfield and J. Kautz and D. Fox",
-    "year": "2021",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5",
-      "chapter8"
-    ],
-    "comment": "Presents DexYCB, a hand-grasp dataset, and benchmarks pose estimation, object detection, and safe robot handovers."
-  },
-  {
-    "key": "Guo2020Action2Motion",
-    "title": "Action2Motion: Conditioned generation of 3D human motions",
-    "paper": "https://doi.org/10.1145/3394171.3413635",
-    "authors": "Guo, C. and Zuo, X. and Wang, S. and Zou, S. and Sun, Q. and Deng, A. and Gong, Y. and Cheng, L.",
-    "year": "2020",
-    "venue": "Proc. ACM Int. Conf. Multimedia (ACM MM)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter4"
-    ],
-    "comment": "Generates 3D human motion conditioned on action labels using a learned generative model."
-  },
-  {
-    "key": "HOI47",
-    "title": "ContactPose: A dataset of grasps with object contact and hand pose",
-    "authors": "S. Brahmbhatt and C. Tang and C. D. Twigg and C. C. Kemp and J. Hays",
-    "year": "2020",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter5"
-    ],
-    "paper": "https://arxiv.org/abs/2007.09545",
-    "project": "https://contactpose.cc.gatech.edu/",
-    "code": "https://github.com/facebookresearch/ContactPose",
-    "comment": "Introduces ContactPose, a dataset pairing hand-object contact with hand and object poses and RGB-D images, and evaluates contact-modeling methods."
-  },
-  {
-    "key": "HSI35",
-    "title": "Generating 3D People in Scenes Without People",
-    "authors": "Zhang, Yan and Hassan, Mohamed and Neumann, Heiko and Black, Michael J. and Tang, Siyu",
-    "year": "2020",
-    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/CVPR2020/papers/Zhang_Generating_3D_People_in_Scenes_Without_People_CVPR_2020_paper.pdf",
-    "comment": "Generates semantically plausible 3D human bodies in scenes using scene context without requiring people in the input scene."
+    "comment": "BABEL is a dataset of language labels for motion-capture sequences, with action descriptions aligned to their time spans and multiple actions allowed to overlap.",
+    "referenceNumber": 155
   },
   {
     "key": "HOI41",
     "title": "GRAB: A dataset of whole-body human grasping of objects",
     "authors": "O. Taheri and N. Ghorbani and M. J. Black and D. Tzionas",
     "year": "2020",
-    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "venue": "European Conference on Computer Vision (ECCV 2020)",
     "type": "inproceedings",
     "chapters": [
       "chapter5",
       "chapter8"
     ],
-    "paper": "https://arxiv.org/abs/2008.11200",
+    "paper": "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123490562.pdf",
     "project": "https://grab.is.tuebingen.mpg.de/",
-    "comment": "Presents GRAB, a whole-body grasping dataset with body, hand, object, and contact data, and demonstrates grasp generation with GrabNet."
+    "comment": "Presents GRAB, a whole-body grasping dataset with body, hand, object, and contact data, and demonstrates grasp generation with GrabNet.",
+    "referenceNumber": 181
   },
   {
     "key": "Mahmood2019AMASS",
@@ -3192,21 +2214,8 @@
       "chapter4",
       "chapter8"
     ],
-    "comment": "AMASS unifies 15 marker-based motion-capture datasets in a common SMPL-based representation using MoSh++, providing a large collection for animation and learning research."
-  },
-  {
-    "key": "HSI36",
-    "title": "Neural State Machine for Character-Scene Interactions",
-    "authors": "Starke, Sebastian and Zhang, He and Komura, Taku and Saito, Jun",
-    "year": "2019",
-    "venue": "ACM Transactions on Graphics",
-    "type": "article",
-    "chapters": [
-      "chapter7"
-    ],
-    "paper": "https://doi.org/10.1145/3355089.3356505",
-    "project": "https://github.com/sebastianstarke/AI4Animation",
-    "comment": "Uses a neural state machine to generate goal-directed character motion with interactions such as sitting and object use."
+    "comment": "AMASS unifies 15 marker-based motion-capture datasets in a common SMPL-based representation using MoSh++, providing a large collection for animation and learning research.",
+    "referenceNumber": 171
   },
   {
     "key": "Plappert2016KITMotionLanguage",
@@ -3221,244 +2230,678 @@
     ],
     "paper": "https://arxiv.org/abs/1607.03827",
     "project": "https://motion-annotation.humanoids.kit.edu/dataset/",
-    "comment": "Describes an open motion-language dataset that unifies motion-capture sources and collects natural-language annotations through crowdsourcing."
+    "comment": "Describes an open motion-language dataset that unifies motion-capture sources and collects natural-language annotations through crowdsourcing.",
+    "referenceNumber": 154
   },
   {
-    "key": "Xu2023ActFormer",
-    "title": "ActFormer: A GAN-Based Transformer towards General Action-Conditioned 3D Human Motion Generation",
-    "authors": "Xu, Liang and Song, Ziyang and Wang, Dongliang and Su, Jing and Fang, Zhicheng and Ding, Chenjing and Gan, Weihao and Yan, Yichao and Jin, Xin and Yang, Xiaokang and Zeng, Wenjun and Wu, Wei",
-    "year": "2023",
-    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter8"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/ICCV2023/papers/Xu_ActFormer_A_GAN-based_Transformer_towards_General_Action-Conditioned_3D_Human_Motion_ICCV_2023_paper.pdf",
-    "comment": "Uses a GAN-trained transformer with a temporal latent prior for action-conditioned single-person and interactive motion generation."
-  },
-  {
-    "key": "Jiang2024LINGO",
-    "title": "Autonomous Character-Scene Interaction Synthesis from Text Instruction",
-    "authors": "Jiang, Nan and He, Zimo and Wang, Zi and Li, Hongjie and Chen, Yixin and Huang, Siyuan and Zhu, Yixin",
+    "key": "SurveyRef1",
+    "title": "Human motion generation: A survey",
+    "authors": "W. Zhu and X. Ma and D. Ro and H. Ci and J. Zhang and J. Shi and F. Gao and Q. Tian and Y. Wang",
     "year": "2024",
-    "venue": "Proceedings of SIGGRAPH Asia",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter8"
-    ],
-    "paper": "https://arxiv.org/abs/2410.03187",
-    "project": "https://awfuact.github.io/static/publications/siggraph-asia24_lingo/paper.pdf",
-    "comment": "Combines autoregressive diffusion with an action-stage scheduler to produce multi-stage scene interactions from text and a goal location."
-  },
-  {
-    "key": "Huang2022RICH",
-    "title": "Capturing and Inferring Dense Full-Body Human-Scene Contact",
-    "paper": "https://openaccess.thecvf.com/content/CVPR2022/html/Huang_Capturing_and_Inferring_Dense_Full-Body_Human-Scene_Contact_CVPR_2022_paper.html",
-    "authors": "Huang, Chun-Hao P. and Yi, Hongwei and H\\\"oschle, Markus and Safroshkin, Matvey and Alexiadis, Tsvetelina and Polikovsky, Senya and Scharstein, Daniel and Black, Michael J.",
-    "year": "2022",
-    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter8"
-    ],
-    "comment": "Introduces RICH, a real-scene dataset with body-scene contact labels, and a transformer for predicting dense contact from images."
-  },
-  {
-    "key": "Yin2023CIMI4D",
-    "title": "CIMI4D: A Large Multimodal Climbing Motion Dataset under Human-Scene Interactions",
-    "paper": "https://openaccess.thecvf.com/content/CVPR2023/html/Yan_CIMI4D_A_Large_Multimodal_Climbing_Motion_Dataset_Under_Human-Scene_Interactions_CVPR_2023_paper.html",
-    "project": "http://www.lidarhumanmotion.net/cimi4d/",
-    "authors": "Yan, Ming and Wang, Xin and Dai, Yudi and Shen, Siqi and Wen, Chenglu and Xu, Lan and Ma, Yuexin and Wang, Cheng",
-    "year": "2023",
-    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter8"
-    ],
-    "comment": "Introduces CIMI4D, a multimodal climbing dataset with pose, inertial, LiDAR, video, scene, and contact annotations."
-  },
-  {
-    "key": "Araujo2023CIRCLE",
-    "title": "CIRCLE: Capture in Rich Contextual Environments",
-    "paper": "https://arxiv.org/abs/2303.17912",
-    "project": "https://tml.stanford.edu/circle_dataset/",
-    "authors": "Ara\\'ujo, Jo\\ ao Pedro and Li, Jiaman and Vetrivel, Karthik and Agarwal, Rishi and Wu, Jiajun and Gopinath, Deepak and Clegg, Alexander William and Liu, Karen",
-    "year": "2023",
-    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter8"
-    ],
-    "comment": "Presents a contextual motion-capture system and dataset for full-body reaching in varied scenes, paired with egocentric scene observations."
-  },
-  {
-    "key": "Li2023FineDance",
-    "title": "FineDance: A Fine-Grained Choreography Dataset for 3D Full Body Dance Generation",
-    "paper": "https://openaccess.thecvf.com/content/ICCV2023/html/Li_FineDance_A_Fine-grained_Choreography_Dataset_for_3D_Full_Body_Dance_Generation_ICCV_2023_paper.html",
-    "code": "https://github.com/li-ronghui/FineDance",
-    "authors": "Li, Ronghui and Zhao, Junfan and Zhang, Yachao and Su, Mingyang and Ren, Zeping and Zhang, Han and Tang, Yansong and Li, Xiu",
-    "year": "2023",
-    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter8"
-    ],
-    "comment": "Introduces a fine-grained choreography dataset for 3D full-body dance generation."
-  },
-  {
-    "key": "Wu2025FineMotion",
-    "title": "FineMotion: A Dataset and Benchmark with Both Spatial and Temporal Annotation for Fine-Grained Motion Generation and Editing",
-    "authors": "Wu, Bizhu and Xie, Jinheng and Ding, Meidan and Kong, Zhe and Ren, Jianfeng and Bai, Ruibin and Qu, Rong and Shen, Linlin",
-    "year": "2025",
-    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter8"
-    ],
-    "paper": "https://arxiv.org/abs/2507.19850",
-    "comment": "Introduces a fine-grained motion dataset with body-part descriptions at snippet and sequence levels, plus generation and editing benchmarks."
-  },
-  {
-    "key": "Zhang2025FORCE",
-    "title": "FORCE: Physics-Aware Human-Object Interaction",
-    "paper": "https://arxiv.org/abs/2403.11237",
-    "code": "https://github.com/xz6014/FORCE_dataset",
-    "authors": "Zhang, Xiaohan and Bhatnagar, Bharat Lal and Starke, Sebastian and Petrov, Ilya and Guzov, Vladimir and Dhamo, Helisa and P\\'erez-Pellitero, Eduardo and Pons-Moll, Gerard",
-    "year": "2025",
-    "venue": "International Conference on 3D Vision (3DV)",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter8"
-    ],
-    "comment": "Models object mass and friction as physical conditions for varied human-object interactions and introduces a dataset with changing resistance."
-  },
-  {
-    "key": "Zheng2022GIMO",
-    "title": "GIMO: Gaze-Informed Human Motion Prediction in Context",
-    "paper": "https://arxiv.org/abs/2204.09443",
-    "code": "https://github.com/y-zheng18/GIMO",
-    "authors": "Zheng, Yang and Yang, Yanchao and Mo, Kaichun and Li, Jiaman and Yu, Tao and Liu, Yebin and Liu, Karen and Guibas, Leonidas J.",
-    "year": "2022",
-    "venue": "Computer Vision -- ECCV 2022",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter8"
-    ],
-    "comment": "Introduces GIMO, a motion dataset with scene scans and eye gaze, and uses gaze cues to improve context-aware prediction."
-  },
-  {
-    "key": "Lv2024HIMO",
-    "title": "HIMO: A New Benchmark for Full-Body Human Interacting with Multiple Objects",
-    "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/564_ECCV_2024_paper.php",
-    "project": "https://lvxintao.github.io/himo/",
-    "authors": "Lv, Xintao and Xu, Liang and Yan, Yichao and Jin, Xin and Xu, Congsheng and Wu, Shuwen and Liu, Yifan and Li, Lincheng and Bi, Mengxiao and Zeng, Wenjun and Yang, Xiaokang",
-    "year": "2024",
-    "venue": "Computer Vision -- ECCV 2024",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter8"
-    ],
-    "comment": "HIMO is a motion-capture benchmark for full-body interaction with multiple objects, containing 3,300 sequences with detailed text and temporal segments for fine-grained interaction generation."
-  },
-  {
-    "key": "Wang2022HUMANISE",
-    "title": "HUMANISE: Language-Conditioned Human Motion Generation in 3D Scenes",
-    "authors": "Wang, Zan and Chen, Yixin and Liu, Tengyu and Zhu, Yixin and Liang, Wei and Huang, Siyuan",
-    "year": "2022",
-    "venue": "Advances in Neural Information Processing Systems",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter8"
-    ],
-    "paper": "https://arxiv.org/abs/2210.09729",
-    "code": "https://github.com/Silverster98/HUMANISE",
-    "comment": "Introduces language-conditioned human motion generation in 3D scenes and the HUMANISE dataset for scene-aware motion synthesis."
-  },
-  {
-    "key": "Ho2025InterAct",
-    "title": "InterAct: A Large-Scale Dataset of Dynamic, Expressive and Interactive Activities between Two People in Daily Scenarios",
-    "authors": "Ho, Leo and Huang, Yinghao and Qin, Dafei and Shi, Mingyi and Tse, Wangpok and Liu, Wei and Yamagishi, Junichi and Komura, Taku",
-    "year": "2025",
-    "venue": "Proceedings of the ACM on Computer Graphics and Interactive Techniques",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 46(4), 2430–2449",
     "type": "article",
-    "chapters": [
-      "chapter8"
-    ],
-    "paper": "https://arxiv.org/abs/2509.05747",
-    "project": "https://hku-cg.github.io/interact/",
-    "comment": "Introduces a multimodal dataset of long, role-based two-person activities and a speech-conditioned model for body motion and facial expression."
+    "chapters": [],
+    "paper": "https://researchportal.hkust.edu.hk/en/publications/human-motion-generation-a-survey/",
+    "referenceNumber": 1
   },
   {
-    "key": "Moon2020InterHand26M",
-    "title": "InterHand2.6M: A Dataset and Baseline for 3D Interacting Hand Pose Estimation from a Single RGB Image",
-    "paper": "https://arxiv.org/abs/2008.09309",
-    "project": "https://mks0601.github.io/InterHand2.6M/",
-    "code": "https://github.com/facebookresearch/InterHand2.6M",
-    "authors": "Moon, Gyeongsik and Yu, Shoou-I and Wen, He and Shiratori, Takaaki and Lee, Kyoung Mu",
+    "key": "SurveyRef4",
+    "title": "Auto-encoding variational bayes",
+    "authors": "Kingma, D. P. and Welling, M.",
+    "year": "2013",
+    "venue": "arXiv preprint arXiv:1312.6114",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/1312.6114",
+    "referenceNumber": 4
+  },
+  {
+    "key": "SurveyRef5",
+    "title": "Generative adversarial nets",
+    "authors": "I. J. Goodfellow and J. Pouget-Abadie and M. Mirza and B. Xu and D. Warde-Farley and S. Ozair and A. Courville and Y. Bengio",
+    "year": "2014",
+    "venue": "Advances in neural information processing systems, vol. 27",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://papers.neurips.cc/paper/5423-generative-adversarial-nets.pdf",
+    "referenceNumber": 5
+  },
+  {
+    "key": "SurveyRef6",
+    "title": "Variational inference with normalizing flows",
+    "authors": "D. Rezende and S. Mohamed",
+    "year": "2015",
+    "venue": "International conference on machine learning. PMLR",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://proceedings.mlr.press/v37/rezende15",
+    "referenceNumber": 6
+  },
+  {
+    "key": "SurveyRef7",
+    "title": "Neural discrete representation learning",
+    "authors": "van den Oord, A. and Vinyals, O. and Kavukcuoglu, K.",
+    "year": "2017",
+    "venue": "Advances in neural information processing systems, vol. 30",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://papers.nips.cc/paper_files/paper/2017/hash/7a98af17e63a0ac09ce2e96d03992fbc-Abstract.html",
+    "referenceNumber": 7
+  },
+  {
+    "key": "SurveyRef8",
+    "title": "Attention is all you need",
+    "authors": "A. Vaswani",
+    "year": "2017",
+    "venue": "NeurIPS 2017",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://research.google/pubs/attention-is-all-you-need/",
+    "referenceNumber": 8
+  },
+  {
+    "key": "SurveyRef10",
+    "title": "Maskgit: Masked generative image transformer",
+    "authors": "Chang, H. and Zhang, H. and Jiang, L. and Liu, C. and Freeman, W. T.",
+    "year": "2022",
+    "venue": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2202.04200",
+    "referenceNumber": 10
+  },
+  {
+    "key": "SurveyRef12",
+    "title": "Denoising diffusion probabilistic models",
+    "authors": "Ho, J. and Jain, A. and Abbeel, P.",
     "year": "2020",
-    "venue": "Computer Vision -- ECCV 2020",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter8"
-    ],
-    "comment": "Presents InterHand2.6M, a large dataset of single and interacting hand poses, together with InterNet for estimating both hands from one RGB image."
+    "venue": "Advances in neural information processing systems, vol. 33",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2006.11239",
+    "referenceNumber": 12
   },
   {
-    "key": "Ghosh2024ReMoS",
-    "title": "ReMoS: 3D Motion-Conditioned Reaction Synthesis for Two-Person Interactions",
-    "authors": "Ghosh, Anindita and Dabral, Rishabh and Golyanik, Vladislav and Theobalt, Christian and Slusallek, Philipp",
+    "key": "SurveyRef13",
+    "title": "Flow matching for generative modeling",
+    "authors": "Lipman, Y. and Chen, R. T. Q. and Ben-Hamu, H. and Nickel, M. and Le, M.",
+    "year": "2022",
+    "venue": "arXiv preprint arXiv:2210.02747",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2210.02747",
+    "referenceNumber": 13
+  },
+  {
+    "key": "SurveyRef17",
+    "title": "Fg-t2m++: Llms-augmented fine-grained text driven human motion generation",
+    "authors": "Wang, Y. and Li, M. and Liu, J. and Leng, Z. and Li, F. W. B. and Zhang, Z. and Liang, X.",
+    "year": "2025",
+    "venue": "International Journal of Computer Vision, vol. 133, no. 7",
+    "type": "article",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2502.05534",
+    "referenceNumber": 17
+  },
+  {
+    "key": "SurveyRef23",
+    "title": "Teach: Temporal action composition for 3d humans",
+    "authors": "Athanasiou, N. and Petrovich, M. and Black, M. J. and Varol, G.",
+    "year": "2022",
+    "venue": "2022 International Conference on 3D Vision (3DV)",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2209.04066",
+    "referenceNumber": 23
+  },
+  {
+    "key": "SurveyRef24",
+    "title": "Diffcollage: Parallel generation of large content with diffusion models",
+    "authors": "Zhang, Q. and Song, J. and Huang, X. and Chen, Y. and Liu, M.",
+    "year": "2023",
+    "venue": "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2303.17076",
+    "referenceNumber": 24
+  },
+  {
+    "key": "SurveyRef27",
+    "title": "Seamless human motion composition with blended positional encodings",
+    "authors": "Barquero, G. and Escalera, S. and Palmero, C.",
     "year": "2024",
-    "venue": "Computer Vision -- ECCV 2024",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter8"
-    ],
-    "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/05358.pdf",
-    "code": "https://github.com/anindita127/ReMoS",
-    "comment": "Generates reactive full-body and hand motion from a partner’s movement and introduces the ReMoCap interaction dataset."
+    "venue": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2402.15509",
+    "referenceNumber": 27
   },
   {
-    "key": "Hassan2019PROX",
-    "title": "Resolving 3D Human Pose Ambiguities with 3D Scene Constraints",
-    "paper": "https://openaccess.thecvf.com/content_ICCV_2019/html/Hassan_Resolving_3D_Human_Pose_Ambiguities_With_3D_Scene_Constraints_ICCV_2019_paper.html",
-    "project": "https://prox.is.tue.mpg.de/",
-    "code": "https://github.com/mohamedhassanmus/prox",
-    "authors": "Hassan, Mohamed and Choutas, Vasileios and Tzionas, Dimitrios and Black, Michael J.",
-    "year": "2019",
-    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter8"
-    ],
-    "comment": "Uses 3D scene geometry to constrain monocular body pose estimates and introduces the PROX scene-motion dataset."
+    "key": "SurveyRef133",
+    "title": "Dartcontrol: A diffusion-based autoregressive motion model for real-time text-driven motion control",
+    "authors": "K. Zhao and G. Li and S. Tang",
+    "year": "2025",
+    "venue": "International Conference on Learning Representations, vol. 2025",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.science/abs/2410.05260",
+    "referenceNumber": 133
   },
   {
-    "key": "Jiang2024TRUMANS",
-    "title": "Scaling Up Dynamic Human-Scene Interaction Modeling",
-    "authors": "Jiang, Nan and Zhang, Zhiyuan and Li, Hongjie and Ma, Xiaoxuan and Wang, Zan and Chen, Yixin and Liu, Tengyu and Zhu, Yixin and Huang, Siyuan",
-    "year": "2024",
+    "key": "SurveyRef134",
+    "title": "Sceneadapt: Scene-aware adaptation of human motion diffusion",
+    "authors": "Cho, J. and Kim, M. and Kim, J. and Zheng, C. and Jeni, L. A. and Yang, M. and Yu, Y. and Kim, S.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2510.13044",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2510.13044",
+    "referenceNumber": 134
+  },
+  {
+    "key": "SurveyRef138",
+    "title": "Dynamic worlds, dynamic humans: generating virtual human-scene interaction motion in dynamic scenes",
+    "authors": "Y. Wang and Z. Leng and H. Liu and F. W. Li and M. Li and X. Liang",
+    "year": "2026",
+    "venue": "IEEE Transactions on Visualization and Computer Graphics, 32(5), 3062–3072",
+    "type": "article",
+    "chapters": [],
+    "paper": "https://doi.org/10.1109/TVCG.2026.3679139",
+    "referenceNumber": 138
+  },
+  {
+    "key": "SurveyRef139",
+    "title": "Parse, plan and move: Text-driven multi-task diffusion for human-scene interaction generation",
+    "authors": "Chen, J. and Wang, Y.",
+    "year": "2026",
+    "venue": "GRAPP 2026, 412–421",
+    "type": "inproceedings",
+    "chapters": [],
+    "paper": "https://doi.org/10.5220/0014483000004728",
+    "referenceNumber": 139
+  },
+  {
+    "key": "SurveyRef141",
+    "title": "Syncmos: Scalable motion synchronisation for multi-agent scene interaction",
+    "authors": "L. Li and D. Kim and L. Ruan and B. Chen and T. Kwon and T. Rhee",
+    "year": "2026",
     "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-    "type": "inproceedings",
-    "chapters": [
-      "chapter8"
-    ],
-    "paper": "https://openaccess.thecvf.com/content/CVPR2024/papers/Jiang_Scaling_Up_Dynamic_Human-Scene_Interaction_Modeling_CVPR_2024_paper.pdf",
-    "project": "https://jnnan.github.io/trumans/",
-    "code": "https://github.com/hygenie1228/TRUMANS",
-    "comment": "Introduces TRUMANS and an autoregressive diffusion model for long, scene-conditioned motion with zero-shot transfer."
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://www.lingxiao.one/SyncMos_Project_page/",
+    "referenceNumber": 141
   },
   {
-    "key": "Fieraru2020CHI3D",
-    "title": "Three-Dimensional Reconstruction of Human Interactions",
-    "paper": "https://openaccess.thecvf.com/content_CVPR_2020/html/Fieraru_Three-Dimensional_Reconstruction_of_Human_Interactions_CVPR_2020_paper.html",
-    "project": "http://vision.imar.ro/ci3d/",
-    "authors": "Fieraru, Mihai and Zanfir, Mihai and Oneata, Elisabeta and Popa, Alin-Ionut and Olaru, Vlad and Sminchisescu, Cristian",
+    "key": "SurveyRef145",
+    "title": "Zerohsi: Zero-shot 4d human-scene interaction by video generation",
+    "authors": "H. Li and H.-X. Yu and J. Li and J. Wu",
+    "year": "2026",
+    "venue": "2026 International Conference on 3D Vision (3DV)",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://awfuact.github.io/zerohsi/",
+    "referenceNumber": 145
+  },
+  {
+    "key": "SurveyRef147",
+    "title": "Closd: Closing the loop between simulation and diffusion for multi-task character control",
+    "authors": "Tevet, G. and Raab, S. and Cohan, S. and Reda, D. and Luo, Z. and Peng, X. B. and Bermano, A. H. and van de Panne, M.",
+    "year": "2025",
+    "venue": "International Conference on Learning Representations, vol. 2025",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2410.03441",
+    "referenceNumber": 147
+  },
+  {
+    "key": "SurveyRef148",
+    "title": "Maskedmimic: Unified physics-based character control through masked motion inpainting",
+    "authors": "C. Tessler and Y. Guo and O. Nabati and G. Chechik and X. B. Peng",
+    "year": "2024",
+    "venue": "ACM Transactions on Graphics, 43(6), Article 209",
+    "type": "article",
+    "chapters": [],
+    "paper": "https://doi.org/10.1145/3687951",
+    "referenceNumber": 148
+  },
+  {
+    "key": "SurveyRef149",
+    "title": "Humanvla: Towards vision-language directed object rearrangement by physical humanoid",
+    "authors": "Xu, X. and Zhang, Y. and Li, Y.-L. and Han, L. and Lu, C.",
+    "year": "2024",
+    "venue": "NeurIPS 2024",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://doi.org/10.52202/079017-0591",
+    "referenceNumber": 149
+  },
+  {
+    "key": "SurveyRef150",
+    "title": "Sims: Simulating human-scene interactions with real world script planning",
+    "authors": "Wang, W. and Pan, L. and Dou, Z. and Liao, Z. and Lou, Y. and Yang, L. and Wang, J. and Komura, T.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2411.19921, vol. 2, no. 3",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2411.19921v1",
+    "referenceNumber": 150
+  },
+  {
+    "key": "SurveyRef156",
+    "title": "Snapmogen: Human motion generation from expressive texts",
+    "authors": "Guo, C. and Hwang, I. and Wang, J. and Zhou, B.",
+    "year": "2025",
+    "venue": "NeurIPS",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2507.09122",
+    "referenceNumber": 156
+  },
+  {
+    "key": "SurveyRef157",
+    "title": "Go to zero: Towards zero-shot motion generation with million-scale data",
+    "authors": "K. Fan and S. Lu and M. Dai and R. Yu and L. Xiao and Z. Dou and J. Dong and L. Ma and J. Wang",
+    "year": "2025",
+    "venue": "2025 IEEE/CVF International Conference on Computer Vision (ICCV)",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Fan_Go_to_Zero_Towards_Zero-shot_Motion_Generation_with_Million-scale_Data_ICCV_2025_paper.pdf",
+    "referenceNumber": 157
+  },
+  {
+    "key": "SurveyRef158",
+    "title": "Romo: A large-scale, richly organized dataset and semantic taxonomy for human motion generation",
+    "authors": "Zhang, J. and Liu, J. and Lee, Y.-Y. and Moon, S. and Zordan, V. and Tevet, G. and Liu, K. and Gould, S. and Jacob, O. and Jiang, H. and Kapadia, M. and Ben-Shabat, Y.",
+    "year": "2026",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2605.26241",
+    "referenceNumber": 158
+  },
+  {
+    "key": "SurveyRef159",
+    "title": "The quest for generalizable motion generation: Data, model, and evaluation",
+    "authors": "Lin, J. and Wang, R. and Lu, J. and Huang, Z. and Song, G. and Zeng, A. and Liu, X. and Wei, C. and Yin, W. and Sun, Q. and Cai, Z. and Yang, L. and Liu, Z.",
+    "year": "2026",
+    "venue": "ICLR 2026",
+    "type": "inproceedings",
+    "chapters": [],
+    "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/da47bfaf3f3a8d5bbab0d60c5195dc18-Abstract-Conference.html",
+    "referenceNumber": 159
+  },
+  {
+    "key": "SurveyRef160",
+    "title": "Motionmaster: Generalizable text-driven motion generation and editing",
+    "authors": "N. Jiang and Y. Li and L. Pang and Z. He and S. Huang and Y. Zhu",
+    "year": "2026",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://jnnan.github.io/motionmaster/",
+    "referenceNumber": 160
+  },
+  {
+    "key": "SurveyRef161",
+    "title": "Scaling large motion models with million-level human motions",
+    "authors": "Y. Wang and S. Zheng and B. Cao and Q. Wei and W. Zeng and Q. Jin and Z. Lu",
+    "year": "2025",
+    "venue": "Forty-second International Conference on Machine Learning, 2025. [Online]. Available: https://openreview.net/forum?id=TO6jrwuxi4",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://mlanthology.org/icml/2025/wang2025icml-scaling-b/",
+    "referenceNumber": 161
+  },
+  {
+    "key": "SurveyRef162",
+    "title": "Opent2m: No-frill motion generation with open-source, large-scale, high-quality data",
+    "authors": "Cao, B. and Zheng, S. and Luo, H. and Li, B. and Liu, J. and Lu, Z.",
+    "year": "2026",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), June",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2603.18623",
+    "referenceNumber": 162
+  },
+  {
+    "key": "SurveyRef164",
+    "title": "Motion-x++: A large-scale multimodal 3d whole-body human motion dataset",
+    "authors": "Zhang, Y. and Lin, J. and Zeng, A. and Wu, G. and Lu, S. and Fu, Y. and Cai, Y. and Zhang, R. and Wang, H. and Zhang, L.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2501.05098",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2501.05098",
+    "referenceNumber": 164
+  },
+  {
+    "key": "SurveyRef166",
+    "title": "Motion generation from fine-grained textual descriptions",
+    "authors": "K. Li and Y. Feng",
+    "year": "2024",
+    "venue": "Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://aclanthology.org/2024.lrec-main.1016/",
+    "referenceNumber": 166
+  },
+  {
+    "key": "SurveyRef169",
+    "title": "Text to blind motion",
+    "authors": "H. J. Kim and K. Sengupta and M. Kuribayashi and H. Kacorri and E. OhnBar",
+    "year": "2024",
+    "venue": "NeurIPS 2024, Datasets and Benchmarks",
+    "type": "inproceedings",
+    "chapters": [],
+    "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/file/1d4c4047f5d82699cf01b19c991ec56d-Paper-Datasets_and_Benchmarks_Track.pdf",
+    "referenceNumber": 169
+  },
+  {
+    "key": "SurveyRef170",
+    "title": "Clam: An open-source library for performance evaluation of text-driven human motion generation",
+    "authors": "X. Chen and K. He and W. Liu and X. Liu and Z.-J. Zha and T. Mei",
+    "year": "2024",
+    "venue": "Proceedings of the 32nd ACM International Conference on Multimedia",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://doi.org/10.1145/3664647.3685523",
+    "referenceNumber": 170
+  },
+  {
+    "key": "SurveyRef172",
+    "title": "You think, you act: The new task of arbitrary text to motion generation",
+    "authors": "R. Wang and C. Ma and G. Li and H. Xu and Y. Li and Z. Wang",
+    "year": "2025",
+    "venue": "2025 IEEE/CVF International Conference on Computer Vision (ICCV)",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_You_Think_You_ACT_The_New_Task_of_Arbitrary_Text_ICCV_2025_paper.pdf",
+    "referenceNumber": 172
+  },
+  {
+    "key": "SurveyRef173",
+    "title": "Anymo: Scaling any-modality conditional motion generation with masked modeling",
+    "authors": "Li, Y. and Li, Z. and Hou, R. and Chen, Y. and Chang, H. and Liu, H. and Shan, S.",
+    "year": "2026",
+    "venue": "The Fortieth Annual Conference on Neural Information Processing Systems, 2026. [Online]. Available: https://openreview.net/forum?id=MRJBlKpvg3",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2605.29488",
+    "referenceNumber": 173
+  },
+  {
+    "key": "SurveyRef174",
+    "title": "Unimo: Unifying human and animal motion generation",
+    "authors": "Zhang, Z. and Zhang, Z. and Wang, S. and Wang, Y. and Li, D. and Reid, I. and Hartley, R.",
+    "year": "2026",
+    "venue": "Proceedings of the SIGGRAPH Asia 2026 Posters",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2609.12342",
+    "referenceNumber": 174
+  },
+  {
+    "key": "SurveyRef175",
+    "title": "Romo hands: A large scale richly organized text to hand motion dataset",
+    "authors": "Y. Ben-Shabat and J. Zhang and J. Liu and S. Moon and Y.-Y. Lee and H. Jiang and O. Jacob and M. Kapadia",
+    "year": "2026",
+    "venue": "The Fortieth Annual Conference on Neural Information Processing Systems, 2026. [Online]. Available: https://openreview.net/forum?id=eGVue7g2tp",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://romodataset.github.io/romo-hands/static/paper/RoMo_Hands.pdf",
+    "referenceNumber": 175
+  },
+  {
+    "key": "SurveyRef176",
+    "title": "ELMA: Benchmarking anaphoric compositions for long-term text-to-motion generation",
+    "authors": "Kato, S. and Yang, D. and Amaya, K. and Wada, Y. and Fukuda, K. and Shibuya, T. and Mitsufuji, Y. and Isogawa, M.",
+    "year": "2026",
+    "venue": "The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track, 2026. [Online]. Available: https://openreview.net/forum?id=UWLadjotaK",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2610.13549",
+    "referenceNumber": 176
+  },
+  {
+    "key": "SurveyRef177",
+    "title": "Rolemotion: A large-scale dataset towards robust scene-specific role-playing motion synthesis with fine-grained descriptions",
+    "authors": "Peng, J. and Huang, Y. and Shen, S. and Wei, Z. and Yang, J. and Wang, B. and He, Y. and Luo, C. and Zhang, M. and Yin, X. and Sui, W.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2512.01582",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2512.01582",
+    "referenceNumber": 177
+  },
+  {
+    "key": "SurveyRef178",
+    "title": "Omnimogen: Unifying human motion generation via learning from interleaved text-motion instructions",
+    "authors": "Bu, W. and Pan, K. and Lin, Y. and Li, J. and Shen, K. and Zhang, W. and Li, J. and Xiao, J. and Tang, S.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2512.19159",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2512.19159",
+    "referenceNumber": 178
+  },
+  {
+    "key": "SurveyRef179",
+    "title": "Posefix: correcting 3d human poses with natural language",
+    "authors": "G. Delmas and P. Weinzaepfel and F. Moreno-Noguer and G. Rogez",
+    "year": "2023",
+    "venue": "2023 IEEE/CVF International Conference on Computer Vision (ICCV)",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://openaccess.thecvf.com/content/ICCV2023/papers/Delmas_PoseFix_Correcting_3D_Human_Poses_with_Natural_Language_ICCV_2023_paper.pdf",
+    "referenceNumber": 179
+  },
+  {
+    "key": "SurveyRef180",
+    "title": "Dancecrafter: Fine-grained text-driven controllable dance generation via choreographic syntax",
+    "authors": "Yuan, H. and Hu, X. and Wan, Y. and Gao, M. and Yu, W. and Huang, C. and Xu, F. and Li, Q. and Wang, C. D. and Yu, Z. and Chen, K.",
+    "year": "2026",
+    "venue": "arXiv preprint arXiv:2604.18648",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2604.18648",
+    "referenceNumber": 180
+  },
+  {
+    "key": "SurveyRef184",
+    "title": "Interpose: Learning to generate human-object interactions from large-scale web videos",
+    "authors": "Zhang, Y. and Butt, A. A. and Varol, G. and Laptev, I.",
+    "year": "2026",
+    "venue": "2026 International Conference on 3D Vision (3DV)",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2509.00767",
+    "referenceNumber": 184
+  },
+  {
+    "key": "SurveyRef185",
+    "title": "Show3d: Capturing scenes of 3d hands and objects in the wild",
+    "authors": "Rim, P. and Harris, K. and Copple, B. and Han, S. and Xie, X. and Shugurov, I. and An, S. and Wen, H. and Wong, A. and Hodan, T. and He, K.",
+    "year": "2026",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Rim_SHOW3D_Capturing_Scenes_of_3D_Hands_and_Objects_in_the_CVPR_2026_paper.pdf",
+    "referenceNumber": 185
+  },
+  {
+    "key": "SurveyRef190",
+    "title": "Pa-hoi: A physics-aware human and object interaction dataset",
+    "authors": "Wang, R. and Zuo, L. and Lin, Z. and Wang, Q. and Cheng, Z. and Xie, R. and Ling, J. and Song, L.",
+    "year": "2025",
+    "venue": "Proceedings of the 33rd ACM International Conference on Multimedia",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2508.06205",
+    "referenceNumber": 190
+  },
+  {
+    "key": "SurveyRef191",
+    "title": "Hiphi: A large-scale benchmark for high-precision human motion and object-interaction",
+    "authors": "Ji, J. and Ma, J. and Zhang, R. and Yu, R. and Wang, W. and Chi, W. and Peng, Q. and Yan, W. and Gu, Y. and Tian, Y. and Wu, T. and Li, L. and Yuan, C. and Dai, R. and Han, L.",
+    "year": "2026",
+    "venue": "arXiv preprint arXiv:2608.16222",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://noitom-robotics.github.io/hiphi/",
+    "referenceNumber": 191
+  },
+  {
+    "key": "SurveyRef192",
+    "title": "Cosmi: Compositional synthesis of multi-object interactions",
+    "authors": "D. Eskandar and I. A. Petrov and G. Pons-Moll",
+    "year": "2026",
+    "venue": "arXiv preprint arXiv:2610.03252",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2610.03252",
+    "referenceNumber": 192
+  },
+  {
+    "key": "SurveyRef193",
+    "title": "Situhoi: Scalable capture of scene-situated full-body human-object interaction",
+    "authors": "Wang, Q. and Fang, Q. and Shi, B. and Du, Y. and Zhou, P. and Dong, S. and Yang, Y.",
+    "year": "2026",
+    "venue": "arXiv preprint arXiv:2610.23980",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2610.23980",
+    "referenceNumber": 193
+  },
+  {
+    "key": "SurveyRef194",
+    "title": "Embody 3d: A large-scale multimodal motion and behavior dataset",
+    "authors": "McLean, C. and Meendering, M. and Swartz, T. and Gabbay, O. and Olsen, A. and Jacobs, R. and Rosen, N. and de Bree, P. and Garcia, T. and Merrill, G. and Sandakly, J. and Buffalini, J. and Jain, N. and Krenn, S. and Kumar, M. and Markovic, D. and Ng, E. and Prada, F. and Saba, A. and Zhang, S. and Agrawal, V. and Godisart, T. and Richard, A. and Zollhoefer, M.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2510.16258",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2510.16258",
+    "referenceNumber": 194
+  },
+  {
+    "key": "SurveyRef196",
+    "title": "Compas3d: A dataset and benchmark for interactive motion",
+    "authors": "B. Burkanova and Y. Etesam and P. J. Yazdian and T. Evans and C. Zhang and Z. Stanley and P. Tutt¨os´ı and A. Lim",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2507.19684",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://huggingface.co/papers/2507.19684",
+    "referenceNumber": 196
+  },
+  {
+    "key": "SurveyRef197",
+    "title": "Inter-x++: A comprehensive benchmark for multimodal human-human interaction analysis",
+    "authors": "Xu, L. and Yang, C. and Lin, Z. and Lv, X. and Yan, Y. and Jin, X. and Chen, Z. and Yang, X. and Zeng, W.",
+    "year": "2026",
+    "venue": "arXiv preprint arXiv:2608.20312",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2608.20312",
+    "referenceNumber": 197
+  },
+  {
+    "key": "SurveyRef200",
+    "title": "Intend to move: A multimodal dataset for intention-aware human motion understanding",
+    "authors": "Umagami, R. and Yue, L. and Chu, X. and Fukushima, R. and Narita, T. and Mukuta, Y. and Takahata, T. and Yang, J. and Harada, T.",
+    "year": "2025",
+    "venue": "NeurIPS 2025",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://papers.nips.cc/paper_files/paper/2025/hash/0743b22dad0ac0ffe0d194153568f641-Abstract-Datasets_and_Benchmarks_Track.html",
+    "referenceNumber": 200
+  },
+  {
+    "key": "SurveyRef201",
+    "title": "Contact-aware human motion generation from textual descriptions",
+    "authors": "S. Ma and Q. Cao and J. Zhang and D. Tao",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2403.15709",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2403.15709",
+    "referenceNumber": 201
+  },
+  {
+    "key": "SurveyRef202",
+    "title": "Learning transferable visual models from natural language supervision",
+    "authors": "A. Radford",
+    "year": "2021",
+    "venue": "arXiv preprint arXiv:2103.00020",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://proceedings.mlr.press/v139/radford21a",
+    "referenceNumber": 202
+  },
+  {
+    "key": "SurveyRef204",
+    "title": "Bleu: a method for automatic evaluation of machine translation",
+    "authors": "K. Papineni and S. Roukos and T. Ward and W.-J. Zhu",
+    "year": "2002",
+    "venue": "Proceedings of the 40th annual meeting of the Association for Computational Linguistics",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://aclanthology.org/P02-1040/",
+    "referenceNumber": 204
+  },
+  {
+    "key": "SurveyRef205",
+    "title": "Rouge: A package for automatic evaluation of summaries",
+    "authors": "C.-Y. Lin",
+    "year": "2004",
+    "venue": "Text summarization branches out",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://aclanthology.org/anthology-files/anthology-files/pdf/W/W04/W04-1013.pdf",
+    "referenceNumber": 205
+  },
+  {
+    "key": "SurveyRef206",
+    "title": "Bertscore: Evaluating text generation with bert",
+    "authors": "Zhang, T. and Kishore, V. and Wu, F. and Weinberger, K. Q. and Artzi, Y.",
     "year": "2020",
-    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "venue": "International Conference on Learning Representations, 2020. [Online]. Available: https://openreview.net/forum?id=SkeHuCVFDr",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/1904.09675",
+    "referenceNumber": 206
+  },
+  {
+    "key": "SurveyRef207",
+    "title": "Human3. 6m: Large scale datasets and predictive methods for 3d human sensing in natural environments",
+    "authors": "C. Ionescu and D. Papava and V. Olaru and C. Sminchisescu",
+    "year": "2014",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 36(7)",
+    "type": "article",
+    "chapters": [],
+    "paper": "https://dblp.uni-trier.de/rec/journals/pami/IonescuPOS14.html",
+    "referenceNumber": 207
+  },
+  {
+    "key": "SurveyRef208",
+    "title": "GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium",
+    "authors": "M. Heusel and H. Ramsauer and T. Unterthiner and B. Nessler and S. Hochreiter",
+    "year": "2017",
+    "venue": "NeurIPS 2017",
     "type": "inproceedings",
-    "chapters": [
-      "chapter8"
-    ],
-    "comment": "Introduces CHI3D and related contact datasets with models for detecting interaction signatures and enforcing contact-consistent reconstruction."
+    "chapters": [],
+    "paper": "https://proceedings.neurips.cc/paper/2017/hash/8a1d694707eb0fefe65871369074926d-Abstract.html",
+    "referenceNumber": 208
+  },
+  {
+    "key": "SurveyRef209",
+    "title": "Learning human-to-humanoid real-time whole-body teleoperation",
+    "authors": "He, T. and Luo, Z. and Xiao, W. and Zhang, C. and Kitani, K. and Liu, C. and Shi, G.",
+    "year": "2024",
+    "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems, 8944–8951",
+    "type": "misc",
+    "chapters": [],
+    "paper": "https://arxiv.org/abs/2403.04436",
+    "referenceNumber": 209
   }
 ]
