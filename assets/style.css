@@ -217,7 +217,7 @@ p { margin: 10px 0; }
 .year-group > h3 small { margin-left: 6px; color: #78857f; font-size: 10px; font-weight: 500; }
 .paper-row {
   display: grid;
-  grid-template-columns: 96px minmax(0, 1fr) auto;
+  grid-template-columns: 110px minmax(0, 1fr) 168px;
   align-items: start;
   gap: 12px;
   margin: 0;
@@ -256,7 +256,7 @@ p { margin: 10px 0; }
 .paper-tags .tag-contact { color: #986638; }
 .paper-tags .tag-music { color: #776b9a; }
 .paper-tags .tag-method { color: #895e48; }
-.paper-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: flex-start; gap: 5px; }
+.paper-actions { display: flex; width: 168px; flex-wrap: wrap; justify-content: flex-end; align-items: flex-start; gap: 5px; }
 .bib-button, .paper-link { display: inline-flex; min-height: 27px; align-items: center; justify-content: center; gap: 4px; padding: 4px 3px; border: 0; border-radius: 0; background: transparent; color: var(--pine); font: inherit; font-size: 10px; font-weight: 700; text-decoration: none; white-space: nowrap; cursor: pointer; }
 .bib-button:hover, .paper-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 .paper-link.code-link, .paper-link.pdf-link, .paper-link.abstract-link { background: transparent; color: var(--pine); }
@@ -314,8 +314,8 @@ html[data-theme="dark"] #year-nav h3 span { color: #aab7b0; }
   .taxonomy article:last-child { grid-column: 1 / -1; }
   .papers-section { width: calc(100vw - 24px) !important; margin-right: 0 !important; margin-left: calc((min(1920px, 100vw - 80px) - (100vw - 24px)) / 2) !important; }
   .paper-browser { grid-template-columns: 170px minmax(0, 1fr); gap: 14px; }
-  .paper-row { grid-template-columns: 84px minmax(0, 1fr); }
-  .paper-actions { grid-column: 2; justify-content: flex-start; }
+  .paper-row { grid-template-columns: 92px minmax(0, 1fr); }
+  .paper-actions { grid-column: 2; width: 100%; justify-content: flex-start; }
 }
 @media (max-width: 650px) {
   nav { min-height: 56px; padding: 0 15px; }
@@ -345,7 +345,7 @@ html[data-theme="dark"] #year-nav h3 span { color: #aab7b0; }
   #year-nav .year-nav-group { min-width: 105px; flex: 1; margin: 0; }
   #year-nav .year-nav-paper { display: none; }
   #year-nav h3 { border-radius: 3px; }
-  .paper-row { grid-template-columns: 80px minmax(0, 1fr); gap: 8px; padding: 12px 7px 12px 9px; }
+  .paper-row { grid-template-columns: 86px minmax(0, 1fr); gap: 8px; padding: 12px 7px 12px 9px; }
   .index-number { font-size: 14px; }
   .paper-kind { font-size: 7px; }
   .paper-main h4 { font-size: 13px; }
