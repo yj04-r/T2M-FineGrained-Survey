@@ -10,8 +10,8 @@ const chapterNames = {
   chapter5: 'Human–object interaction',
   chapter6: 'Human–human interaction',
   chapter7: 'Human–scene interaction',
-  chapter8: 'Datasets & evaluation',
-  chapter9: 'Future directions'
+  chapter8: 'Human-mix interaction',
+  chapter9: 'Datasets & evaluation'
 };
 
 let papers = [];
@@ -97,7 +97,7 @@ function paperTags(paper) {
 
 function tagTone(paper, tag) {
   const chapter = (paper.chapters || []).find(key => chapterNames[key] === tag);
-  if (chapter) return `tag-${({ chapter4: 'solo', chapter5: 'object', chapter6: 'people', chapter7: 'scene', chapter8: 'data', chapter9: 'future' })[chapter]}`;
+  if (chapter) return `tag-${({ chapter4: 'solo', chapter5: 'object', chapter6: 'people', chapter7: 'scene', chapter8: 'mix', chapter9: 'data' })[chapter]}`;
   if (/dataset/i.test(tag)) return 'tag-data';
   if (/contact|physics/i.test(tag)) return 'tag-contact';
   if (/music|dance/i.test(tag)) return 'tag-music';

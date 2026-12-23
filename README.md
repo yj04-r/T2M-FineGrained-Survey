@@ -1,22 +1,17 @@
 # Text-Driven Fine-Grained Human Motion Generation: A Survey
 
-A working repository for the survey manuscript and its GitHub Pages project site.
+<div align="center">
 
-## Contents
+[**Open the project page →**](https://yj04-r.github.io/T2M-FineGrained-Survey/) · [Browse the source](https://github.com/yj04-r/T2M-FineGrained-Survey)
 
-- `chapter4/`–`chapter9/`: editable chapter LaTeX, BibTeX references, and standalone entry points.
-- `survey_draft.txt`: extracted text of the provided manuscript PDF, retained as a reading copy.
-- `index.html`, `assets/`: static project page.
-- `.github/workflows/pages.yml`: deploys the static page to GitHub Pages on pushes to `main`.
+A survey of fine-grained text-driven 3D human motion generation across single-person, human–object, human–human, human–scene, and human–mix settings.
 
-## Build a chapter
+</div>
 
-Compile a chapter entry point such as `chapter4/main_chapter4.tex` with a LaTeX distribution that includes IEEEtran and the packages used in the source. Run LaTeX and BibTeX as needed. The chapter entry points currently contain draft author/title metadata.
+## Repository
 
-## Publish
+- `index.html` and `assets/` contain the GitHub Pages project site.
+- `papers.json` supplies the searchable paper catalogue.
+- `chapter4/`–`chapter9/` contain editable LaTeX chapters and BibTeX references.
 
-Create a GitHub repository, set its default branch to `main`, then push this directory. In repository Settings → Pages, select **GitHub Actions** as the build and deployment source. Replace `USERNAME/REPOSITORY` links in `index.html` with the actual GitHub path. Fill in author, paper, and citation information when finalized.
-
-## Citation
-
-Citation metadata is not included yet because the manuscript details are still draft.
+The project page is deployed from the `main` branch with GitHub Actions.
