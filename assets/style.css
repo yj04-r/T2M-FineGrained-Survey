@@ -217,18 +217,26 @@ p { margin: 10px 0; }
 .year-group > h3 small { margin-left: 6px; color: #78857f; font-size: 10px; font-weight: 500; }
 .paper-row {
   display: grid;
-  grid-template-columns: 58px minmax(0, 1fr) auto;
+  grid-template-columns: 46px minmax(0, 1fr) auto;
   align-items: start;
   gap: 12px;
   margin: 0;
-  padding: 18px 10px;
+  padding: 18px 10px 18px 13px;
   border: 0;
+  border-left: 3px solid #87958f;
   border-bottom: 1px solid #d6dfdc;
   border-radius: 0;
   background: transparent;
   scroll-margin-top: 120px;
 }
-.paper-year { padding-top: 1px; color: var(--pine-dark); font-size: 14px; font-weight: 760; }
+.paper-row.chapter-chapter4 { border-left-color: #776b9a; }
+.paper-row.chapter-chapter5 { border-left-color: #4f7f91; }
+.paper-row.chapter-chapter6 { border-left-color: #b06570; }
+.paper-row.chapter-chapter7 { border-left-color: #418276; }
+.paper-row.chapter-chapter8 { border-left-color: #bd674b; }
+.paper-row.chapter-chapter9 { border-left-color: #6c8190; }
+.paper-index { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; padding-top: 2px; }
+.index-number { color: #75827c; font-family: Georgia, serif; font-size: 17px; font-variant-numeric: tabular-nums; line-height: 1; }
 .paper-kind { display: block; width: max-content; margin-top: 5px; padding: 2px 5px; border-radius: 3px; background: #e7efeb; color: #3e6e60; font-size: 8px; font-weight: 760; letter-spacing: .03em; }
 .paper-kind.conference { background: #f6ead9; color: #9a592d; }
 .paper-kind.journal { background: var(--lavender); color: #68528b; }
@@ -236,22 +244,22 @@ p { margin: 10px 0; }
 .paper-main { min-width: 0; }
 .paper-main h4 { margin: 0 0 4px; color: #202c29; font-size: 15px; font-weight: 730; line-height: 1.4; }
 .paper-meta { margin: 0; color: #687570; font-size: 11px; line-height: 1.55; }
-.paper-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
-.paper-tags .paper-tag { padding: 3px 8px; border-radius: 12px; background: #e7f1ee; color: #35675c; font-size: 9px; line-height: 1.35; }
-.paper-tags .tag-solo { background: #eee9f6; color: #68538b; }
-.paper-tags .tag-object { background: #e5eff4; color: #466b7d; }
-.paper-tags .tag-people, .paper-tags .tag-mix { background: var(--rose); color: #92515c; }
-.paper-tags .tag-scene { background: #e1f0eb; color: #397368; }
-.paper-tags .tag-data { background: #e8edf5; color: #526985; }
-.paper-tags .tag-contact { background: #f5ebdb; color: #986638; }
-.paper-tags .tag-music { background: #eee9f6; color: #68538b; }
-.paper-tags .tag-method { background: #f1e8e2; color: #895e48; }
+.paper-tags { display: flex; flex-wrap: wrap; gap: 5px 12px; margin-top: 9px; }
+.paper-tags .paper-tag { color: #66736d; font-size: 10px; line-height: 1.4; }
+.paper-tags .paper-tag:not(:first-child)::before { margin-right: 10px; color: #a2ada7; content: "·"; }
+.paper-tags .paper-topic { padding-left: 8px; border-left: 1px solid currentColor; color: var(--pine); font-weight: 700; }
+.paper-tags .tag-solo { color: #776b9a; }
+.paper-tags .tag-object { color: #4f7f91; }
+.paper-tags .tag-people, .paper-tags .tag-mix { color: #a55a65; }
+.paper-tags .tag-scene { color: #418276; }
+.paper-tags .tag-data { color: #61798a; }
+.paper-tags .tag-contact { color: #986638; }
+.paper-tags .tag-music { color: #776b9a; }
+.paper-tags .tag-method { color: #895e48; }
 .paper-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: flex-start; gap: 5px; }
-.bib-button, .paper-link { display: inline-flex; min-height: 27px; align-items: center; justify-content: center; gap: 4px; padding: 4px 9px; border: 1px solid #dce3e1; border-radius: 15px; background: #f4f6f5; color: #46534e; font: inherit; font-size: 10px; font-weight: 650; text-decoration: none; white-space: nowrap; cursor: pointer; }
-.bib-button:hover, .paper-link:hover { border-color: #9db7ae; background: #e9f1ed; }
-.paper-link.code-link { border-color: var(--pine-dark); background: var(--pine-dark); color: white; }
-.paper-link.pdf-link { border-color: #b8564b; background: #b8564b; color: white; }
-.paper-link.abstract-link { border-color: #d8e6f0; background: #e6f0f7; color: #3f6682; }
+.bib-button, .paper-link { display: inline-flex; min-height: 27px; align-items: center; justify-content: center; gap: 4px; padding: 4px 3px; border: 0; border-radius: 0; background: transparent; color: var(--pine); font: inherit; font-size: 10px; font-weight: 700; text-decoration: none; white-space: nowrap; cursor: pointer; }
+.bib-button:hover, .paper-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.paper-link.code-link, .paper-link.pdf-link, .paper-link.abstract-link { background: transparent; color: var(--pine); }
 .paper-comment { margin-top: 8px; }
 .comment-head { display: flex; align-items: center; justify-content: space-between; color: #77837e; font-size: 9px; font-weight: 760; letter-spacing: .06em; }
 .expand-comment { padding: 0; border: 0; background: transparent; color: var(--pine); font: inherit; font-size: 10px; font-weight: 700; cursor: pointer; }
@@ -283,10 +291,15 @@ html[data-theme="dark"] .paper-kind { background: #294138; color: #b4d8c9; }
 html[data-theme="dark"] .paper-kind.conference { background: #49382a; color: #f0c18b; }
 html[data-theme="dark"] .paper-kind.journal { background: #383148; color: #d0bde9; }
 html[data-theme="dark"] .paper-kind.paper { background: #293b43; color: #b2d3dc; }
-html[data-theme="dark"] .paper-tags span { filter: brightness(.77) saturate(.8); }
-html[data-theme="dark"] .bib-button, html[data-theme="dark"] .paper-link { background: #293630; border-color: #40534b; color: #e2e9e5; }
-html[data-theme="dark"] .paper-link.code-link { background: #d6e9e1; border-color: #d6e9e1; color: #17312a; }
-html[data-theme="dark"] .paper-link.pdf-link { background: #783f3b; border-color: #9c514c; color: #ffe3dd; }
+html[data-theme="dark"] .paper-tags .paper-tag { color: #b6c3bd; }
+html[data-theme="dark"] .paper-tags .paper-topic { color: #98cabe; }
+html[data-theme="dark"] .paper-row.chapter-chapter4 { border-left-color: #a196c8; }
+html[data-theme="dark"] .paper-row.chapter-chapter5 { border-left-color: #77aec0; }
+html[data-theme="dark"] .paper-row.chapter-chapter6 { border-left-color: #d18791; }
+html[data-theme="dark"] .paper-row.chapter-chapter7 { border-left-color: #70b4a5; }
+html[data-theme="dark"] .paper-row.chapter-chapter8 { border-left-color: #dc9478; }
+html[data-theme="dark"] .paper-row.chapter-chapter9 { border-left-color: #88a4b6; }
+html[data-theme="dark"] .bib-button, html[data-theme="dark"] .paper-link { background: transparent; border-color: transparent; color: #98cabe; }
 html[data-theme="dark"] .paper-comment .comment-text { background: #17221f; border-color: #34423e; color: #c3cec8; }
 html[data-theme="dark"] #resources { background: #1b2825; }
 html[data-theme="dark"] pre { background: #1b2825; color: #dfe7e2; }
@@ -301,7 +314,7 @@ html[data-theme="dark"] #year-nav h3 span { color: #aab7b0; }
   .taxonomy article:last-child { grid-column: 1 / -1; }
   .papers-section { width: calc(100vw - 24px) !important; margin-right: 0 !important; margin-left: calc((min(1920px, 100vw - 80px) - (100vw - 24px)) / 2) !important; }
   .paper-browser { grid-template-columns: 170px minmax(0, 1fr); gap: 14px; }
-  .paper-row { grid-template-columns: 48px minmax(0, 1fr); }
+  .paper-row { grid-template-columns: 40px minmax(0, 1fr); }
   .paper-actions { grid-column: 2; justify-content: flex-start; }
 }
 @media (max-width: 650px) {
@@ -332,8 +345,8 @@ html[data-theme="dark"] #year-nav h3 span { color: #aab7b0; }
   #year-nav .year-nav-group { min-width: 105px; flex: 1; margin: 0; }
   #year-nav .year-nav-paper { display: none; }
   #year-nav h3 { border-radius: 3px; }
-  .paper-row { grid-template-columns: 40px minmax(0, 1fr); gap: 8px; padding: 12px 9px; }
-  .paper-year { font-size: 11px; }
+  .paper-row { grid-template-columns: 36px minmax(0, 1fr); gap: 8px; padding: 12px 7px 12px 9px; }
+  .index-number { font-size: 14px; }
   .paper-kind { font-size: 7px; }
   .paper-main h4 { font-size: 13px; }
   .paper-meta { font-size: 10px; }

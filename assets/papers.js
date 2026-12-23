@@ -153,22 +153,23 @@ function render() {
   list.innerHTML = ordered.length ? ordered.map(([year, items]) =>
     `<section class="year-group" id="${yearId(year)}">
       <h3>${esc(year)} <small>${items.length}</small></h3>
-      ${items.map(paper => {
-        const tags = paperTags(paper).map(tag =>
-          `<span class="paper-tag ${tagTone(paper, tag)}">${esc(tag)}</span>`
+      ${items.map((paper, index) => {
+        const tags = paperTags(paper).map((tag, tagIndex) =>
+          `<span class="paper-tag ${tagTone(paper, tag)}${tagIndex === 0 ? ' paper-topic' : ''}">${esc(tag)}</span>`
         ).join('');
+        const chapterClass = (paper.chapters || [])[0] || 'other';
         const links = [
           paper.code ? `<a class="paper-link code-link" href="${esc(paper.code)}" target="_blank" rel="noreferrer">Code</a>` : '',
           paper.paper ? `<a class="paper-link ${paperLinkLabel(paper.paper).toLowerCase()}-link" href="${esc(paper.paper)}" target="_blank" rel="noreferrer">${paperLinkLabel(paper.paper)}</a>` : '',
           paper.project ? `<a class="paper-link project-link" href="${esc(paper.project)}" target="_blank" rel="noreferrer">Project</a>` : ''
         ].join('');
-        return `<article class="paper-row" id="${paperId(paper.key)}">
-          <div class="paper-year">${esc(paper.year || '—')}<span class="paper-kind ${paperType(paper).toLowerCase()}">${paperType(paper)}</span></div>
+        return `<article class="paper-row chapter-${esc(chapterClass)}" id="${paperId(paper.key)}">
+          <div class="paper-index"><span class="index-number">${String(index + 1).padStart(2, '0')}</span><span class="paper-kind ${paperType(paper).toLowerCase()}">${paperType(paper)}</span></div>
           <div class="paper-main">
             <h4>${esc(paper.title)}</h4>
             <p class="paper-meta">${esc(displayAuthors(paper.authors))}${displayVenue(paper) ? ` <span aria-hidden="true">·</span> ${esc(displayVenue(paper))}` : ''}</p>
             <div class="paper-tags">${tags}</div>
-            ${paper.comment ? `<div class="paper-comment"><div class="comment-head"><span>COMMENT</span><button class="expand-comment" type="button" aria-expanded="false">Expand</button></div><p class="comment-text">${esc(paper.comment)}</p></div>` : ''}
+            ${paper.comment ? `<div class="paper-comment"><div class="comment-head"><span>Survey note</span><button class="expand-comment" type="button" aria-expanded="false">Expand</button></div><p class="comment-text">${esc(paper.comment)}</p></div>` : ''}
           </div>
           <div class="paper-actions"><button class="bib-button" data-key="${esc(paper.key)}" type="button">${icon('copy')}Bib</button>${links}</div>
         </article>`;
