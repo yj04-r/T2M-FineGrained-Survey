@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[**Open the project page →**](https://yj04-r.github.io/T2M-FineGrained-Survey/) · [Browse the source](https://github.com/yj04-r/T2M-FineGrained-Survey)
+[![Homepage](https://img.shields.io/badge/Homepage-Visit-2ea44f?style=flat)](https://yj04-r.github.io/T2M-FineGrained-Survey/) · [Browse the source](https://github.com/yj04-r/T2M-FineGrained-Survey)
 
 A survey of fine-grained text-driven 3D human motion generation across single-person, human–object, human–human, human–scene, and human–mix settings.
 
