@@ -16,19 +16,21 @@
     "title": "A survey on human interaction motion generation",
     "authors": "K. Sui and A. Ghosh and I. Hwang and B. Zhou and J. Wang and C. Guo",
     "year": "2026",
-    "venue": "International Journal of Computer Vision, vol. 134, no. 3, p. 113, 2026",
+    "venue": "International Journal of Computer Vision, vol. 134, article 113, 2026",
     "referenceNumber": 2,
-    "type": "article"
+    "type": "article",
+    "paper": "https://doi.org/10.1007/s11263-025-02582-5"
   },
   {
     "key": "PDFRef003",
     "chapters": [],
-    "title": "3d human interaction generation: A survey",
+    "title": "3D Human Interaction Generation: A Survey",
     "authors": "S. Fan and W. Huang and X. Cai and B. Du",
     "year": "2026",
-    "venue": "ACM Computing Surveys, vol. 59, no. 1, pp. 1–38, 2026",
+    "venue": "ACM Computing Surveys, vol. 59, no. 1, 2026",
     "referenceNumber": 3,
-    "type": "article"
+    "type": "article",
+    "paper": "https://doi.org/10.1145/3842385"
   },
   {
     "key": "Tevet2023MDM",
@@ -80,17 +82,19 @@
     "year": "2026",
     "venue": "Science China Information Sciences, vol. 69, no. 5, p. 150105, 2026",
     "referenceNumber": 7,
-    "type": "article"
+    "type": "article",
+    "paper": "https://doi.org/10.1007/s11432-025-4809-7"
   },
   {
     "key": "PDFRef008",
     "chapters": [],
     "title": "Fine-grained text-driven dual-human motion generation via dynamic hierarchical interaction",
     "authors": "M. Li and Y. Wang and Z. Leng and J. Liu and F. Li and X. Liang",
-    "year": "",
-    "venue": "SCIENCE CHINA Information Sciences",
+    "year": "2026",
+    "venue": "SCIENCE CHINA Information Sciences, in press, 2026",
     "referenceNumber": 8,
-    "type": "article"
+    "type": "article",
+    "paper": "https://arxiv.org/abs/2510.08260"
   },
   {
     "key": "SurveyRef138",
@@ -900,12 +904,13 @@
   {
     "key": "PDFRef065",
     "chapters": [],
-    "title": "Most: Motion diffusion model for rare text via temporal clip banzhaf interaction",
+    "title": "MOST: Motion Diffusion Model for Rare Text via Temporal Clip Banzhaf Interaction",
     "authors": "Y. Wang and M. Li and Z. Leng and F. W. Li and X. Liang",
     "year": "2025",
     "venue": "IEEE Transactions on Visualization and Computer Graphics, vol. 31, no. 10, pp. 8994–9007, 2025",
     "referenceNumber": 65,
-    "type": "article"
+    "type": "article",
+    "paper": "https://arxiv.org/abs/2507.06590"
   },
   {
     "key": "HOI03",
@@ -1716,15 +1721,15 @@
   },
   {
     "key": "HSI08",
-    "title": "Intentmotion: Learning intent-aware human motion from language in 3d scenes",
+    "title": "IntentMotion: Learning Intent-Aware Human Motion from Language in 3D Scenes",
     "authors": "W. Song and S. Zheng and X. Zhang and X. Jin and A. Hao and F. Hou and X. Hou and S. Li",
-    "year": "2073",
-    "venue": "in Proceedings of the AAAI Conference on Artificial Intelligence, vol. 40, no. 3, 2026, pp. 2065–2073",
+    "year": "2026",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence, vol. 40, no. 3, pp. 2065–2073, 2026",
     "type": "inproceedings",
     "chapters": [
       "chapter7"
     ],
-    "paper": "https://zhengshi1109.github.io/IntentMotion-Web/",
+    "paper": "https://doi.org/10.1609/aaai.v40i3.37188",
     "code": "https://github.com/zhengshi119/IntentMotion",
     "comment": "IntentMotion models the goal behind language instructions and grounds intended actions in a 3D scene to generate context-aware human movement.",
     "referenceNumber": 120
@@ -1931,12 +1936,13 @@
   {
     "key": "PDFRef135",
     "chapters": [],
-    "title": "Mmg-vl: A vision-language driven approach for multi-person motion generation",
+    "title": "MMG-VL: A Vision-Language Driven Approach for Multi-Person Motion Generation",
     "authors": "S. Yang and W. Huang and Y. Liu and Z. Ke-Di and X. He and S. Yang and H. Tan",
     "year": "2026",
-    "venue": "in Proceedings of the AAAI Conference on Artificial Intelligence, vol. 40, no. 14, 2026, pp. 11 712–11 720",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence, vol. 40, no. 14, pp. 11712–11720, 2026",
     "referenceNumber": 135,
-    "type": "inproceedings"
+    "type": "inproceedings",
+    "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/38156"
   },
   {
     "key": "HSI12",
@@ -1968,12 +1974,13 @@
   {
     "key": "PDFRef138",
     "chapters": [],
-    "title": "Collage: Collaborative humanagent interaction generation using hierarchical latent diffusion and language models",
+    "title": "COLLAGE: Collaborative Human-Agent Interaction Generation Using Hierarchical Latent Diffusion and Language Models",
     "authors": "D. Daiya and D. Conover and A. Bera",
     "year": "2025",
     "venue": "in 2025 IEEE International Conference on Robotics and Automation (ICRA). IEEE, 2025, pp. 8203–8210",
     "referenceNumber": 138,
-    "type": "inproceedings"
+    "type": "inproceedings",
+    "paper": "https://arxiv.org/abs/2409.20502"
   },
   {
     "key": "PDFRef139",
@@ -1983,7 +1990,8 @@
     "year": "2025",
     "venue": "in 2025 IEEE/CVF International Conference on Computer Vision (ICCV). IEEE, 2025, pp. 11 176–11 186",
     "referenceNumber": 139,
-    "type": "inproceedings"
+    "type": "inproceedings",
+    "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Wu_Human-Object_Interaction_from_Human-Level_Instructions_ICCV_2025_paper.pdf"
   },
   {
     "key": "HSI13",
@@ -2458,7 +2466,8 @@
     "year": "2025",
     "venue": "in 2025 IEEE/CVF International Conference on Computer Vision (ICCV). IEEE, 2025, pp. 12 535–12 548",
     "referenceNumber": 175,
-    "type": "inproceedings"
+    "type": "inproceedings",
+    "paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Xu_Perceiving_and_Acting_in_First-Person_A_Dataset_and_Benchmark_for_Egocentric_Human-Object-Human_Interactions_ICCV_2025_paper.pdf"
   },
   {
     "key": "SurveyRef191",
