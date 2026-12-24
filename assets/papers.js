@@ -145,9 +145,7 @@ function render() {
   const yearId = year => `year-${String(year).replace(/\s/g, '-')}`;
 
   yearNav.innerHTML = ordered.map(([year, items]) =>
-    `<div class="year-nav-group"><h3><a href="#${yearId(year)}">${esc(year)} <span>${items.length}</span></a></h3>${items.map(paper =>
-      `<a class="year-nav-paper" href="#${paperId(paper.key)}">${esc(paper.title)}</a>`
-    ).join('')}</div>`
+    `<a class="year-nav-year" href="#${yearId(year)}"><span>${esc(year)}</span><small>${items.length}</small></a>`
   ).join('');
 
   list.innerHTML = ordered.length ? ordered.map(([year, items]) =>
