@@ -150,9 +150,6 @@ Browse the papers by year. Paper titles open the paper page; Code and Project li
 | **[Situhoi: Scalable capture of scene-situated full-body human-object interaction](https://arxiv.org/abs/2610.23980)** | arXiv preprint arXiv:2610.23980, 2026 | — | — |
 
 </details>
-
-58
-
 <details>
 <summary><strong>2025</strong></summary>
 
@@ -208,9 +205,6 @@ Browse the papers by year. Paper titles open the paper page; Code and Project li
 | **[Mdd: a dataset for text-and-music conditioned duet dance generation](https://openaccess.thecvf.com/content/ICCV2025/html/Gupta_MDD_A_Dataset_for_Text-and-Music_Conditioned_Duet_Dance_Generation_ICCV_2025_paper.html)** | in 2025 IEEE/CVF International Conference on Computer Vision (ICCV). IEEE, 2025, pp. 13 932–13 941 | — | [Project](https://gprerit96.github.io/mdd-page/) |
 
 </details>
-
-48
-
 <details>
 <summary><strong>2024</strong></summary>
 
@@ -254,9 +248,6 @@ Browse the papers by year. Paper titles open the paper page; Code and Project li
 | **[Contact-aware human motion generation from textual descriptions](https://arxiv.org/abs/2403.15709)** | arXiv preprint arXiv:2403.15709, 2024 | — | — |
 
 </details>
-
-36
-
 <details>
 <summary><strong>2023</strong></summary>
 
@@ -281,9 +272,6 @@ Browse the papers by year. Paper titles open the paper page; Code and Project li
 | **[Tmr: Text-to-motion retrieval using contrastive 3d human motion synthesis](https://openaccess.thecvf.com/content/ICCV2023/html/Petrovich_TMR_Text-to-Motion_Retrieval_Using_Contrastive_3D_Human_Motion_Synthesis_ICCV_2023_paper.html)** | in 2023 IEEE/CVF International Conference on Computer Vision (ICCV). IEEE, 2023, pp. 9454–9463 | [GitHub](https://github.com/Mathux/TMR) | [Project](https://mathis.petrovich.fr/tmr) |
 
 </details>
-
-17
-
 <details>
 <summary><strong>2022</strong></summary>
 
@@ -301,9 +289,6 @@ Browse the papers by year. Paper titles open the paper page; Code and Project li
 | **[Behave: Dataset and method for tracking human object interactions](https://openaccess.thecvf.com/content/CVPR2022/html/Bhatnagar_BEHAVE_Dataset_and_Method_for_Tracking_Human_Object_Interactions_CVPR_2022_paper.html)** | in 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). IEEE, 2022, pp. 15 914–15 925 | — | [Project](https://virtualhumans.mpi-inf.mpg.de/behave/) |
 
 </details>
-
-10
-
 <details>
 <summary><strong>2021</strong></summary>
 
@@ -312,9 +297,6 @@ Browse the papers by year. Paper titles open the paper page; Code and Project li
 | **[Babel: Bodies, action and behavior with english labels](https://openaccess.thecvf.com/content/CVPR2021/html/Punnakkal_BABEL_Bodies_Action_and_Behavior_With_English_Labels_CVPR_2021_paper.html)** | in 2021 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). IEEE, 2021, pp. 722–731 | — | — |
 
 </details>
-
-1
-
 <details>
 <summary><strong>2020</strong></summary>
 
@@ -324,9 +306,6 @@ Browse the papers by year. Paper titles open the paper page; Code and Project li
 | **[Grab: A dataset of whole-body human grasping of objects](https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123490562.pdf)** | in European conference on computer vision. Springer, 2020, pp. 581–600 | — | [Project](https://grab.is.tuebingen.mpg.de/) |
 
 </details>
-
-2
-
 <details>
 <summary><strong>2017</strong></summary>
 
@@ -336,9 +315,6 @@ Browse the papers by year. Paper titles open the paper page; Code and Project li
 | **[Attention is all you need](https://research.google/pubs/attention-is-all-you-need/)** | arXiv preprint arXiv:1706.03762, 2017 | — | — |
 
 </details>
-
-2
-
 <details>
 <summary><strong>2016</strong></summary>
 
@@ -347,9 +323,6 @@ Browse the papers by year. Paper titles open the paper page; Code and Project li
 | **[The kit motion-language dataset](https://arxiv.org/abs/1607.03827)** | Big data, vol. 4, no. 4, pp. 236–252, 2016 | — | [Project](https://motion-annotation.humanoids.kit.edu/dataset/) |
 
 </details>
-
-1
-
 <details>
 <summary><strong>2015</strong></summary>
 
@@ -358,9 +331,6 @@ Browse the papers by year. Paper titles open the paper page; Code and Project li
 | **[Variational inference with normalizing flows](https://proceedings.mlr.press/v37/rezende15)** | in International conference on machine learning. PMLR, 2015, pp. 1530–1538 | — | — |
 
 </details>
-
-1
-
 <details>
 <summary><strong>2014</strong></summary>
 
@@ -369,9 +339,6 @@ Browse the papers by year. Paper titles open the paper page; Code and Project li
 | **[Generative adversarial nets](https://papers.neurips.cc/paper/5423-generative-adversarial-nets.pdf)** | Advances in neural information processing systems, vol. 27, 2014 | — | — |
 
 </details>
-
-1
-
 <details>
 <summary><strong>2013</strong></summary>
 
@@ -381,9 +348,6 @@ Browse the papers by year. Paper titles open the paper page; Code and Project li
 | **[Human3. 6m: Large scale datasets and predictive methods for 3d human sensing in natural environments](https://dblp.uni-trier.de/rec/journals/pami/IonescuPOS14.html)** | IEEE transactions on pattern analysis and machine intelligence, vol. 36, no. 7, pp. 1325–1339, 2013 | — | — |
 
 </details>
-
-2
-
 <details>
 <summary><strong>1951</strong></summary>
 
@@ -392,9 +356,6 @@ Browse the papers by year. Paper titles open the paper page; Code and Project li
 | **[in2in: Leveraging individual information to generate human interactions](https://openaccess.thecvf.com/content/CVPR2024W/HuMoGen/html/Ruiz-Ponce_in2IN_Leveraging_Individual_Information_to_Generate_Human_INteractions_CVPRW_2024_paper.html)** | in 2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW). IEEE, 2024, pp. 1941– 1951 | — | [Project](https://pabloruizponce.github.io/in2IN/) |
 
 </details>
-
-1
-
 <details>
 <summary><strong>1921</strong></summary>
 
@@ -403,9 +364,6 @@ Browse the papers by year. Paper titles open the paper page; Code and Project li
 | **[Multi-track timeline control for text-driven 3d human motion generation](https://arxiv.org/abs/2401.08559)** | in Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2024, pp. 1911–1921 | — | [Project](https://xbpeng.github.io/projects/STMC/index.html) |
 
 </details>
-
-1
-
 <details>
 <summary><strong>1910</strong></summary>
 
@@ -414,9 +372,6 @@ Browse the papers by year. Paper titles open the paper page; Code and Project li
 | **[Momask: Generative masked modeling of 3d human motions](https://openaccess.thecvf.com/content/CVPR2024/html/Guo_MoMask_Generative_Masked_Modeling_of_3D_Human_Motions_CVPR_2024_paper.html)** | in 2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). IEEE, 2024, pp. 1900–1910 | [GitHub](https://github.com/EricGuo5513/momask-codes) | [Project](https://ericguo5513.github.io/momask/) |
 
 </details>
-
-1
-
 ↥ [Back to top](#top)
 
 ## References
