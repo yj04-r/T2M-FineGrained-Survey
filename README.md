@@ -8,16 +8,20 @@
 
 <p align="center"><em>Overview image</em></p>
 
+<table>
+  <tr>
+    <td align="center"><strong>04</strong><br>generation settings</td>
+    <td align="center"><strong>182</strong><br>catalogued papers</td>
+    <td align="center"><strong>209</strong><br>paper references</td>
+  </tr>
+</table>
+
 ## Table of Contents
 
-- [Abstract](#abstract)
-- [Taxonomy](#taxonomy)
-- [Survey structure](#survey-structure)
-- [Datasets and evaluation](#datasets-and-evaluation)
-- [Publication timeline](#publication-timeline)
-- [Surveyed papers](#surveyed-papers)
-- [References](#references)
-- [Citation](#citation)
+| Survey | Literature |
+|---|---|
+| [Abstract](#abstract) · [Taxonomy](#taxonomy) · [Survey structure](#survey-structure) | [Surveyed papers](#surveyed-papers) · [References](#references) · [Citation](#citation) |
+| [Datasets and evaluation](#datasets-and-evaluation) · [Publication timeline](#publication-timeline) | [References 1–40](#references-1-40) · [References 41–80](#references-41-80) · [References 81–120](#references-81-120) · [References 121–160](#references-121-160) · [References 161–209](#references-161-209) |
 
 ## Abstract
 
@@ -363,10 +367,12 @@ The paper catalogue contains **182 entries**, grouped by publication year. Paper
 
 ## References
 
-The bibliography below is transcribed from the current survey PDF (**209 entries**). Each citation links to its paper page; when no direct source URL is available in the catalogue or reference text, the title opens a Google Scholar search.
+The manuscript bibliography contains **209 numbered entries**. Each citation is linked to its paper page; when a direct source URL is not available, the title links to a Google Scholar search.
+
+### References 1-40
 
 <details>
-<summary>Show all references</summary>
+<summary>Show references 1–40 (40 entries)</summary>
 
 1. [W. Zhu, X. Ma, D. Ro, H. Ci, J. Zhang, J. Shi, F. Gao, Q. Tian, and Y. Wang, “Human motion generation: A survey,” IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 46, no. 4, pp. 2430– 2449, 2023.](https://researchportal.hkust.edu.hk/en/publications/human-motion-generation-a-survey/)
 2. [G. Tevet, S. Raab, B. Gordon, Y. Shafir, D. Cohen-Or, and A. H. Bermano, “Human motion diffusion model,” arXiv preprint arXiv:2209.14916, 2022.](https://arxiv.org/abs/2209.14916)
@@ -408,6 +414,14 @@ The bibliography below is transcribed from the current survey PDF (**209 entries
 38. [Y. Bian, A. Zeng, X. Ju, X. Liu, Z. Zhang, W. Liu, and Q. Xu, “Motioncraft: Crafting whole-body motion with plug-and-play multi- modal controls,” in Proceedings of the AAAI Conference on Artificial Intelligence, vol. 39, no. 2, 2025, pp. 1880–1888.](https://scholar.google.com/scholar?q=Motioncraft%3A+Crafting+whole-body+motion+with+plug-and-play+multi-+modal+controls%2C)
 39. [C. Li, X. Xie, Y. Cao, A. Geiger, and G. Pons-Moll, “Frankenmotion: Part-level human motion generation and composition,” in Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recog- nition (CVPR), June 2026, pp. 16 420–16 431.](https://arxiv.org/abs/2601.10909)
 40. [K. Fan, J. Zhang, R. Yi, J. Gong, Y. Wang, Y. Wang, X. Tan, C. Wang, and L. Ma, “Open the motion door: Atomic motion decomposition and recomposition for open-vocabulary motion generation,” in Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recog- nition, 2026, pp. 9330–9341.](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_Open_the_Motion_Door_Atomic_Motion_Decomposition_and_Recomposition_for_Open-Vocabulary_Motion_Generation_CVPR_2026_paper.html)
+
+</details>
+
+### References 41-80
+
+<details>
+<summary>Show references 41–80 (40 entries)</summary>
+
 41. [K. Heo, S. Kim, Y. Gwon, Y. Kim, and M. Cho, “Party: Part- guidance for expressive text-to-motion synthesis,” in Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), June 2026, pp. 23 549–23 558.](https://openaccess.thecvf.com/content/CVPR2026/html/Heo_ParTY_Part-Guidance_for_Expressive_Text-to-Motion_Synthesis_CVPR_2026_paper.html)
 42. [C. Guo, X. Zuo, S. Wang, and L. Cheng, “Tm2t: Stochastic and tokenized modeling for the reciprocal generation of 3d human motions and texts,” in European conference on computer vision. Springer, 2022, pp. 580–597.](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/5055_ECCV_2022_paper.php)
 43. [X. Chen, B. Jiang, W. Liu, Z. Huang, B. Fu, T. Chen, and G. Yu, “Ex- ecuting your commands via motion diffusion in latent space,” in 2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). IEEE, 2023, pp. 18 000–18 010.](https://arxiv.org/abs/2212.04048)
@@ -448,6 +462,14 @@ The bibliography below is transcribed from the current survey PDF (**209 entries
 78. [J. Na, S. Baik, I. Lee, J. Lee, and H. Joo, “Learning to generate human-human-object interactions from textual descriptions,” Advances in Neural Information Processing Systems, vol. 38, pp. 128 800– 128 818, 2026.](https://arxiv.org/abs/2511.20446)
 79. [S. Xu, Z. Li, Y.-X. Wang, and L.-Y. Gui, “Interdiff: Generating 3d human-object interactions with physics-informed diffusion,” in 2023 IEEE/CVF International Conference on Computer Vision (ICCV). IEEE, 2023, pp. 14 882–14 894.](https://scholar.google.com/scholar?q=Interdiff%3A+Generating+3d+human-object+interactions+with+physics-informed+diffusion%2C)
 80. [W. Song, X. Zhang, S. Li, Y. Gao, A. Hao, X. Hou, C. Chen, N. Li, and H. Qin, “Hoianimator: Generating text-prompt human-object ani- mations using novel perceptive diffusion models,” in Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2024, pp. 811–820.](https://openaccess.thecvf.com/content/CVPR2024/html/Song_HOIAnimator_Generating_Text-prompt_Human-object_Animations_using_Novel_Perceptive_Diffusion_Models_CVPR_2024_paper.html)
+
+</details>
+
+### References 81-120
+
+<details>
+<summary>Show references 81–120 (40 entries)</summary>
+
 81. [C. Diller and A. Dai, “Cg-hoi: Contact-guided 3d human-object inter- action generation,” in 2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). IEEE, 2024, pp. 19 888–19 901. 7,](https://arxiv.org/abs/2311.16097)
 82. [X. Peng, Y. Xie, Z. Wu, V. Jampani, D. Sun, and H. Jiang, “Hoi-diff: Text-driven synthesis of 3d human-object interactions using diffusion models,” in 2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW). IEEE, 2025, pp. 2869– 2879.](https://openaccess.thecvf.com/content/CVPR2025W/HuMoGen/papers/Peng_HOI-Diff_Text-Driven_Synthesis_of_3D_Human-Object_Interactions_using_Diffusion_Models_CVPRW_2025_paper.pdf)
 83. [W. He, Y. Liu, R. Liu, and L. Yi, “Syncdiff: Synchronized motion diffusion for multi-body human-object interaction synthesis,” in 2025 IEEE/CVF International Conference on Computer Vision (ICCV). IEEE, 2025, pp. 11 731–11 743.](https://openaccess.thecvf.com/content/ICCV2025/html/He_SyncDiff_Synchronized_Motion_Diffusion_for_Multi-Body_Human-Object_Interaction_Synthesis_ICCV_2025_paper.html)
@@ -488,6 +510,14 @@ The bibliography below is transcribed from the current survey PDF (**209 entries
 118. [D. Lim, J. Bae, I. Hwang, S. Lee, H. Lee, and Y. M. Kim, “Event- driven storytelling with multiple lifelike humans in a 3d scene,” in 2025 IEEE/CVF International Conference on Computer Vision (ICCV). IEEE, 2025, pp. 11 654–11 664.](https://openaccess.thecvf.com/content/ICCV2025/html/Lim_Event-Driven_Storytelling_with_Multiple_Lifelike_Humans_in_a_3D_Scene_ICCV_2025_paper.html)
 119. [L. Xu, X. Lv, Y. Yan, X. Jin, S. Wu, C. Xu, Y. Liu, Y. Zhou, F. Rao, X. Sheng et al., “Inter-x: Towards versatile human-human interaction analysis,” in 2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). IEEE, 2024, pp. 22 260–22 271.](https://openaccess.thecvf.com/content/CVPR2024/html/Xu_Inter-X_Towards_Versatile_Human-Human_Interaction_Analysis_CVPR_2024_paper.html)
 120. [Z. Wang, Y. Chen, T. Liu, Y. Zhu, W. Liang, and S. Huang, “Humanise: Language-conditioned human motion generation in 3d scenes,” Ad- vances in Neural Information Processing Systems, vol. 35, pp. 14 959– 14 971, 2022.](https://arxiv.org/abs/2210.09729)
+
+</details>
+
+### References 121-160
+
+<details>
+<summary>Show references 121–160 (40 entries)</summary>
+
 121. [Z. Cen, H. Pi, S. Peng, Z. Shen, M. Yang, S. Zhu, H. Bao, and X. Zhou, “Generating human motion in 3d scenes from text descriptions,” in 2024 IEEE/CVF Conference on Computer Vision and Pattern Recog- nition (CVPR). IEEE, 2024, pp. 1855–1866.](https://openaccess.thecvf.com/content/CVPR2024/html/Cen_Generating_Human_Motion_in_3D_Scenes_from_Text_Descriptions_CVPR_2024_paper.html)
 122. [Z. ´A. Milacski, K. Niinuma, R. Kawamura, F. De La Torre, and L. A. Jeni, “Ghost: Grounded human motion generation with open vocabu- lary scene-and-text contexts,” in 2025 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV). IEEE, 2025, pp. 4108– 4118.](https://arxiv.org/abs/2405.18438)
 123. [Z. Wang, Y. Chen, B. Jia, P. Li, J. Zhang, J. Zhang, T. Liu, Y. Zhu, W. Liang, and S. Huang, “Move as you say, interact as you can: Language-guided human motion generation with scene affordance,” in 2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). IEEE, 2024, pp. 433–444.](https://openaccess.thecvf.com/content/CVPR2024/html/Wang_Move_as_You_Say_Interact_as_You_Can_Language-guided_Human_CVPR_2024_paper.html)
@@ -528,6 +558,14 @@ The bibliography below is transcribed from the current survey PDF (**209 entries
 158. [J. Zhang, J. Liu, Y.-Y. Lee, S. Moon, V. Zordan, G. Tevet, C. K. Liu, S. Gould, O. Jacob, H. Jiang et al., “Romo: A large-scale, richly organized dataset and semantic taxonomy for human motion generation,” in Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2026, pp. 16 408–16 419.](https://arxiv.org/abs/2605.26241)
 159. [J. Lin, R. Wang, J. Lu, Z. Huang, G. Song, A. Zeng, X. Liu, C. Wei, W. Yin, Q. Sun et al., “The quest for generalizable motion generation: Data, model, and evaluation,” in International Conference on Learning Representations, vol. 2026, 2026, pp. 134 931–134 961.](https://proceedings.iclr.cc/paper_files/paper/2026/hash/da47bfaf3f3a8d5bbab0d60c5195dc18-Abstract-Conference.html)
 160. [N. Jiang, Y. Li, L. Pang, Z. He, S. Huang, and Y. Zhu, “Motionmaster: Generalizable text-driven motion generation and editing,” in Proceed- ings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2026, pp. 30 629–30 639.](https://jnnan.github.io/motionmaster/)
+
+</details>
+
+### References 161-209
+
+<details>
+<summary>Show references 161–209 (49 entries)</summary>
+
 161. [Y. Wang, S. Zheng, B. Cao, Q. Wei, W. Zeng, Q. Jin, and Z. Lu, “Scaling large motion models with million-level human motions,” in Forty-second International Conference on Machine Learning, 2025. [Online]. Available: https://openreview.net/forum?id=TO6jrwuxi4 11,](https://openreview.net/forum?id=TO6jrwuxi4)
 162. [B. Cao, S. Zheng, H. Luo, B. Li, J. Liu, and Z. Lu, “Opent2m: No-frill motion generation with open-source, large-scale, high-quality data,” in Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), June 2026, pp. 30 640–30 649.](https://arxiv.org/abs/2603.18623)
 163. [J. Lin, A. Zeng, S. Lu, Y. Cai, R. Zhang, H. Wang, and L. Zhang, “Motion-x: A large-scale 3d expressive whole-body human motion dataset,” Advances in Neural Information Processing Systems, vol. 36, pp. 25 268–25 280, 2023.](https://arxiv.org/abs/2307.00818)
@@ -577,6 +615,7 @@ The bibliography below is transcribed from the current survey PDF (**209 entries
 207. [C. Ionescu, D. Papava, V. Olaru, and C. Sminchisescu, “Human3. 6m: Large scale datasets and predictive methods for 3d human sensing in natural environments,” IEEE transactions on pattern analysis and machine intelligence, vol. 36, no. 7, pp. 1325–1339, 2013.](https://dblp.uni-trier.de/rec/journals/pami/IonescuPOS14.html)
 208. [M. Heusel, H. Ramsauer, T. Unterthiner, B. Nessler, and S. Hochreiter, “Gans trained by a two time-scale update rule converge to a local nash equilibrium,” Advances in neural information processing systems, vol. 30, 2017.](https://scholar.google.com/scholar?q=Gans+trained+by+a+two+time-scale+update+rule+converge+to+a+local+nash+equilibrium%2C)
 209. [T. He, Z. Luo, W. Xiao, C. Zhang, K. Kitani, C. Liu, and G. Shi, “Learning human-to-humanoid real-time whole-body teleoperation,” in 2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). IEEE, 2024, pp. 8944–8951.](https://scholar.google.com/scholar?q=Learning+human-to-humanoid+real-time+whole-body+teleoperation%2C)
+
 </details>
 
 ## Citation
