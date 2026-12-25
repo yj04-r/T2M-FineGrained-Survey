@@ -2,16 +2,19 @@
 
 ## Table of Contents
 
-- [About this repository](#about-this-repository)
-- [Citation](#citation)
-- [Recent update](#recent-update)
-- [Surveyed papers](#surveyed-papers)
-- [Star History](#star-history)
+- 📖 [About this repository](#about-this-repository)
+- 📝 [Citation](#citation)
+- 📅 [Recent update](#recent-update)
+- 📚 [Surveyed papers](#surveyed-papers)
+- ⭐ [Star History](#star-history)
 
 ## About this repository
 
-This repository accompanies the survey on text-driven fine-grained 3D human motion generation. It organizes related papers by publication year and links to publication pages, code, and project websites when available.
+This repository collects the literature covered in *Text-Driven Fine-Grained Human Motion Generation: A Survey*. It focuses on generating 3D human motion from detailed language instructions, including body-part control, temporal composition, and interactions with people, objects, and scenes.
 
+The papers are organized into five categories following the survey: single-person motion generation, human–object interaction, human–human interaction, human–scene interaction, and datasets and evaluation metrics. Within each category, entries are grouped by publication year to make it easier to follow the development of each research direction.
+
+Each entry provides the paper title and publication venue, together with code and project links when available. The collection includes the manuscript’s 209 references; papers discussed in more than one category may appear in multiple sections.
 
 ↥ [Back to top](#top)
 
@@ -28,17 +31,11 @@ This repository accompanies the survey on text-driven fine-grained 3D human moti
 
 ## Recent update
 
-- 2026-12-15 — GitHub repository created.
+- 2026-12-26 — Repository launched with the survey paper catalogue.
 
 ↥ [Back to top](#top)
 
 ## Surveyed papers
-
-- [Fine-Grained Single-Person Motion Generation](#single-person-motion)
-- [Fine-Grained Human–Object Interaction Generation](#human-object-interaction)
-- [Fine-Grained Human–Human Interaction Generation](#human-human-interaction)
-- [Fine-Grained Human–Scene Interaction Generation](#human-scene-interaction)
-- [Datasets and Evaluation Metrics](#datasets-and-evaluation)
 
 <a name="single-person-motion"></a>
 
