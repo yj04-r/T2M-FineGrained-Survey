@@ -37,6 +37,12 @@ Each entry provides the paper title and publication venue, together with code an
 
 ## Surveyed papers
 
+- [Fine-Grained Single-Person Motion Generation](#single-person-motion)
+- [Fine-Grained Human–Object Interaction Generation](#human-object-interaction)
+- [Fine-Grained Human–Human Interaction Generation](#human-human-interaction)
+- [Fine-Grained Human–Scene Interaction Generation](#human-scene-interaction)
+- [Datasets and Evaluation Metrics](#datasets-and-evaluation)
+
 <a name="single-person-motion"></a>
 
 ### Fine-Grained Single-Person Motion Generation
@@ -607,4 +613,6 @@ Each entry provides the paper title and publication venue, together with code an
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/image?repos=yj04-r/T2M-FineGrained-Survey&type=Date)](https://www.star-history.com/#yj04-r/T2M-FineGrained-Survey&Date)
+[![GitHub Stars](https://img.shields.io/github/stars/yj04-r/T2M-FineGrained-Survey?style=flat&label=Stars)](https://github.com/yj04-r/T2M-FineGrained-Survey/stargazers)
+
+[View star history](https://www.star-history.com/#yj04-r/T2M-FineGrained-Survey&Timeline)
