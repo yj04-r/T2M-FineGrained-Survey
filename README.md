@@ -1,19 +1,34 @@
-<a id="top"></a>
-
-<h1 align="center">Text-Driven Fine-Grained Human Motion Generation: A Survey</h1>
+<h1 id="top" align="center">Text-Driven Fine-Grained Human Motion Generation: A Survey</h1>
 
 ## Table of Contents
 
 - [About this repository](#about-this-repository)
-- [Surveyed papers](#surveyed-papers)
 - [Citation](#citation)
 - [Recent update](#recent-update)
+- [Surveyed papers](#surveyed-papers)
 - [Star History](#star-history)
 
 ## About this repository
 
 This repository accompanies the survey on text-driven fine-grained 3D human motion generation. It organizes related papers by publication year and links to publication pages, code, and project websites when available.
 
+
+↥ [Back to top](#top)
+
+## Citation
+
+```bibtex
+@article{wang_text_driven_fine_grained_human_motion_survey,
+  title   = {Text-Driven Fine-Grained Human Motion Generation: A Survey},
+  author  = {Wang, Yin and Yang, Jihaoyu and He, Ziqi and Chang, Xu and Leng, Zhiying and Liang, Xiaohui and Li, Shuai}
+}
+```
+
+↥ [Back to top](#top)
+
+## Recent update
+
+- 2026-12-15 — GitHub repository created.
 
 ↥ [Back to top](#top)
 
@@ -84,7 +99,8 @@ Browse the papers by year. Paper titles link to publication or preprint pages; C
 | **[Cosmi: Compositional synthesis of multi-object interactions](https://arxiv.org/abs/2610.03252)** | arXiv 2026 | — | — |
 | **[Situhoi: Scalable capture of scene-situated full-body human-object interaction](https://arxiv.org/abs/2610.23980)** | arXiv 2026 | — | — |
 
-| **[IntentMotion: Learning Intent-Aware Human Motion from Language in 3D Scenes](https://doi.org/10.1609/aaai.v40i3.37188)** | AAAI 2026 | [GitHub](https://github.com/zhengshi119/IntentMotion) | — |
+| **[IntentMotion: Learning Intent-Aware Human Motion from Language in 3D Scenes](https://doi.org/10.1609/aaai.v40i3.37188)** | AAAI 2026 | [GitHub](https://github.com/zhengshi119/IntentMotion) | — |
+
 </details>
 <details>
 <summary><strong>2025</strong></summary>
@@ -287,23 +303,6 @@ Browse the papers by year. Paper titles link to publication or preprint pages; C
 | **[Human3. 6m: Large scale datasets and predictive methods for 3d human sensing in natural environments](https://dblp.uni-trier.de/rec/journals/pami/IonescuPOS14.html)** | TPAMI 2013 | — | — |
 
 </details>
-↥ [Back to top](#top)
-
-## Citation
-
-```bibtex
-@article{wang_text_driven_fine_grained_human_motion_survey,
-  title   = {Text-Driven Fine-Grained Human Motion Generation: A Survey},
-  author  = {Wang, Yin and Yang, Jihaoyu and He, Ziqi and Chang, Xu and Leng, Zhiying and Liang, Xiaohui and Li, Shuai}
-}
-```
-
-↥ [Back to top](#top)
-
-## Recent update
-
-- 2026-12-15 — GitHub repository created.
-
 ↥ [Back to top](#top)
 
 ## Star History
