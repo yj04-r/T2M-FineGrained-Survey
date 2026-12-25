@@ -34,123 +34,13 @@ This repository accompanies the survey on text-driven fine-grained 3D human moti
 
 ## Surveyed papers
 
-- [Introduction](#introduction)
-- [Scope](#scope)
-- [Preliminaries](#preliminaries)
-- [Fine-Grained Single-Person Motion Generation](#fine-grained-single-person-motion-generation)
-- [Fine-Grained Human–Object Interaction Generation](#fine-grained-humanobject-interaction-generation)
-- [Fine-Grained Human–Human Interaction Generation](#fine-grained-humanhuman-interaction-generation)
-- [Fine-Grained Human–Scene Interaction Generation](#fine-grained-humanscene-interaction-generation)
-- [Datasets and Evaluation Metrics](#datasets-and-evaluation-metrics)
-- [Conclusion and Future Research Directions](#conclusion-and-future-research-directions)
+- [Fine-Grained Single-Person Motion Generation](#single-person-motion)
+- [Fine-Grained Human–Object Interaction Generation](#human-object-interaction)
+- [Fine-Grained Human–Human Interaction Generation](#human-human-interaction)
+- [Fine-Grained Human–Scene Interaction Generation](#human-scene-interaction)
+- [Datasets and Evaluation Metrics](#datasets-and-evaluation)
 
-### Introduction
-
-<details>
-<summary><strong>2023</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Human motion generation: A survey](https://researchportal.hkust.edu.hk/en/publications/human-motion-generation-a-survey/)** | TPAMI 2023 | — | — |
-| **[Generating human motion from textual descriptions with discrete representations](https://arxiv.org/abs/2301.06052)** | CVPR 2023 | [GitHub](https://github.com/Mael-zys/T2M-GPT) | [Project](https://mael-zys.github.io/T2M-GPT/) |
-
-</details>
-
-<details>
-<summary><strong>2022</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Human motion diffusion model](https://arxiv.org/abs/2209.14916)** | arXiv 2022 | [GitHub](https://github.com/GuyTevet/motion-diffusion-model) | — |
-
-</details>
-
-[Back to top](#top)
-
-### Scope
-
-No separate paper entries.
-
-[Back to top](#top)
-
-### Preliminaries
-
-<details>
-<summary><strong>2024</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Momask: Generative masked modeling of 3d human motions](https://openaccess.thecvf.com/content/CVPR2024/html/Guo_MoMask_Generative_Masked_Modeling_of_3D_Human_Motions_CVPR_2024_paper.html)** | CVPR 2024 | [GitHub](https://github.com/EricGuo5513/momask-codes) | [Project](https://ericguo5513.github.io/momask/) |
-
-</details>
-
-<details>
-<summary><strong>2023</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Motiongpt: Human motion as a foreign language](https://proceedings.neurips.cc/paper_files/paper/2023/hash/3fbf0c1ea0716c03dea93bb6be78dd6f-Abstract.html)** | NeurIPS 2023 | [GitHub](https://github.com/OpenMotionLab/MotionGPT) | [Project](https://motion-gpt.github.io/) |
-
-</details>
-
-<details>
-<summary><strong>2022</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Human motion diffusion model](https://arxiv.org/abs/2209.14916)** | arXiv 2022 | [GitHub](https://github.com/GuyTevet/motion-diffusion-model) | — |
-| **[Maskgit: Masked generative image transformer](https://arxiv.org/abs/2202.04200)** | CVPR 2022 | — | — |
-| **[Flow matching for generative modeling](https://arxiv.org/abs/2210.02747)** | arXiv 2022 | — | — |
-
-</details>
-
-<details>
-<summary><strong>2020</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Denoising diffusion probabilistic models](https://arxiv.org/abs/2006.11239)** | NeurIPS 2020 | — | — |
-
-</details>
-
-<details>
-<summary><strong>2017</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Neural discrete representation learning](https://papers.nips.cc/paper_files/paper/2017/hash/7a98af17e63a0ac09ce2e96d03992fbc-Abstract.html)** | NeurIPS 2017 | — | — |
-| **[Attention is all you need](https://research.google/pubs/attention-is-all-you-need/)** | arXiv 2017 | — | — |
-
-</details>
-
-<details>
-<summary><strong>2015</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Variational inference with normalizing flows](https://proceedings.mlr.press/v37/rezende15)** | ICML 2015 | — | — |
-
-</details>
-
-<details>
-<summary><strong>2014</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Generative adversarial nets](https://papers.neurips.cc/paper/5423-generative-adversarial-nets.pdf)** | NeurIPS 2014 | — | — |
-
-</details>
-
-<details>
-<summary><strong>2013</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Auto-encoding variational bayes](https://arxiv.org/abs/1312.6114)** | arXiv 2013 | — | — |
-
-</details>
-
-[Back to top](#top)
+<a name="single-person-motion"></a>
 
 ### Fine-Grained Single-Person Motion Generation
 
@@ -232,6 +122,7 @@ No separate paper entries.
 | **[Finemogen: Fine-grained spatio-temporal motion generation and editing](https://arxiv.org/abs/2312.15004)** | NeurIPS 2023 | [GitHub](https://github.com/MotrixLab/FineMoGen) | [Project](https://mingyuan-zhang.github.io/projects/FineMoGen.html) |
 | **[Executing your commands via motion diffusion in latent space](https://arxiv.org/abs/2212.04048)** | CVPR 2023 | — | — |
 | **[Diffcollage: Parallel generation of large content with diffusion models](https://scholar.google.com/scholar?q=Diffcollage%3A%20Parallel%20generation%20of%20large%20content%20with%20diffusion%20models)** | CVPR 2023 | — | — |
+| **[Human motion generation: A survey](https://researchportal.hkust.edu.hk/en/publications/human-motion-generation-a-survey/)** | TPAMI 2023 | — | — |
 
 </details>
 
@@ -244,10 +135,60 @@ No separate paper entries.
 | **[Tm2t: Stochastic and tokenized modeling for the reciprocal generation of 3d human motions and texts](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/5055_ECCV_2022_paper.php)** | ECCV 2022 | [GitHub](https://github.com/EricGuo5513/TM2T) | [Project](https://ericguo5513.github.io/TM2T/) |
 | **[Motionclip: Exposing human motion generation to clip space](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/4022_ECCV_2022_paper.php)** | ECCV 2022 | — | — |
 | **[Temos: Generating diverse human motions from textual descriptions](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/4806_ECCV_2022_paper.php)** | ECCV 2022 | — | — |
+| **[Maskgit: Masked generative image transformer](https://arxiv.org/abs/2202.04200)** | CVPR 2022 | — | — |
+| **[Flow matching for generative modeling](https://arxiv.org/abs/2210.02747)** | arXiv 2022 | — | — |
+
+</details>
+
+<details>
+<summary><strong>2020</strong></summary>
+
+| Paper | Venue | Code | Project |
+|---|---|---|---|
+| **[Denoising diffusion probabilistic models](https://arxiv.org/abs/2006.11239)** | NeurIPS 2020 | — | — |
+
+</details>
+
+<details>
+<summary><strong>2017</strong></summary>
+
+| Paper | Venue | Code | Project |
+|---|---|---|---|
+| **[Neural discrete representation learning](https://papers.nips.cc/paper_files/paper/2017/hash/7a98af17e63a0ac09ce2e96d03992fbc-Abstract.html)** | NeurIPS 2017 | — | — |
+| **[Attention is all you need](https://research.google/pubs/attention-is-all-you-need/)** | arXiv 2017 | — | — |
+
+</details>
+
+<details>
+<summary><strong>2015</strong></summary>
+
+| Paper | Venue | Code | Project |
+|---|---|---|---|
+| **[Variational inference with normalizing flows](https://proceedings.mlr.press/v37/rezende15)** | ICML 2015 | — | — |
+
+</details>
+
+<details>
+<summary><strong>2014</strong></summary>
+
+| Paper | Venue | Code | Project |
+|---|---|---|---|
+| **[Generative adversarial nets](https://papers.neurips.cc/paper/5423-generative-adversarial-nets.pdf)** | NeurIPS 2014 | — | — |
+
+</details>
+
+<details>
+<summary><strong>2013</strong></summary>
+
+| Paper | Venue | Code | Project |
+|---|---|---|---|
+| **[Auto-encoding variational bayes](https://arxiv.org/abs/1312.6114)** | arXiv 2013 | — | — |
 
 </details>
 
 [Back to top](#top)
+
+<a name="human-object-interaction"></a>
 
 ### Fine-Grained Human–Object Interaction Generation
 
@@ -333,6 +274,8 @@ No separate paper entries.
 
 [Back to top](#top)
 
+<a name="human-human-interaction"></a>
+
 ### Fine-Grained Human–Human Interaction Generation
 
 <details>
@@ -399,6 +342,8 @@ No separate paper entries.
 </details>
 
 [Back to top](#top)
+
+<a name="human-scene-interaction"></a>
 
 ### Fine-Grained Human–Scene Interaction Generation
 
@@ -468,6 +413,8 @@ No separate paper entries.
 </details>
 
 [Back to top](#top)
+
+<a name="datasets-and-evaluation"></a>
 
 ### Datasets and Evaluation Metrics
 
@@ -551,6 +498,7 @@ No separate paper entries.
 | **[Motionfix: Text-driven 3d human motion editing](https://doi.org/10.1145/3680528.3687559)** | SIGGRAPH Asia 2024 | — | [Project](https://motionfix.is.tue.mpg.de/) |
 | **[Himo: A new benchmark for full-body human interacting with multiple objects](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/564_ECCV_2024_paper.php)** | ECCV 2024 | — | [Project](https://lvxintao.github.io/himo/) |
 | **[Contact-aware human motion generation from textual descriptions](https://arxiv.org/abs/2403.15709)** | arXiv 2024 | — | — |
+| **[Learning human-to-humanoid real-time whole-body teleoperation](https://scholar.google.com/scholar?q=Learning%20human-to-humanoid%20real-time%20whole-body%20teleoperation)** | IROS 2024 | — | — |
 
 </details>
 
@@ -655,69 +603,6 @@ No separate paper entries.
 | Paper | Venue | Code | Project |
 |---|---|---|---|
 | **[Bleu: a method for automatic evaluation of machine translation](https://scholar.google.com/scholar?q=Bleu%3A%20a%20method%20for%20automatic%20evaluation%20of%20machine%20translation)** | ACL 2002 | — | — |
-
-</details>
-
-[Back to top](#top)
-
-### Conclusion and Future Research Directions
-
-<details>
-<summary><strong>2026</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Learning to generate human-human-object interactions from textual descriptions](https://arxiv.org/abs/2511.20446)** | NeurIPS 2026 | — | — |
-| **[Syncmos: Scalable motion synchronisation for multi-agent scene interaction](https://www.lingxiao.one/SyncMos_Project_page/)** | CVPR 2026 | — | — |
-| **[The quest for generalizable motion generation: Data, model, and evaluation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/da47bfaf3f3a8d5bbab0d60c5195dc18-Abstract-Conference.html)** | ICLR 2026 | — | — |
-| **[Romo: A large-scale, richly organized dataset and semantic taxonomy for human motion generation](https://arxiv.org/abs/2605.26241)** | CVPR 2026 | — | — |
-| **[Motionmaster: Generalizable text-driven motion generation and editing](https://jnnan.github.io/motionmaster/)** | CVPR 2026 | — | — |
-| **[Anymo: Scaling any-modality conditional motion generation with masked modeling](https://scholar.google.com/scholar?q=Anymo%3A%20Scaling%20any-modality%20conditional%20motion%20generation%20with%20masked%20modeling)** | NeurIPS 2026 | — | — |
-
-</details>
-
-<details>
-<summary><strong>2025</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Syncdiff: Synchronized motion diffusion for multi-body human-object interaction synthesis](https://openaccess.thecvf.com/content/ICCV2025/html/He_SyncDiff_Synchronized_Motion_Diffusion_for_Multi-Body_Human-Object_Interaction_Synthesis_ICCV_2025_paper.html)** | ICCV 2025 | — | — |
-| **[Multi-person interaction generation from two-person motion priors](https://arxiv.org/abs/2505.17860)** | SIGGRAPH 2025 | [GitHub](https://github.com/wenningxu/multi-person-interaction) | — |
-| **[Pino: Personinteraction noise optimization for long-duration and customizable motion generation of arbitrary-sized groups](https://openaccess.thecvf.com/content/ICCV2025/html/Ota_PINO_Person-Interaction_Noise_Optimization_for_Long-Duration_and_Customizable_Motion_Generation_ICCV_2025_paper.html)** | ICCV 2025 | [GitHub](https://github.com/sinc865/PINO) | [Project](https://sinc865.github.io/pino/) |
-| **[Uniinter: unifying 3d human motion synthesis across diverse interaction contexts](https://arxiv.org/abs/2511.13032)** | SIGGRAPH Asia 2025 | — | — |
-| **[Go to zero: Towards zero-shot motion generation with million-scale data](https://openaccess.thecvf.com/content/ICCV2025/papers/Fan_Go_to_Zero_Towards_Zero-shot_Motion_Generation_with_Million-scale_Data_ICCV_2025_paper.pdf)** | ICCV 2025 | — | — |
-| **[Finemotion: A dataset and benchmark with both spatial and temporal annotation for fine-grained motion generation and editing](https://arxiv.org/abs/2507.19850)** | ICCV 2025 | — | — |
-| **[Closd: Closing the loop between simulation and diffusion for multi-task character control](https://scholar.google.com/scholar?q=Closd%3A%20Closing%20the%20loop%20between%20simulation%20and%20diffusion%20for%20multi-task%20character%20control)** | ICLR 2025 | — | — |
-
-</details>
-
-<details>
-<summary><strong>2024</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Clam: An open-source library for performance evaluation of text-driven human motion generation](https://doi.org/10.1145/3664647.3685523)** | ACM MM 2024 | — | — |
-| **[Maskedmimic: Unified physics-based character control through masked motion inpainting](https://scholar.google.com/scholar?q=Maskedmimic%3A%20Unified%20physics-based%20character%20control%20through%20masked%20motion%20inpainting)** | ACM TOG 2024 | — | — |
-| **[Learning human-to-humanoid real-time whole-body teleoperation](https://scholar.google.com/scholar?q=Learning%20human-to-humanoid%20real-time%20whole-body%20teleoperation)** | IROS 2024 | — | — |
-
-</details>
-
-<details>
-<summary><strong>2023</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Motion-x: A large-scale 3d expressive whole-body human motion dataset](https://arxiv.org/abs/2307.00818)** | NeurIPS 2023 | [GitHub](https://github.com/IDEA-Research/Motion-X) | [Project](https://motion-x-dataset.github.io/) |
-| **[Tmr: Text-to-motion retrieval using contrastive 3d human motion synthesis](https://openaccess.thecvf.com/content/ICCV2023/html/Petrovich_TMR_Text-to-Motion_Retrieval_Using_Contrastive_3D_Human_Motion_Synthesis_ICCV_2023_paper.html)** | ICCV 2023 | [GitHub](https://github.com/Mathux/TMR) | [Project](https://mathis.petrovich.fr/tmr) |
-
-</details>
-
-<details>
-<summary><strong>2022</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Generating diverse and natural 3d human motions from text](https://openaccess.thecvf.com/content/CVPR2022/html/Guo_Generating_Diverse_and_Natural_3D_Human_Motions_From_Text_CVPR_2022_paper.html)** | CVPR 2022 | [GitHub](https://github.com/EricGuo5513/text-to-motion) | [Project](https://ericguo5513.github.io/text-to-motion/) |
 
 </details>
 
