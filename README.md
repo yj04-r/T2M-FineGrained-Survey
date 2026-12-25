@@ -2,13 +2,13 @@
 
 ## Table of Contents
 
-- 📖 [About this repository](#about-this-repository)
+- 📖 [About This Repository](#about-this-repository)
 - 📝 [Citation](#citation)
-- 📅 [Recent update](#recent-update)
-- 📚 [Surveyed papers](#surveyed-papers)
+- 📅 [Recent Update](#recent-update)
+- 📚 [Surveyed Papers](#surveyed-papers)
 - ⭐ [Star History](#star-history)
 
-## About this repository
+## About This Repository
 
 This repository collects the literature covered in *Text-Driven Fine-Grained Human Motion Generation: A Survey*. It focuses on generating 3D human motion from detailed language instructions, including body-part control, temporal composition, and interactions with people, objects, and scenes.
 
@@ -29,13 +29,13 @@ Each entry provides the paper title and publication venue, together with code an
 
 ↥ [Back to top](#top)
 
-## Recent update
+## Recent Update
 
 - 2026-12-26 — Repository launched with the survey paper catalogue.
 
 ↥ [Back to top](#top)
 
-## Surveyed papers
+## Surveyed Papers
 
 - [Fine-Grained Single-Person Motion Generation](#single-person-motion)
 - [Fine-Grained Human–Object Interaction Generation](#human-object-interaction)
