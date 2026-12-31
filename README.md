@@ -613,6 +613,4 @@ Each entry provides the paper title and publication venue, together with code an
 
 ## Star History
 
-[![GitHub Stars](https://img.shields.io/github/stars/yj04-r/T2M-FineGrained-Survey?style=flat&label=Stars)](https://github.com/yj04-r/T2M-FineGrained-Survey/stargazers)
-
-[View star history](https://www.star-history.com/#yj04-r/T2M-FineGrained-Survey&Timeline)
+![Star History](assets/star-history.svg)
