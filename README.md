@@ -613,4 +613,4 @@ Each entry provides the paper title and publication venue, together with code an
 
 ## Star History
 
-![Star History](assets/star-history.svg)
+![Star History Chart](https://api.star-history.com/svg?repos=yj04-r/T2M-FineGrained-Survey&type=Date&v=20261231)
