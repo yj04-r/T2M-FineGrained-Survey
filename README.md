@@ -9,7 +9,7 @@
 
 ## About This Repository
 
-This repository collects the literature covered in *Text-Driven Fine-Grained Human Motion Generation: A Survey*. It focuses on generating 3D human motion from detailed language instructions, including body-part control, temporal composition, and interactions with people, objects, and scenes. The papers follow the updated survey taxonomy: condition specification, motion representation learning, condition–motion interaction, and datasets and evaluation metrics. These directions cover single-person motion, human–object, human–human, human–scene, and human–mix interactions.
+This repository collects the [literature](REFERENCES.md) covered in *Text-Driven Fine-Grained Human Motion Generation: A Survey*. It focuses on generating 3D human motion from detailed language instructions, including body-part control, temporal composition, and interactions with people, objects, and scenes. The papers follow the updated survey taxonomy: condition specification, motion representation learning, condition–motion interaction, and datasets and evaluation metrics. These directions cover single-person motion, human–object, human–human, human–scene, and human–mix interactions.
 
 ![Fig. 1. Condition specification, condition–motion interaction, and motion representation learning illustrated with a box-lifting task.](assets/teaser-all.png)
 
@@ -603,34 +603,6 @@ Each subsection lists the datasets in Table V and the related papers discussed i
 | Paper | Venue | Code | Project |
 |---|---|---|---|
 | **[Humanise: Language-conditioned human motion generation in 3d scenes](https://proceedings.neurips.cc/paper_files/paper/2022/file/6030db5195150ac86d942186f4abdad8-Paper-Conference.pdf)** | NeurIPS 2022 | [GitHub](https://github.com/Silverster98/HUMANISE) | — |
-
-</details>
-
-[Back to top](#top)
-
-<details>
-<summary>Other references cited in the survey (background, mixed interactions, and evaluation)</summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Sceneadapt: Scene-aware adaptation of human motion diffusion](https://arxiv.org/abs/2510.13044)** | 3DV 2027 (Accepted) | — | — |
-| **[A survey on human interaction motion generation](https://arxiv.org/abs/2503.12763)** | IJCV 2026 | — | — |
-| **[3d human interaction generation: A survey](https://arxiv.org/abs/2503.13120)** | arXiv 2025 | — | — |
-| **[Perceiving and acting in first-person: A dataset and benchmark for egocentric human-object-human interactions](https://openaccess.thecvf.com/content/ICCV2025/papers/Xu_Perceiving_and_Acting_in_First-Person_A_Dataset_and_Benchmark_for_ICCV_2025_paper.pdf)** | ICCV 2025 | — | — |
-| **[Closd: Closing the loop between simulation and diffusion for multi-task character control](https://openreview.net/notes/edits/attachment?id=IUFKJ3nzIG&name=pdf)** | ICLR 2025 | — | — |
-| **[Human motion generation: A survey](https://pubmed.ncbi.nlm.nih.gov/37938938/)** | TPAMI 2024 | — | — |
-| **[Human motion diffusion model](https://openreview.net/forum?id=SJ1kSyO2jwu)** | ICLR 2023 | [GitHub](https://github.com/GuyTevet/motion-diffusion-model) | — |
-| **[Flow matching for generative modeling](https://openreview.net/pdf?id=PqvMRDCJT9t)** | ICLR 2023 | — | — |
-| **[Tmr: Text-to-motion retrieval using contrastive 3d human motion synthesis](https://openaccess.thecvf.com/content/ICCV2023/papers/Petrovich_TMR_Text-to-Motion_Retrieval_Using_Contrastive_3D_Human_Motion_Synthesis_ICCV_2023_paper.pdf)** | ICCV 2023 | [GitHub](https://github.com/Mathux/TMR) | [Project](https://mathis.petrovich.fr/tmr) |
-| **[Maskgit: Masked generative image transformer](https://openaccess.thecvf.com/content/CVPR2022/papers/Chang_MaskGIT_Masked_Generative_Image_Transformer_CVPR_2022_paper.pdf)** | CVPR 2022 | — | — |
-| **[Denoising diffusion probabilistic models](https://proceedings.neurips.cc/paper/2020/hash/4c5bcfec8584af0d967f1ab10179ca4b-Abstract.html)** | NeurIPS 2020 | — | — |
-| **[Neural discrete representation learning](https://proceedings.neurips.cc/paper/2017/hash/7a98af17e63a0ac09ce2e96d03992fbc-Abstract.html)** | NeurIPS 2017 | — | — |
-| **[Attention is all you need](https://papers.nips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html)** | NeurIPS 2017 | — | — |
-| **[Gans trained by a two time-scale update rule converge to a local nash equilibrium](https://proceedings.neurips.cc/paper_files/paper/2017/hash/8a1d694707eb0fefe65871369074926d-Abstract.html)** | NeurIPS 2017 | — | — |
-| **[Variational inference with normalizing flows](https://proceedings.mlr.press/v37/rezende15.html)** | ICML 2015 | — | — |
-| **[Auto-encoding variational bayes](https://dare.uva.nl/id/cf65ba0f-d88f-4a49-8ebd-3a7fce86edd7)** | ICLR 2014 | — | — |
-| **[Generative adversarial nets](https://papers.neurips.cc/paper/2014/hash/f033ed80deb0234979a61f95710dbe25-Abstract.html)** | NeurIPS 2014 | — | — |
-| **[Human3. 6m: Large scale datasets and predictive methods for 3d human sensing in natural environments](https://pubmed.ncbi.nlm.nih.gov/26353306/)** | TPAMI 2014 | — | — |
 
 </details>
 
