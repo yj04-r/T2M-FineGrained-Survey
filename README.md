@@ -9,13 +9,11 @@
 
 ## About This Repository
 
-This repository collects the [literature](REFERENCES.md) covered in *Text-Driven Fine-Grained Human Motion Generation: A Survey*. It focuses on generating 3D human motion from detailed language instructions, including body-part control, temporal composition, and interactions with people, objects, and scenes. The papers follow the updated survey taxonomy: condition specification, motion representation learning, condition–motion interaction, and datasets and evaluation metrics. These directions cover single-person motion, human–object, human–human, human–scene, and human–mix interactions.
+This repository collects the literature covered in *Text-Driven Fine-Grained Human Motion Generation: A Survey*. It focuses on generating 3D human motion from detailed language instructions, including body-part control, temporal composition, and interactions with people, objects, and scenes. The papers follow the updated survey taxonomy: condition specification, motion representation learning, condition–motion interaction, and datasets and evaluation metrics. These directions cover single-person motion, human–object, human–human, human–scene, and human–mix interactions.
 
 ![Fig. 1. Condition specification, condition–motion interaction, and motion representation learning illustrated with a box-lifting task.](assets/teaser-all.png)
 
 If you are interested in this project, you can contribute to this repo by pulling requests
-
-↥ [Back to top](#top)
 
 <!--
 - 📝 [Citation](#citation)
@@ -29,15 +27,11 @@ If you are interested in this project, you can contribute to this repo by pullin
 }
 ```
 
-↥ [Back to top](#top)
-
 -->
 
 ## Recent Update
 
 - 2027-01-01 — Repository launched with the survey paper catalogue.
-
-↥ [Back to top](#top)
 
 ## Surveyed Papers
 
@@ -60,19 +54,11 @@ If you are interested in this project, you can contribute to this repo by pullin
 #### 1.1 Condition Specification
 
 <details>
-<summary><strong>In Press</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Fine-grained text-driven dual-human motion generation via dynamic hierarchical interaction](https://durham-repository.worktribe.com/output/4989191/fine-grained-text-driven-dual-human-motion-generation-via-dynamic-hierarchical-interaction)** | SCIS In Press | — | — |
-
-</details>
-
-<details>
 <summary><strong>2026</strong></summary>
 
 | Paper | Venue | Code | Project |
 |---|---|---|---|
+| **[Fine-grained text-driven dual-human motion generation via dynamic hierarchical interaction](https://durham-repository.worktribe.com/output/4989191/fine-grained-text-driven-dual-human-motion-generation-via-dynamic-hierarchical-interaction)** | SCIS | — | — |
 | **[Lamogen: Language to motion generation through llm-guided symbolic inference](https://openaccess.thecvf.com/content/CVPR2026/supplemental/Jiang_LaMoGen_Language_to_CVPR_2026_supplemental.pdf)** | CVPR 2026 | — | [Project](https://jjkislele.github.io/LaMoGen/) |
 | **[Party: Partguidance for expressive text-to-motion synthesis](https://openaccess.thecvf.com/content/CVPR2026/papers/Heo_ParTY_Part-Guidance_for_Expressive_Text-to-Motion_Synthesis_CVPR_2026_paper.pdf)** | CVPR 2026 | — | [Project](https://visualsciencelab-khu.github.io/ParTY_project/) |
 | **[Interedit: Navigating text-guided 3d dyadic human motion editing](https://publikationen.bibliothek.kit.edu/1000197935)** | ECCV 2026 | — | — |
@@ -162,8 +148,6 @@ If you are interested in this project, you can contribute to this repo by pullin
 
 </details>
 
-[Back to top](#top)
-
 <a name="literature-2"></a>
 
 #### 1.2 Motion Representation Learning
@@ -236,26 +220,16 @@ If you are interested in this project, you can contribute to this repo by pullin
 
 </details>
 
-[Back to top](#top)
-
 <a name="literature-3"></a>
 
 #### 1.3 Condition–Motion Interaction
-
-<details>
-<summary><strong>In Press</strong></summary>
-
-| Paper | Venue | Code | Project |
-|---|---|---|---|
-| **[Fine-grained text-driven dual-human motion generation via dynamic hierarchical interaction](https://durham-repository.worktribe.com/output/4989191/fine-grained-text-driven-dual-human-motion-generation-via-dynamic-hierarchical-interaction)** | SCIS In Press | — | — |
-
-</details>
 
 <details>
 <summary><strong>2026</strong></summary>
 
 | Paper | Venue | Code | Project |
 |---|---|---|---|
+| **[Fine-grained text-driven dual-human motion generation via dynamic hierarchical interaction](https://durham-repository.worktribe.com/output/4989191/fine-grained-text-driven-dual-human-motion-generation-via-dynamic-hierarchical-interaction)** | SCIS | — | — |
 | **[Party: Partguidance for expressive text-to-motion synthesis](https://openaccess.thecvf.com/content/CVPR2026/papers/Heo_ParTY_Part-Guidance_for_Expressive_Text-to-Motion_Synthesis_CVPR_2026_paper.pdf)** | CVPR 2026 | — | [Project](https://visualsciencelab-khu.github.io/ParTY_project/) |
 | **[Interedit: Navigating text-guided 3d dyadic human motion editing](https://publikationen.bibliothek.kit.edu/1000197935)** | ECCV 2026 | — | — |
 | **[Event-t2m: Event-level conditioning for complex text-tomotion synthesis](https://proceedings.iclr.cc/paper_files/paper/2026/hash/3ea322e6eb11d3852bdb40263547ae78-Abstract-Conference.html)** | ICLR 2026 | — | — |
@@ -375,14 +349,10 @@ If you are interested in this project, you can contribute to this repo by pullin
 
 </details>
 
-[Back to top](#top)
-
 
 <a name="papers-2"></a>
 
 ### 2. Fine-Grained Motion Datasets
-
-Each subsection lists the datasets in Table V and the related papers discussed in the corresponding part of Section VII-A.
 
 <a name="literature-4"></a>
 
@@ -461,8 +431,6 @@ Each subsection lists the datasets in Table V and the related papers discussed i
 
 </details>
 
-[Back to top](#top)
-
 <a name="literature-5"></a>
 
 #### 2.2 Human–Human Interaction
@@ -498,8 +466,6 @@ Each subsection lists the datasets in Table V and the related papers discussed i
 | **[Inter-x: Towards versatile human-human interaction analysis](https://openaccess.thecvf.com/content/CVPR2024/papers/Xu_Inter-X_Towards_Versatile_Human-Human_Interaction_Analysis_CVPR_2024_paper.pdf)** | CVPR 2024 | — | [Project](https://liangxuy.github.io/inter-x/) |
 
 </details>
-
-[Back to top](#top)
 
 <a name="literature-6"></a>
 
@@ -578,8 +544,6 @@ Each subsection lists the datasets in Table V and the related papers discussed i
 
 </details>
 
-[Back to top](#top)
-
 <a name="literature-7"></a>
 
 #### 2.4 Human–Scene Interaction
@@ -605,8 +569,6 @@ Each subsection lists the datasets in Table V and the related papers discussed i
 | **[Humanise: Language-conditioned human motion generation in 3d scenes](https://proceedings.neurips.cc/paper_files/paper/2022/file/6030db5195150ac86d942186f4abdad8-Paper-Conference.pdf)** | NeurIPS 2022 | [GitHub](https://github.com/Silverster98/HUMANISE) | — |
 
 </details>
-
-[Back to top](#top)
 
 ## Star History
 
